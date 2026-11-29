@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.11.29-3';
+const APP_VERSION = '2026.11.29-4';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -133,11 +133,10 @@ function renderWho() {
   const c = currentChar();
   const wt = SHORT_WEAPON[charWeaponType(c)] || charWeaponType(c);
   $('#whoName').textContent = `${c.elementSelectable ? '主人公' : c.name}・${wt}・${charElement(c)}`;
-  $('#whoSub').textContent = `ランク${state.rank}・レア${rankCap()}まで強化できる`;
+  $('#whoSub').textContent = `ランク${state.rank}・レア${rankCap()}まで`;
   // 属性の色は判子と武器の札（と属性を選ぶ札）だけに使う。朱（強化が要る所）と混ざらないように、ほかは墨と紙
   const e = charElement(c);
   document.documentElement.dataset.el = HERO_ELEMENTS.includes(e) ? e : '無';
-  const crest = $('#crest'); crest.innerHTML = ''; crest.append(wicon(charWeaponType(c)));
   const stamp = $('#elStamp');
   const mark = HERO_ELEMENTS.includes(e) ? e : '';
   if (stamp.textContent !== mark) {
@@ -152,9 +151,12 @@ const rosterIds = () => (Array.isArray(state.roster) ? state.roster : ROSTER_DEF
 function renderRoster() {
   const box = $('#roster'), x = box.scrollLeft;
   box.innerHTML = '';
+  // 選んである札は見出しを兼ねる：名前の下に武器と属性を出す
+  const cc = currentChar(), subNow = `${SHORT_WEAPON[charWeaponType(cc)] || charWeaponType(cc)}・${charElement(cc)}`;
   const mk = (label, elem, on, fn, face = null) => {
     const lead = face || el('span', { class: 'rdot', 'aria-hidden': 'true', text: elem });
-    const b = el('button', { type: 'button', class: 'rchip', 'aria-pressed': String(on), onclick: fn }, lead, label);
+    const b = el('button', { type: 'button', class: 'rchip', 'aria-pressed': String(on), onclick: fn }, lead,
+      on ? el('span', { class: 'rtext' }, el('span', { text: label }), el('span', { class: 'rsub', text: subNow })) : label);
     b.dataset.el = elem;
     return b;
   };
@@ -730,6 +732,7 @@ function setView(v) {
   $('#viewDb').hidden = state.view !== 'db';
   $('#tabCalc').setAttribute('aria-selected', String(state.view === 'calc'));
   $('#tabDb').setAttribute('aria-selected', String(state.view === 'db'));
+  $('#dpsLbl').textContent = state.view === 'db' ? '計算の最強のDPS目安' : 'DPS目安';
 }
 function bindControls() {
   let t = null;
@@ -960,7 +963,7 @@ function renderBuilds(rows) {
       x.now && row ? el('span', { class: 'bDps', text: fmtInt(x.dps) }) : el('span', { class: 'rowSide', text: x.openAt ? `ランク${x.openAt}から` : '条件不明' }));
     const rowsBox = el('div', { class: 'rows card' });
     const wname = b.weapon ? (x.wc && x.wbase && x.wc.w !== x.wbase ? `${x.wbase.name} → ${x.wc.w.name}` : (b.weapon.name || b.weapon.raw)) : '―';
-    rowsBox.append(staticRow('武器', wname, x.wc ? rarText(x.wc.w.baseRarity || 1, x.wc.r) : 'データなし', !!x.wc && x.wc.r > (x.wc.w.baseRarity || 1)));
+    if (b.weapon) rowsBox.append(staticRow('武器', wname, x.wc ? rarText(x.wc.w.baseRarity || 1, x.wc.r) : 'データなし', !!x.wc && x.wc.r > (x.wc.w.baseRarity || 1)));
     const pieceInfo = new Map(((row && row.set && row.set.pieces) || []).map(p => [p.id, p]));
     for (const part of PARTS) {
       const p = b.pieces[part];
@@ -1056,11 +1059,21 @@ function animateNumber(target) {
   animFrame = requestAnimationFrame(step);
 }
 function renderMeter() {
-  if (!cur.armor) { cancelAnimationFrame(animFrame); shownDps = 0; $('#dpsNum').textContent = '―'; $('#dpsSub').textContent = ''; return; }
+  if (!cur.armor) { cancelAnimationFrame(animFrame); shownDps = 0; $('#dpsNum').textContent = '―'; $('#dpsSub').innerHTML = ''; return; }
   const dps = dpsOf(cur.weapon, cur.armor.score);
   animateNumber(dps);
-  $('#dpsSub').textContent = `武器 ${cur.weapon ? fmtInt(cur.weapon.power) : '―'} × スキル ${mult(cur.armor.score).toFixed(2)}倍`;
+  renderMix();
   renderGoal();
+}
+// 数字の内訳の帯：武器 × スキル → 絵装込み（絵装は計算が終わったら drawEsou が入れる）
+function renderMix() {
+  const box = $('#dpsSub'); box.innerHTML = '';
+  if (!cur.armor) return;
+  const cell = (cls, lab, val) => el('span', { class: 'mixCell ' + cls }, el('span', { class: 'mixLab', text: lab }), el('b', { text: val }));
+  box.append(cell('w', '武器', cur.weapon ? fmtInt(cur.weapon.power) : '―'), cell('s', 'スキル', `×${mult(cur.armor.score).toFixed(2)}`));
+  if ($('#esouBlock').hidden) return;
+  const e = cur.esou && cur.esou.armor === cur.armor ? cur.esou : null;
+  box.append(cell('e', '絵装込み', e ? fmtInt(e.total) : '…'));
 }
 
 /* ---------- 計算の最強：武器＋防具5部位 ---------- */
@@ -1092,8 +1105,11 @@ function iconBox(key, label, yuko) {
 }
 function monIcon(series) { return iconBox(series, monLabel(series), series.startsWith('融光種')); }
 function gearRow(part, name, side, need, body) {
+  const parts = [].concat(name);
+  // 左はモンスターの印（武器は武器種の札）。部位は名前の上に小さく
+  const icon = parts[0] instanceof Element && parts[0].classList.contains('micon-box') ? parts.shift() : plate(part);
   return el('details', { class: 'row' },
-    el('summary', {}, plate(part), el('span', { class: 'rowMain' }, ...[].concat(name)), el('span', { class: 'rowSide' + (need ? ' need' : ''), text: side })),
+    el('summary', {}, icon, el('span', { class: 'rowMain gtext' }, el('span', { class: 'glab', text: part }), el('span', {}, ...parts)), el('span', { class: 'rowSide' + (need ? ' need' : ''), text: side })),
     el('div', { class: 'rowBody' }, ...body));
 }
 // 強化が要る所を朱の手書きの丸で囲む（Rough Notation、vendor/rough-notation）。描き直すたびに前の丸は消す
@@ -1164,11 +1180,13 @@ function renderResult() {
   }
   const wanted = wantsFor(currentChar());
   const shown = b.totals.filter(t => t.value > 0.3 || (t.skill in wanted));
+  const topGain = Math.max(1e-9, ...shown.map(t => gainPct(t.value))); // 棒の長さは、いちばん効くスキルを100%として
   for (const t of shown) {
     const info = DATA.skills.skills.find(s => s.name === t.skill);
     const eff = info && info.levels && info.levels[t.lv - 1] ? info.levels[t.lv - 1].effect : '';
     tot.append(el('details', { class: 'row two' },
-      el('summary', {}, el('span', { class: 'rowMain skillName' }, t.skill, el('span', { class: 'pips-wrap' }, pips(t.lv, Math.min(8, t.max)), el('b', { class: 'lv', text: `Lv${t.lv}` }))),
+      el('summary', {}, el('span', { class: 'rowMain skl' }, el('span', {}, t.skill, el('b', { class: 'lv', text: `Lv${t.lv}` })),
+        el('span', { class: 'bar', 'aria-hidden': 'true' }, el('i', { style: `width:${t.value > 0.05 ? Math.max(2, gainPct(t.value) / topGain * 100).toFixed(1) : 0}%` }))),
         el('span', { class: 'rowSide', text: t.value > 0.05 ? fmtGain(t.value) : '指定' })),
       el('div', { class: 'rowBody' }, eff ? el('p', { text: eff }) : null, el('p', { text: t.lv >= t.max ? 'これが最大Lv。' : `最大はLv${t.max}。` }),
         // 指定していないスキルは、ここから外せる（下の「スキルを指定」の一覧に入り、×で戻せる）
@@ -1352,7 +1370,7 @@ function esouSubChips(subs, elem) {
   const n = {}; for (const k of subs) n[k] = (n[k] || 0) + 1;
   for (const k of ['U', 'A']) {
     if (!n[k]) continue;
-    box.append(el('span', k === 'U' ? { class: 'sub', 'data-el': elem, text: `${elem}属性` } : { class: 'sub crit', text: '会心' }));
+    box.append(el('span', { class: 'sub', text: k === 'U' ? `${elem}属性` : '会心' })); // 朱は「強化が要る」だけに使うので、属性も墨で
     if (n[k] > 1) box.append(el('span', { class: 'subN', text: `×${n[k]}` }));
   }
   if (!subs.length) box.append(el('span', { class: 'subN', text: '―' }));
@@ -1363,14 +1381,14 @@ function esouRows(r, elem) {
   const E = DATA.esou, rows = [];
   const setShort = (sid) => E.sets[sid].name.replace(/^絵装の/, '');
   const subText = (card, subs) => subs.length ? [...new Set(subs)].map(k => `${ESOU_SUB[k]}+${card.sub[k]}%${subs.filter(x => x === k).length > 1 ? ' ×2' : ''}`).join('、') : '奥義チャージ効率など';
-  const line = (tag, card, sid, subs, body, any) => {
+  const line = (core, cost, card, sid, subs, body, any) => {
     let icon = esouIcon(card);
     if (any) { icon = iconBox(null, '任意', false); icon.firstChild.classList.add('any'); }
     return el('details', { class: 'row' },
-      el('summary', {}, el('span', { class: 'plate' + (tag === 'コア' ? ' core' : ''), text: tag }),
-        el('span', { class: 'rowMain erow' }, icon,
-          el('span', { class: 'etext' }, esouNameEl(any || esouName(card.name)),
-            el('span', { class: 'esub' }, sid ? setShort(sid) : 'セットはどれでも', card.season && !any ? el('span', { class: 'tagS', text: card.season }) : null))),
+      el('summary', {}, icon,
+        el('span', { class: 'rowMain etext' },
+          el('span', { class: 'glab' }, core ? el('b', { class: 'coreTag', text: 'コア' }) : null, `コスト${cost}・${sid ? setShort(sid) : 'セットはどれでも'}`, card.season && !any ? el('span', { class: 'tagS', text: card.season }) : null),
+          esouNameEl(any || esouName(card.name))),
         el('span', { class: 'rowSide' }, esouSubChips(subs, elem))),
       el('div', { class: 'rowBody' }, el('p', { text: `サブ　${subText(card, subs)}` }), ...body));
   };
@@ -1378,15 +1396,14 @@ function esouRows(r, elem) {
   const coreBody = [];
   if (core.card.core) coreBody.push(el('p', { text: `固有効果　${core.card.core.text}` }));
   if (core.card.core && core.card.core.rule && core.card.core.effects.some(e => e.cond)) coreBody.push(el('p', { text: `発動率 ${Math.round(core.rate * 100)}% で計算（${core.card.core.rule.why}）` }));
-  coreBody.push(el('p', { text: `コスト${core.card.cost}` }));
-  rows.push(line('コア', core.card, core.sid, core.subs, coreBody));
+  rows.push(line(true, core.card.cost, core.card, core.sid, core.subs, coreBody));
   for (const o of r.others) {
     const any = !o.k.sid; // セットを問わない枠は、コストとサブが合えばどの絵装でもいい
     const alts = o.k.cards.filter(x => x !== o.card && x.art !== core.card.art);
     const body = [];
     if (!any && alts.length) body.push(el('p', { class: 'ealts' }, '同じ役', ...alts.map(x => el('span', {}, esouIcon(x), esouName(x.name)))));
     if (any) body.push(el('p', { text: `コスト${o.k.cost}でこのサブが付けば、どの絵装でも同じ。` }));
-    rows.push(line(String(o.k.cost), o.card, o.k.sid, o.k.subs, body, any ? `コスト${o.k.cost}の絵装` : null));
+    rows.push(line(false, o.k.cost, o.card, o.k.sid, o.k.subs, body, any ? `コスト${o.k.cost}の絵装` : null));
   }
   return rows;
 }
@@ -1398,8 +1415,8 @@ function renderEsou() {
   if (!box) return;
   const job = ++esouJob;
   const c = currentChar(), b = cur.armor;
-  if (!DATA.esou || !b || !c.modelSkills || !c.model) { blk.hidden = true; return; }
-  blk.hidden = false;
+  if (!DATA.esou || !b || !c.modelSkills || !c.model) { blk.hidden = true; renderMix(); return; }
+  blk.hidden = false; renderMix();
   const elem = charElement(c), sp = specFor(c, elem, cur.weapon);
   const key = JSON.stringify([c.id, elem, state.target, cur.weapon && [cur.weapon.w.name, cur.weapon.r], b.totals.map(t => [t.skill, t.lv]), state.fix]);
   if (esouCache.has(key)) { drawEsou(esouCache.get(key)); return; }
@@ -1421,7 +1438,7 @@ function drawEsou(plans) {
   blk.hidden = !plans.length;
   box.classList.remove('stale');
   box.innerHTML = ''; note.textContent = '';
-  if (!plans.length) return;
+  if (!plans.length) { renderMix(); return; }
   const c = currentChar(), elem = charElement(c), E = DATA.esou, best = plans[0];
   box.append(...esouRows(best, elem));
   const setBody = [];
@@ -1429,14 +1446,21 @@ function drawEsou(plans) {
   box.append(el('details', { class: 'row two' },
     el('summary', {}, el('span', { class: 'rowMain' }, 'セット　', el('b', { text: esouSetLine(best) })), el('span', { class: 'rowSide', text: `DPS ${fmtPct(best.gain)}` })),
     el('div', { class: 'rowBody' }, ...setBody)));
-  for (const [i, r] of plans.slice(1).entries()) {
+  // ほかの案（2位・3位）は1行に畳む
+  const alts = plans.slice(1);
+  if (alts.length) {
+    const diff = (r) => fmtPct((r.dps / best.dps - 1) * 100);
     box.append(el('details', { class: 'row two' },
-      el('summary', {}, el('span', { class: 'rowMain erow' }, el('span', { class: 'erank', text: `${i + 2}位` }), esouIcon(r.core.card),
-        el('span', { class: 'etext' }, esouNameEl(esouName(r.core.card.name)), el('span', { class: 'esub', text: esouSetLine(r) }))),
-        el('span', { class: 'rowSide', text: fmtPct((r.dps / best.dps - 1) * 100) })),
-      el('div', { class: 'rowBody esouAlt' }, ...esouRows(r, elem))));
+      el('summary', {}, el('span', { class: 'rowMain etext' }, 'ほかの絵装案', el('span', { class: 'esub', text: alts.map(r => `${esouName(r.core.card.name)} ${diff(r)}`).join('・') })), el('span', { class: 'rowSide' })),
+      el('div', { class: 'rowBody rows altList' }, ...alts.map((r, i) => el('details', { class: 'row two' },
+        el('summary', {}, el('span', { class: 'rowMain erow' }, el('span', { class: 'erank', text: `${i + 2}位` }), esouIcon(r.core.card),
+          el('span', { class: 'etext' }, esouNameEl(esouName(r.core.card.name)), el('span', { class: 'esub', text: esouSetLine(r) }))),
+          el('span', { class: 'rowSide', text: diff(r) })),
+        el('div', { class: 'rowBody esouAlt' }, ...esouRows(r, elem)))))));
   }
-  note.textContent = `絵装込み ${fmtInt(dpsOf(cur.weapon, cur.armor.score) * (1 + best.gain / 100))}（レジェンド・Lv10）`;
+  note.textContent = 'レジェンド・Lv10 で計算';
+  cur.esou = { armor: cur.armor, total: dpsOf(cur.weapon, cur.armor.score) * (1 + best.gain / 100), gain: best.gain };
+  renderMix();
 }
 
 /* ---------- compare ---------- */

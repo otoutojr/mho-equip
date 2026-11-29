@@ -19,13 +19,9 @@
 <body>
 <main id="app">
   <header class="top">
-    <span class="crest" id="crest" aria-hidden="true"></span>
-    <div class="who">
-      <p class="brand">融光工房</p>
-      <h1 id="whoName">読み込み中…</h1>
-      <p class="note" id="whoSub"></p>
-    </div>
-    <button type="button" class="btn" id="editBtn" aria-haspopup="dialog" aria-controls="picker" aria-expanded="false">変更</button>
+    <p class="brand">融光工房</p>
+    <h1 id="whoName" class="vh">読み込み中…</h1>
+    <button type="button" class="btn rankBtn" id="editBtn" aria-haspopup="dialog" aria-controls="picker" aria-expanded="false"><span id="whoSub">変更</span></button>
     <span id="rosterTop" aria-hidden="true"></span>
   </header>
 
@@ -59,22 +55,22 @@
     </div>
   </dialog>
 
+  <div class="seg wide" role="tablist" aria-label="構成の出し方">
+    <button type="button" role="tab" id="tabCalc" aria-selected="true" aria-controls="viewCalc">計算の最強</button>
+    <button type="button" role="tab" id="tabDb" aria-selected="false" aria-controls="viewDb">攻略サイトの構成 <span id="dbCount"></span></button>
+  </div>
+
   <section class="dps card frame" aria-live="polite">
     <span class="stamp" id="elStamp" aria-hidden="true"></span>
-    <p class="lbl">DPS目安</p>
+    <p class="lbl" id="dpsLbl">DPS目安</p>
     <div class="dpsRow">
       <p class="dpsNum" id="dpsNum">―</p>
       <div class="seg" id="targetTabs" role="group" aria-label="相手">
         <button type="button" data-target="normal" aria-pressed="true">通常</button><button type="button" data-target="yuko" aria-pressed="false">融光種</button>
       </div>
     </div>
-    <p class="note" id="dpsSub"></p>
+    <div class="mix" id="dpsSub"></div>
   </section>
-
-  <div class="seg wide" role="tablist" aria-label="構成の出し方">
-    <button type="button" role="tab" id="tabCalc" aria-selected="true" aria-controls="viewCalc">計算の最強</button>
-    <button type="button" role="tab" id="tabDb" aria-selected="false" aria-controls="viewDb">攻略サイトの構成 <span id="dbCount"></span></button>
-  </div>
 
   <section class="view" id="viewCalc" role="tabpanel" aria-labelledby="tabCalc">
     <div class="block">
