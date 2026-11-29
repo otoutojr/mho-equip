@@ -45,7 +45,7 @@
       <h2 class="hd">冒険ランク</h2>
       <div class="rankRow">
         <button type="button" class="nudge" data-nudge="-1" aria-label="ランクを1下げる">−</button>
-        <input id="rank" type="range" min="1" max="60" step="1" value="1" aria-label="冒険ランク">
+        <span class="rankWrap"><input id="rank" type="range" min="1" max="60" step="1" value="1" aria-label="冒険ランク"><span class="notches" id="rankNotches" aria-hidden="true"></span></span>
         <button type="button" class="nudge" data-nudge="1" aria-label="ランクを1上げる">＋</button>
         <span class="rankVal" id="rankVal">1</span>
       </div>
@@ -74,7 +74,7 @@
 
   <section class="view" id="viewCalc" role="tabpanel" aria-labelledby="tabCalc">
     <div class="block">
-      <h2 class="hd">装備</h2>
+      <h2 class="hd">装備<span class="badge" id="needBadge" hidden></span></h2>
       <div class="rows card" id="gear"></div>
       <p class="note foot" id="resultHint"></p>
     </div>

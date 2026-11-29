@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.11.29-4';
+const APP_VERSION = '2026.11.29-5';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -303,7 +303,7 @@ function armorSkillNames() {
   }
   return armorSkillSet;
 }
-let shook = '';
+let shook = '', lastWant = {};
 const WANT_CATS = ['効く順', '火力', '会心', '弾・矢', '生存', 'その他'];
 function renderWants() {
   const c = currentChar();
@@ -322,10 +322,11 @@ function renderWants() {
     box.append(el('div', { class: 'want' + (shake ? ' shake' : '') },
       el('div', { class: 'wantName' }, name, miss ? el('span', { class: 'note need', text: (names.length > 1 ? 'ほかの指定と合わせると' : '今のランクでは') + (have ? `Lv${have}まで` : '付けられない') }) : null),
       el('button', { type: 'button', class: 'step', 'aria-label': lv > 1 ? `${name}の指定を1下げる` : `${name}の指定を外す`, onclick: () => setWant(name, lv - 1), text: lv > 1 ? '−' : '×' }),
-      el('div', { class: 'wantLv' }, pips(have, max, lv), el('span', { class: 'lv', text: `Lv${lv}以上` })),
+      el('div', { class: 'wantLv' }, pips(have, max, lv), el('span', { class: 'lv' + (lastWant[name] && lastWant[name] !== lv ? (lv > lastWant[name] ? ' tickUp' : ' tickDown') : ''), text: `Lv${lv}以上` })),
       plus));
   }
   if (shakeNow) shook = cur.key;
+  lastWant = { ...wants };
   for (const name of banList()) {
     box.append(el('div', { class: 'want ban' },
       el('div', { class: 'wantName' }, name),
@@ -338,7 +339,7 @@ function renderWants() {
   // 下の1行：指定が効いているか、指定なしの最強とどれだけ違うか
   const note = $('#wantNote');
   if (!names.length) { note.textContent = ''; return; } // 外すだけのときは一言も出さない
-  if (!cur.armor) { note.textContent = '計算中…'; return; }
+  if (!cur.armor) { note.innerHTML = ''; note.append(waitDots()); return; }
   if (short) { note.innerHTML = ''; note.append(el('span', { class: 'need', text: '届かない指定があります。' }), '一番近い装備を出しています。'); return; }
   if (cur.free) {
     const a = dpsOf(cur.weapon, cur.armor.score), f = dpsOf(cur.weapon, cur.free.score);
@@ -713,10 +714,19 @@ function weaponCands(c, { rank = state.rank, cap = null, elem = charElement(c) }
 const BASE_POWER = 100; // 武器データが無いときの仮の値
 
 /* ---------- controls ---------- */
+// 数が変わったとき、上げたら下から・下げたら上から、数字を1こま送る
+function retick(node, up) { node.classList.remove('tickUp', 'tickDown'); void node.offsetWidth; node.classList.add(up ? 'tickUp' : 'tickDown'); }
+// 計算中の3つの点
+const waitDots = () => el('span', { class: 'wait', role: 'img', 'aria-label': '計算中' }, el('i'), el('i'), el('i'));
 function renderRank(syncInput) {
   const r = $('#rank');
   if (syncInput) r.value = state.rank;
-  $('#rankVal').textContent = state.rank;
+  const rv = $('#rankVal'), was = Number(rv.textContent);
+  rv.textContent = state.rank;
+  if (was && was !== state.rank) retick(rv, state.rank > was);
+  // 目盛り：強化できるレアが上がるランクに刻みを入れる（越えた刻みは墨）
+  const nt = $('#rankNotches'); nt.innerHTML = '';
+  for (const [rr] of capTable()) nt.append(el('i', { class: rr <= state.rank ? 'on' : '', style: `--q:${(rr - 1) / 59}` }));
   r.style.setProperty('--p', `${((state.rank - 1) / 59) * 100}%`);
   const step = capTable().find(([rr]) => rr > state.rank);
   $('#capNote').textContent = `レア${rankCap()}まで強化できる` + (step ? `。次はランク${step[0]}でレア${step[1]}` : '') + (state.fix && state.fix.rankCap ? '（自分で直した値）' : '');
@@ -788,12 +798,12 @@ function solve() {
   $('#resultHint').textContent = '';
   if (!hit && !shown) { // 最初の1回だけは、出せるものが無いので空の枠
     renderGear();
-    for (const id of ['#skillTotals', '#candList']) { $(id).innerHTML = ''; $(id).append(el('p', { class: 'note', text: '計算中…' })); }
+    for (const id of ['#skillTotals', '#candList']) { $(id).innerHTML = ''; $(id).append(el('p', { class: 'note' }, waitDots())); }
     $('#setNote').hidden = true;
   }
   setCalc(!hit);
   renderElemFold();
-  for (const id of ['#compareList', '#nextList']) { $(id).innerHTML = ''; $(id).append(el('p', { class: 'note', text: '計算中…' })); }
+  for (const id of ['#compareList', '#nextList']) { $(id).innerHTML = ''; $(id).append(el('p', { class: 'note' }, waitDots())); }
   $('#goalBody').innerHTML = '';
   $('#cmpBlock').hidden = c.scoreMode !== 'log';
   cur.free = hit ? hit.free : null;
@@ -1154,6 +1164,8 @@ function renderGear() {
   const b = cur.armor;
   if (!b) return nNeed;
   const capNow = rankCap();
+  const bd = $('#needBadge'), n0 = nNeed + b.pieces.filter(p => p.rarity > p.baseRarity).length;
+  if (bd.textContent !== (n0 ? `強化 ${n0}` : '')) { bd.textContent = n0 ? `強化 ${n0}` : ''; bd.hidden = !n0; if (n0) { bd.classList.remove('pop'); void bd.offsetWidth; bd.classList.add('pop'); } }
   for (const p of b.pieces) {
     const need = p.rarity > p.baseRarity; if (need) nNeed++;
     const body = [el('p', { class: 'full', text: p.name }), el('p', { text: p.skills.map(k => `${k.name}${k.lv}`).join('・') || 'スキルなし' })];
@@ -1420,7 +1432,7 @@ function renderEsou() {
   const elem = charElement(c), sp = specFor(c, elem, cur.weapon);
   const key = JSON.stringify([c.id, elem, state.target, cur.weapon && [cur.weapon.w.name, cur.weapon.r], b.totals.map(t => [t.skill, t.lv]), state.fix]);
   if (esouCache.has(key)) { drawEsou(esouCache.get(key)); return; }
-  if (!box.firstChild) box.append(el('p', { class: 'note', text: '計算中…' }));
+  if (!box.firstChild) box.append(el('p', { class: 'note' }, waitDots()));
   box.classList.add('stale');
   const search = esouSearcher(c, sp, specTotals(sp, b.totals), elem);
   const tick = () => {
