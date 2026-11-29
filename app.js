@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.11.29-5';
+const APP_VERSION = '2026.11.29-6';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -161,14 +161,14 @@ function renderRoster() {
     return b;
   };
   // 主人公は、選んであるときにもう一度押すと武器と属性を選ぶ札が開く
-  box.append(mk('主人公', heroElement(), state.char === 'hero', () => { if (state.char === 'hero') setPicker(true); else selectChar({ char: 'hero' }); }));
+  box.append(mk('主人公', heroElement(), state.char === 'hero', () => { if (state.char === 'hero') setPicker(true, '#heroSel'); else selectChar({ char: 'hero' }); }));
   const ids = rosterIds();
   for (const c of uniqueChars()) {
     if (!ids.includes(c.id) && state.char !== c.id) continue; // 並べていないキャラも、見ている間だけは出す
     const ce = HERO_ELEMENTS.includes(c.element) ? c.element : '無';
     box.append(mk(c.name, ce, state.char === c.id, () => { if (state.char !== c.id) selectChar({ char: c.id }); }, charFace(c.name, ce)));
   }
-  box.append(el('button', { type: 'button', class: 'rchip more', 'aria-label': 'ほかのキャラやランクを選ぶ', onclick: () => setPicker(true), text: '＋' }));
+  box.append(el('button', { type: 'button', class: 'rchip more', 'aria-label': 'ほかのキャラやランクを選ぶ', onclick: () => setPicker(true, '#charHd'), text: '＋' }));
   box.scrollLeft = x;
   // 選んだ札が端で切れているときだけ、真ん中まで送る（位置を覚えやすいように、見えているときは動かさない）
   const on = box.querySelector('[aria-pressed="true"]');
@@ -179,13 +179,15 @@ function renderRoster() {
 }
 // 下から出る札（dialog）。キャラは押した時点で切り替わるので「決定」は無い。外側を押すか「閉じる」で閉じる
 let rosterEditing = false, pickClosing = null;
-function setPicker(open) {
+function setPicker(open, to) {
   const d = $('#picker');
   clearTimeout(pickClosing); d.classList.remove('closing'); // 閉じかけの途中で押し直されたら、閉じるのをやめる
   if (open) {
     rosterEditing = false; renderPicker();
     if (!d.open) { if (d.showModal) d.showModal(); else d.setAttribute('open', ''); }
     d.scrollTop = 0;
+    const tgt = to && $(to); // 主人公の札や「＋」から開いたときは、その所まで送る
+    if (tgt && !tgt.hidden) d.scrollTop = Math.max(0, tgt.getBoundingClientRect().top - d.getBoundingClientRect().top - 12);
     d.firstElementChild.focus({ preventScroll: true }); // 最初のボタンに枠が出ないように、札そのものに焦点を置く
     $('#editBtn').setAttribute('aria-expanded', 'true');
     return;
@@ -227,16 +229,21 @@ function renderPicker() {
 }
 // 主人公だけ：属性ごとのDPS目安（押すとその属性に切り替え）
 function renderElemFold() {
-  const c = currentChar();
-  $('#foldElem').hidden = !c.elementSelectable;
-  if (!c.elementSelectable) return;
+  const c = currentChar(), fold = $('#foldElem');
+  if (!c.elementSelectable) { fold.hidden = true; return; }
+  const now = heroElement();
+  const rows = HERO_ELEMENTS.map(e => ({ e, v: e === now ? mainDps() : cur.elemDps[e] }));
+  // 5属性とも同じ数字（鋭精武器など）なら、比べる意味が無いので出さない。数字がそろうまでも出さない
+  const vs = rows.map(r => r.v);
+  fold.hidden = vs.some(v => v == null) || Math.max(...vs) - Math.min(...vs) <= 0.5;
+  if (fold.hidden) return;
   const box = $('#elemList'); box.innerHTML = '';
-  const rows = HERO_ELEMENTS.map(e => ({ e, v: cur.elemDps[e] })).sort((a, b) => (b.v || 0) - (a.v || 0));
+  rows.sort((a, b) => (b.v || 0) - (a.v || 0));
   for (const { e, v } of rows) {
-    const on = heroElement() === e;
+    const on = now === e;
     box.append(el('button', { type: 'button', class: 'rowBtn', 'aria-pressed': String(on), onclick: () => { if (!on) selectChar({ heroElement: e }); } },
       el('span', { class: 'rowMain elRow' }, eldot(e), `${e}属性${on ? '（今の選択）' : ''}`),
-      el('span', { class: 'rowSide', text: v != null ? (v ? fmtInt(v) : '―') : '計算中' })));
+      el('span', { class: 'rowSide', text: v ? fmtInt(v) : '―' })));
   }
 }
 
@@ -318,7 +325,7 @@ function renderWants() {
     const miss = have < lv; if (miss) short++;
     const plus = el('button', { type: 'button', class: 'step', 'aria-label': `${name}の指定を1上げる`, onclick: () => setWant(name, lv + 1), text: '＋' });
     if (lv >= max) plus.disabled = true;
-    const shake = miss && shook !== cur.key; if (shake) shakeNow = true; // 届かない指定は、答えが出たときに1回だけ揺らす
+    const shake = miss && shook !== cur.key && !esouPending(); if (shake) shakeNow = true; // 届かない指定は、答えが出たときに1回だけ揺らす
     box.append(el('div', { class: 'want' + (shake ? ' shake' : '') },
       el('div', { class: 'wantName' }, name, miss ? el('span', { class: 'note need', text: (names.length > 1 ? 'ほかの指定と合わせると' : '今のランクでは') + (have ? `Lv${have}まで` : '付けられない') }) : null),
       el('button', { type: 'button', class: 'step', 'aria-label': lv > 1 ? `${name}の指定を1下げる` : `${name}の指定を外す`, onclick: () => setWant(name, lv - 1), text: lv > 1 ? '−' : '×' }),
@@ -339,10 +346,10 @@ function renderWants() {
   // 下の1行：指定が効いているか、指定なしの最強とどれだけ違うか
   const note = $('#wantNote');
   if (!names.length) { note.textContent = ''; return; } // 外すだけのときは一言も出さない
-  if (!cur.armor) { note.innerHTML = ''; note.append(waitDots()); return; }
+  if (!cur.armor || esouPending()) { note.innerHTML = ''; note.append(waitDots()); return; }
   if (short) { note.innerHTML = ''; note.append(el('span', { class: 'need', text: '届かない指定があります。' }), '一番近い装備を出しています。'); return; }
   if (cur.free) {
-    const a = dpsOf(cur.weapon, cur.armor.score), f = dpsOf(cur.weapon, cur.free.score);
+    const a = mainDps(), f = fullDps(cur.weapon, cur.free.score, cur.free.totals);
     note.textContent = f - a > 0.5 ? `指定なしの最強（${fmtInt(f)}）より ${fmtPct((a / f - 1) * 100)}。` : '指定なしの最強と同じDPS。';
   } else note.textContent = '';
 }
@@ -742,7 +749,7 @@ function setView(v) {
   $('#viewDb').hidden = state.view !== 'db';
   $('#tabCalc').setAttribute('aria-selected', String(state.view === 'calc'));
   $('#tabDb').setAttribute('aria-selected', String(state.view === 'db'));
-  $('#dpsLbl').textContent = state.view === 'db' ? '計算の最強のDPS目安' : 'DPS目安';
+  if (DATA && cur.armor) renderMeter();
 }
 function bindControls() {
   let t = null;
@@ -788,6 +795,8 @@ function solve() {
   reqId++;
   const shown = !!cur.armor; // いま画面に前の答えが出ているか
   cur.armor = null; cur.goal = null; cur.alts = [];
+  cur.plan = null; cur.esouDone = false; cur.lastBuilds = cur.lastCompare = cur.lastNext = null; cur.dbBest = null;
+  cur.nextShown = null; cur.goalSame = null; for (let i = esouQ.length - 1; i >= 0; i--) if (esouQ[i].el) esouQ.splice(i, 1); syncNextFold();
   cur.weapon = weaponCands(c)[0] || null;
   cur.goalWeapon = weaponCands(c, { rank: 99, cap: 14 })[0] || null;
   renderWho();
@@ -807,14 +816,14 @@ function solve() {
   $('#goalBody').innerHTML = '';
   $('#cmpBlock').hidden = c.scoreMode !== 'log';
   cur.free = hit ? hit.free : null;
-  if (hit) { cur.armor = hit.armor; cur.alts = hit.alts; cur.variants = hit.variants; renderResult(); renderMeter(); }
+  if (hit) { cur.armor = hit.armor; cur.alts = hit.alts; cur.variants = hit.variants; cur.swaps = 0; cur.wasMain = new Set(); renderResult(); settleEsou(); }
   renderWants();
   const spec = specFor(c, charElement(c), cur.weapon);
   const now = { reqId, weights: W, spec, availableSeries: availableSeries(), rarityCap: rankCap(), orbTier: orbTierFor(rankCap()), ban: banList() };
   const jobs = [];
   // 指定があるときは、指定なしの最強も先に出して差を見せる
   if (!hit && Object.keys(wants).length) jobs.push({ ...now, type: 'solve', free: true, topN: 1, K: 12 });
-  if (!hit) jobs.push({ ...now, type: 'solve', wants, topN: 6, K: 12, variants: true, vary: HP_COST });
+  if (!hit) jobs.push({ ...now, type: 'solve', wants, topN: 12, K: 12, variants: true, vary: HP_COST });
   jobs.push(() => buildsJob(c, W, wants, spec));
   // ここから下は折りたたみの中身。いまの答えが出てから順に計算する
   jobs.push(() => { if (!cur.armor) { renderNext({ milestones: [] }); return null; }
@@ -850,6 +859,24 @@ function withState(patch, fn) {
   for (const k of Object.keys(patch)) { keep[k] = state[k]; state[k] = patch[k]; }
   try { return fn(); } finally { Object.assign(state, keep); }
 }
+const preCtx = new Map();
+// 先回りで出した防具に付ける絵装も、裏で計算して覚えておく（切り替えたときに待たせない）
+function prefetchEsou(pre, armor) {
+  const x = preCtx.get(pre); preCtx.delete(pre);
+  if (!x || !armor || !esouOn(x.c)) return;
+  const sp = withState({ target: x.target }, () => specFor(x.c, x.elem, x.weapon));
+  const ask = (a, cb) => esouAsync(esouKey(x.c, x.elem, x.target, x.weapon, a), () => esouSearcher(x.c, sp, specTotals(sp, a.totals), x.elem), cb);
+  ask(armor, (plans) => {
+    // 絵装を入れると1位が入れ替わるとき（trySwap）は、入れ替わる先の絵装も計算しておく
+    const hit = solveCache.get(pre), pl = plans[0];
+    if (!hit || !pl) return;
+    const plan = { elem: x.elem, tot: pl.tot };
+    const val = (d) => withState({ target: x.target }, () => dpsOf(x.weapon, d.score) * esouMultWith(plan, x.c, x.weapon, d.totals));
+    let best = null, bv = val(armor) * 1.0005;
+    for (const d of [...(hit.variants || []), ...(hit.alts || [])]) { const v = val(d); if (v > bv) { bv = v; best = d; } }
+    if (best) ask(best, () => {});
+  });
+}
 function prefetchNext() {
   if (!worker || !DATA || jobBusy || jobQueue.length || !cur.armor || document.hidden) return;
   const plans = [{ target: state.target === 'yuko' ? 'normal' : 'yuko' }];
@@ -863,8 +890,9 @@ function prefetchNext() {
       if (solveCache.has(key) || preTried.has(key) || Object.keys(wants).length) return null; // 指定のあるキャラは「指定なしの最強」も要るので、押されてから計算する
       preTried.add(key);
       const weapon = weaponCands(c)[0] || null;
+      preCtx.set(key, { c, elem: charElement(c), target: state.target, weapon }); // 答えが返ったら、絵装も先に計算しておく
       return { reqId: -1, pre: key, type: 'solve', weights: effectiveWeights(c), spec: specFor(c, charElement(c), weapon), wants,
-        availableSeries: availableSeries(), rarityCap: rankCap(), orbTier: orbTierFor(rankCap()), ban: banList(), topN: 6, K: 12, variants: true, vary: HP_COST };
+        availableSeries: availableSeries(), rarityCap: rankCap(), orbTier: orbTierFor(rankCap()), ban: banList(), topN: 12, K: 12, variants: true, vary: HP_COST };
     });
     if (msg) { jobBusy = true; worker.postMessage(msg); return; }
   }
@@ -912,12 +940,27 @@ function uniqRefs(refs) {
 }
 // 行の部品。rarText は「強化が要るときだけ 元→先」を返す
 const rarText = (base, r) => (r > base ? `レア${base} → ${r}` : `レア${r}`);
+// 行の左：部位の札と、モンスターの印（武器は武器種の印）。計算の最強も攻略サイトの構成も同じ作り
+function rowHead(part, name) {
+  const parts = [].concat(name);
+  // 武器の行は印を置かず、名前を印の列まで広げる（武器種は上の札に出ている）
+  if (part === '武器') return [el('span', { class: 'plate', text: '武' }), el('span', { class: 'rowMain span2' }, ...parts)];
+  const icon = parts[0] instanceof Element && parts[0].classList.contains('micon-box') ? parts.shift() : el('span', { class: 'micon-box' });
+  return [el('span', { class: 'plate', text: part }), icon, el('span', { class: 'rowMain' }, ...parts)];
+}
 const staticRow = (part, name, side, need) => el('div', { class: 'rowStatic' },
-  plate(part), el('span', { class: 'rowMain' }, ...[].concat(name)), el('span', { class: 'rowSide' + (need ? ' need' : ''), text: side }));
+  ...rowHead(part, name), el('span', { class: 'rowSide' + (need ? ' need' : ''), text: side }));
 const pieceLine = (p) => el('p', {}, `${PART_JP[p.part]}　`, ...armorLabel(p), `　${rarText(p.baseRarity, p.rarity)}`);
 const skillLine = (totals) => totals.filter(t => t.value > 0.3 || t.skill === '弾導強化').map(t => `${t.skill}${t.lv}`).join('・');
 
 function renderBuilds(rows) {
+  cur.lastBuilds = rows;
+  if (esouPending()) return;
+  cur.dbBest = null;
+  renderBuildList(rows);
+  if (state.view === 'db') renderMeter();
+}
+function renderBuildList(rows) {
   const box = $('#dbList'); box.innerHTML = '';
   const oldMore = document.getElementById('dbMore'); if (oldMore) oldMore.remove();
   const c = currentChar();
@@ -942,7 +985,7 @@ function renderBuilds(rows) {
     let wc = null;
     if (wdef) { const r = Math.max(Math.min(wdef.maxRarity || cap, cap), wdef.baseRarity || 1); const st = weaponStatsAt(wdef, r); if (st) wc = { w: wdef, r, st }; }
     // 武器の高レアの数値はサイトにそろっていないので、DPS目安は武器を「今作れる一番強い武器」にそろえて防具だけで比べる
-    const dps = row ? dpsOf(cur.weapon, row.score) : 0;
+    const dps = row ? fullDps(cur.weapon, row.score, row.set && row.set.totals) : 0;
     const cost = ((row && row.set && row.set.pieces) || []).reduce((t, p) => t + (p.rarity - p.baseRarity), 0);
     const ws = (row && row.wants) || [];
     return { b, row, openAt, wc, wbase, dps, cost, now: openAt != null && openAt <= state.rank, ws, meets: ws.every(w => w.lv >= w.want) };
@@ -951,6 +994,7 @@ function renderBuilds(rows) {
   items.sort((a, b) => (b.now - a.now) || (a.now ? (b.meets - a.meets) || (Math.round(b.dps) - Math.round(a.dps)) || (b.b.sourceCount - a.b.sourceCount) || (a.cost - b.cost)
     : (a.openAt || 99) - (b.openAt || 99)));
   const nNow = items.filter(x => x.now).length;
+  cur.dbBest = Math.max(0, ...items.filter(x => x.now && x.row).map(x => x.dps)) || null;
   $('#dbCount').textContent = String(nNow);
   const hasWants = items.some(x => x.ws.length);
   hint.textContent = `作れる構成 ${nNow}件。レア${cap}まで強化したDPS目安の高い順` + (hasWants ? '（指定を満たす構成が先）' : '') + '。';
@@ -1013,7 +1057,7 @@ function onWorkerMessage(e) {
   const msg = e.data;
   if (msg.type === 'done') { jobBusy = false; pumpJobs(); queuePrefetch(); return; }
   if (msg.pre) { // 先回りの計算の答え。画面には出さず、覚えておくだけ
-    if (msg.type === 'result') cacheSolve(msg.pre, { armor: msg.best, alts: msg.alts || [], variants: msg.variants || [], free: null });
+    if (msg.type === 'result') { cacheSolve(msg.pre, { armor: msg.best, alts: msg.alts || [], variants: msg.variants || [], free: null }); prefetchEsou(msg.pre, msg.best); }
     return;
   }
   if (msg.reqId !== reqId) return;
@@ -1024,16 +1068,22 @@ function onWorkerMessage(e) {
   if (msg.type === 'result') {
     cur.armor = msg.best; cur.alts = msg.alts || []; cur.variants = msg.variants || [];
     cacheSolve(cur.key, { armor: cur.armor, alts: cur.alts, variants: cur.variants, free: cur.free });
-    setCalc(false); renderResult(); renderMeter(); renderWants();
+    cur.swaps = 0; cur.wasMain = new Set(); renderResult(); settleEsou();
   }
   if (msg.type === 'next') renderNext(msg.next);
   if (msg.type === 'compare') renderCompare(msg.rows);
 }
 function onElemResult(msg) {
-  const c = currentChar();
-  const wb = weaponCands(c, { elem: msg.elem })[0];
-  cur.elemDps[msg.elem] = msg.best && wb ? wb.power * mult(msg.best.score) : 0;
-  renderElemFold();
+  const c = currentChar(), e = msg.elem;
+  const wb = weaponCands(c, { elem: e })[0];
+  if (!(msg.best && wb)) { cur.elemDps[e] = 0; renderElemFold(); return; }
+  const raw = wb.power * mult(msg.best.score);
+  if (!esouOn(c) || e === heroElement()) { cur.elemDps[e] = raw; renderElemFold(); return; } // 今の属性の行は上の数字をそのまま使う
+  // ほかの属性は、その属性でいちばんいい絵装を付けた数字で比べる
+  const sp = specFor(c, e, wb), id = reqId, totals = msg.best.totals;
+  esouAsync(JSON.stringify(['el', c.id, e, state.target, wb.w.name, wb.r, totals.map(x => [x.skill, x.lv]), state.fix]),
+    () => esouSearcher(c, sp, specTotals(sp, totals), e),
+    (plans) => { if (id !== reqId) return; cur.elemDps[e] = raw * (1 + (plans[0] ? plans[0].gain : 0) / 100); renderElemFold(); }, true);
 }
 
 const dpsOf = (weapon, armorScore) => (weapon ? weapon.power : BASE_POWER) * mult(armorScore);
@@ -1069,21 +1119,19 @@ function animateNumber(target) {
   animFrame = requestAnimationFrame(step);
 }
 function renderMeter() {
-  if (!cur.armor) { cancelAnimationFrame(animFrame); shownDps = 0; $('#dpsNum').textContent = '―'; $('#dpsSub').innerHTML = ''; return; }
-  const dps = dpsOf(cur.weapon, cur.armor.score);
-  animateNumber(dps);
-  renderMix();
+  const sec = $('section.dps');
+  if (!cur.armor) { cancelAnimationFrame(animFrame); shownDps = 0; $('#dpsNum').textContent = '―'; $('#dpsSub').textContent = ''; sec.classList.remove('wait'); return; }
+  if (esouPending()) { sec.classList.add('wait'); return; } // 絵装の計算が終わるまで、前の数字を薄くして待つ
+  sec.classList.remove('wait');
+  const calc = mainDps();
+  // 「攻略サイトの構成」を見ているときは、作れる構成のうち一番高い数字を出す
+  const db = state.view === 'db' && cur.dbBest ? cur.dbBest : null;
+  $('#dpsLbl').textContent = db ? '攻略サイトの構成の最高' : 'DPS目安';
+  animateNumber(db || calc);
+  const sub = $('#dpsSub');
+  if (db) sub.textContent = db < calc - 0.5 ? `計算の最強 ${fmtInt(calc)} より ${fmtPct((db / calc - 1) * 100)}` : '計算の最強と同じ';
+  else sub.textContent = `武器 ${cur.weapon ? fmtInt(cur.weapon.power) : '―'} × スキル ${mult(cur.armor.score).toFixed(2)}` + (cur.plan ? ` × 絵装 ${(1 + cur.plan.gain / 100).toFixed(2)}` : '');
   renderGoal();
-}
-// 数字の内訳の帯：武器 × スキル → 絵装込み（絵装は計算が終わったら drawEsou が入れる）
-function renderMix() {
-  const box = $('#dpsSub'); box.innerHTML = '';
-  if (!cur.armor) return;
-  const cell = (cls, lab, val) => el('span', { class: 'mixCell ' + cls }, el('span', { class: 'mixLab', text: lab }), el('b', { text: val }));
-  box.append(cell('w', '武器', cur.weapon ? fmtInt(cur.weapon.power) : '―'), cell('s', 'スキル', `×${mult(cur.armor.score).toFixed(2)}`));
-  if ($('#esouBlock').hidden) return;
-  const e = cur.esou && cur.esou.armor === cur.armor ? cur.esou : null;
-  box.append(cell('e', '絵装込み', e ? fmtInt(e.total) : '…'));
 }
 
 /* ---------- 計算の最強：武器＋防具5部位 ---------- */
@@ -1115,11 +1163,8 @@ function iconBox(key, label, yuko) {
 }
 function monIcon(series) { return iconBox(series, monLabel(series), series.startsWith('融光種')); }
 function gearRow(part, name, side, need, body) {
-  const parts = [].concat(name);
-  // 左はモンスターの印（武器は武器種の札）。部位は名前の上に小さく
-  const icon = parts[0] instanceof Element && parts[0].classList.contains('micon-box') ? parts.shift() : plate(part);
   return el('details', { class: 'row' },
-    el('summary', {}, icon, el('span', { class: 'rowMain gtext' }, el('span', { class: 'glab', text: part }), el('span', {}, ...parts)), el('span', { class: 'rowSide' + (need ? ' need' : ''), text: side })),
+    el('summary', {}, ...rowHead(part, name), el('span', { class: 'rowSide' + (need ? ' need' : ''), text: side })),
     el('div', { class: 'rowBody' }, ...body));
 }
 // 強化が要る所を朱の手書きの丸で囲む（Rough Notation、vendor/rough-notation）。描き直すたびに前の丸は消す
@@ -1206,7 +1251,7 @@ function renderResult() {
   }
   if (!shown.length) tot.append(el('p', { class: 'note', text: 'DPSに効くスキルが付く防具がまだありません。' }));
   if (b.setHits.length) { sn.hidden = false; sn.textContent = 'セットスキル：' + b.setHits.map(h => `${h.set}（${h.pieces}部位）で${h.skill}+${h.lv}`).join('、'); }
-  renderCandidates(b, cands);
+  if (esouPending()) cands.append(el('p', { class: 'note' }, waitDots())); else renderCandidates(b, cands);
 }
 // 強い装備の候補（1〜3位）。主なスキル（DPSを5%以上上げているもの）の組み合わせが同じものはまとめて、
 // 組み方の違う候補だけ並べる（弱点攻撃1→洞察1 のような小さな入れ替えだけの構成は出さない）
@@ -1228,7 +1273,7 @@ function renderCandidates(b, box) {
     const safe = pool.find(d => (d.without || []).includes(n));
     if (safe) list.splice(Math.min(list.length, 2), 1, safe);
   }
-  const top = dpsOf(cur.weapon, b.score);
+  const top = fullDps(cur.weapon, b.score, b.totals);
   // 見出しの1行は、DPSを5%以上上げている主なスキルだけ（効く順）。全部のスキルと防具は開くと出る
   // スキル名の途中では折り返さない（「・」の後ろでだけ折る）
   const mainLine = (d) => {
@@ -1238,7 +1283,7 @@ function renderCandidates(b, box) {
     return m.map((t, i) => el('span', { class: 'nw', text: `${t.skill}${t.lv}${i < m.length - 1 ? '・' : ''}` }));
   };
   list.slice(1).forEach((d, i) => { // 1位は上の装備そのものなので並べない
-    const dps = dpsOf(cur.weapon, d.score);
+    const dps = fullDps(cur.weapon, d.score, d.totals);
     box.append(el('details', { class: 'row two' },
       el('summary', {}, el('span', { class: 'rowMain erow' }, el('span', { class: 'erank', text: `${i + 2}位` }),
         el('span', { class: 'etext' }, el('span', { class: 'ename' }, ...mainLine(d)), d.without ? el('span', { class: 'esub', text: `${d.without.join('・')}なし` }) : null)),
@@ -1325,7 +1370,7 @@ function esouSearcher(c, sp, base, elem) {
       const s = { ...t };
       for (const sid of setIds) { const n = cnt[sid]; if (n) { const g = setAt[sid][Math.min(6, n)]; for (const f of F) s[f] += g[f]; } }
       const dps = dpsOfTot(s);
-      if (top.length < 6 || dps > top[top.length - 1].dps) { top.push({ dps, pick: [...pick] }); top.sort((a, b) => b.dps - a.dps); if (top.length > 6) top.length = 6; }
+      if (top.length < 6 || dps > top[top.length - 1].dps) { top.push({ dps, pick: [...pick], s }); top.sort((a, b) => b.dps - a.dps); if (top.length > 6) top.length = 6; }
     };
     const dfs = (start, left, cost) => {
       if (!left) { leaf(); return; }
@@ -1343,7 +1388,7 @@ function esouSearcher(c, sp, base, elem) {
       if (!cards) continue;
       const n = {}; if (core.sid) n[core.sid] = E.coreCount;
       for (const k of cand.pick) if (k.sid) n[k.sid] = (n[k.sid] || 0) + 1;
-      results.push({ dps: cand.dps, gain: (cand.dps / dps0 - 1) * 100, core, others: cand.pick.map((k, i) => ({ k, card: cards[i] })),
+      results.push({ dps: cand.dps, gain: (cand.dps / dps0 - 1) * 100, tot: cand.s, core, others: cand.pick.map((k, i) => ({ k, card: cards[i] })),
         sets: setIds.filter(sid => E.sets[sid].stages.some(g => g.count <= (n[sid] || 0))).map(sid => ({ sid, name: E.sets[sid].name, n: Math.max(...E.sets[sid].stages.filter(g => g.count <= n[sid]).map(g => g.count)) })) });
       break;
     }
@@ -1361,6 +1406,71 @@ function esouSearcher(c, sp, base, elem) {
   return { run(ms) { const t0 = performance.now(); while (ci < coreList.length && performance.now() - t0 < ms) runCore(coreList[ci++]); return ci < coreList.length ? null : finish(); } };
 }
 const esouCache = new Map();
+// ---- 数字はぜんぶ「絵装込み」 ----
+// 絵装が効くキャラか
+const esouOn = (c = currentChar()) => !!(DATA && DATA.esou && c && c.modelSkills && c.model);
+// 絵装の計算が終わるまでは、数字を出さない（装備だけの数字が一瞬出て入れ替わるのを避ける）
+const esouPending = () => esouOn() && !cur.esouDone;
+// 今の絵装（1位の5枚）を、その武器と防具に足したときの倍率
+const esouMult = (weapon, totals) => esouMultWith(cur.plan, currentChar(), weapon, totals);
+function esouMultWith(pl, c, weapon, totals) {
+  if (!pl || !totals) return 1;
+  const sp = specFor(c, pl.elem, weapon); if (!sp) return 1;
+  const b = specTotals(sp, totals), s = pl.tot;
+  const d0 = specDps(sp, b), d1 = specDps(sp, { D: b.D + s.D, U: b.U + s.U, A: b.A + s.A, P: (b.P || 0) + s.P, C: b.C, E: b.E });
+  return d0 > 0 ? d1 / d0 : 1;
+}
+const fullDps = (weapon, score, totals) => dpsOf(weapon, score) * esouMult(weapon, totals);
+const mainDps = () => (cur.armor && !esouPending() ? fullDps(cur.weapon, cur.armor.score, cur.armor.totals) : null);
+// 絵装まで入れると、ほかの候補の防具のほうが上になることがある（絵装が与ダメや属性を足すぶん、防具のスキルの値打ちが変わる）。
+// そのときは1位を入れ替えて、絵装を選び直す。スキルを指定しているときは、指定を崩さないように入れ替えない
+function trySwap() {
+  if (!cur.plan || !cur.armor || (cur.swaps || 0) >= 2 || Object.keys(wantsFor(currentChar())).length) return false;
+  let best = null, bv = fullDps(cur.weapon, cur.armor.score, cur.armor.totals) * 1.0005;
+  for (const d of [...(cur.variants || []), ...(cur.alts || [])]) {
+    if (cur.wasMain.has(d)) continue;
+    const v = fullDps(cur.weapon, d.score, d.totals);
+    if (v > bv) { bv = v; best = d; }
+  }
+  if (!best) return false;
+  cur.swaps = (cur.swaps || 0) + 1; cur.wasMain.add(cur.armor);
+  cur.alts = [cur.armor, ...(cur.alts || []).filter(d => d !== best)];
+  cur.variants = (cur.variants || []).filter(d => d !== best);
+  cur.armor = best;
+  cacheSolve(cur.key, { armor: cur.armor, alts: cur.alts, variants: cur.variants, free: cur.free });
+  return true;
+}
+// 防具の答えが出たあと・絵装の答えが出たあとに呼ぶ。絵装がまだなら薄くして待ち、出ていれば数字を全部出す
+function settleEsou() {
+  while (!esouPending() && trySwap()) renderResult();
+  if (esouPending()) { setCalc(true); renderMeter(); renderWants(); return; }
+  setCalc(false); refreshNumbers();
+}
+// 絵装の計算を待って、下の数字を出し直す
+function refreshNumbers() {
+  renderMeter();
+  if (cur.armor) { const cands = $('#candList'); cands.innerHTML = ''; renderCandidates(cur.armor, cands); }
+  renderWants();
+  if (cur.lastBuilds) renderBuilds(cur.lastBuilds);
+  if (cur.lastCompare) renderCompare(cur.lastCompare);
+  if (cur.lastNext) renderNext(cur.lastNext);
+  renderElemFold();
+}
+// ほかの属性の絵装は、裏で順に計算する
+const esouQ = []; let esouQRun = false;
+function esouAsync(key, mk, cb, el = false) {
+  if (esouCache.has(key)) { cb(esouCache.get(key)); return; }
+  esouQ.push({ key, mk, cb, el });
+  if (!esouQRun) { esouQRun = true; setTimeout(esouPump, 0); }
+}
+function esouPump() {
+  const j = esouQ[0];
+  if (!j) { esouQRun = false; return; }
+  j.s = j.s || j.mk();
+  const plans = j.s.run(8);
+  if (plans) { esouQ.shift(); if (esouCache.size > 40) esouCache.clear(); esouCache.set(j.key, plans); j.cb(plans); }
+  setTimeout(esouPump, 0);
+}
 const esouSetLine = (r) => r.sets.map(x => `${x.name.replace(/^絵装の/, '')}${x.n}`).join('・') || '―';
 // 絵装の印。同じモンスターの防具シリーズの印（icons/mon/）を使う。小型モンスターなど防具の無いものは、
 // icons/mon/絵装・名前.拡張子 を置けば出る（無ければ仮の印）
@@ -1378,15 +1488,9 @@ function esouIcon(card) {
 const esouNameEl = (name) => el('span', { class: 'ename' + (name.length >= 11 ? ' xl' : name.length >= 9 ? ' long' : ''), text: name });
 // サブステータスの札（属性は属性の色、会心は墨）
 function esouSubChips(subs, elem) {
-  const box = el('span', { class: 'subs' });
   const n = {}; for (const k of subs) n[k] = (n[k] || 0) + 1;
-  for (const k of ['U', 'A']) {
-    if (!n[k]) continue;
-    box.append(el('span', { class: 'sub', text: k === 'U' ? `${elem}属性` : '会心' })); // 朱は「強化が要る」だけに使うので、属性も墨で
-    if (n[k] > 1) box.append(el('span', { class: 'subN', text: `×${n[k]}` }));
-  }
-  if (!subs.length) box.append(el('span', { class: 'subN', text: '―' }));
-  return box;
+  const parts = ['U', 'A'].filter(k => n[k]).map(k => (k === 'U' ? `${elem}属性` : '会心') + (n[k] > 1 ? `×${n[k]}` : ''));
+  return el('span', { class: 'rowSide subs', text: parts.join('・') || '―' });
 }
 // 1枚＝1行：左の札（コア／コスト）、モンスターの印、名前とセット、右にサブステータス
 function esouRows(r, elem) {
@@ -1399,9 +1503,9 @@ function esouRows(r, elem) {
     return el('details', { class: 'row' },
       el('summary', {}, icon,
         el('span', { class: 'rowMain etext' },
-          el('span', { class: 'glab' }, core ? el('b', { class: 'coreTag', text: 'コア' }) : null, `コスト${cost}・${sid ? setShort(sid) : 'セットはどれでも'}`, card.season && !any ? el('span', { class: 'tagS', text: card.season }) : null),
+          el('span', { class: 'glab' }, core ? el('b', { class: 'coreTag', text: 'コア' }) : null, `コスト${cost}・${sid ? setShort(sid) : 'セットはどれでも'}${card.season && !any ? `・${card.season}` : ''}`),
           esouNameEl(any || esouName(card.name))),
-        el('span', { class: 'rowSide' }, esouSubChips(subs, elem))),
+        esouSubChips(subs, elem)),
       el('div', { class: 'rowBody' }, el('p', { text: `サブ　${subText(card, subs)}` }), ...body));
   };
   const core = r.core;
@@ -1422,16 +1526,19 @@ function esouRows(r, elem) {
 // 総当たりに少し時間がかかるので、装備を出したあとで、画面を止めないように少しずつ計算する（前の答えは薄くして残す）。
 // 計算の途中でキャラや相手を変えたら、古い計算は捨てる
 let esouJob = 0;
+const esouKey = (c, elem, target, weapon, armor) => JSON.stringify([c.id, elem, target, weapon && [weapon.w.name, weapon.r], armor.totals.map(t => [t.skill, t.lv]), state.fix]);
 function renderEsou() {
   const box = $('#esou'), blk = $('#esouBlock');
   if (!box) return;
   const job = ++esouJob;
   const c = currentChar(), b = cur.armor;
-  if (!DATA.esou || !b || !c.modelSkills || !c.model) { blk.hidden = true; renderMix(); return; }
-  blk.hidden = false; renderMix();
+  cur.plan = null; cur.esouDone = false;
+  if (!esouOn(c) || !b) { blk.hidden = true; cur.esouDone = true; return; }
+  blk.hidden = false;
   const elem = charElement(c), sp = specFor(c, elem, cur.weapon);
-  const key = JSON.stringify([c.id, elem, state.target, cur.weapon && [cur.weapon.w.name, cur.weapon.r], b.totals.map(t => [t.skill, t.lv]), state.fix]);
+  const key = esouKey(c, elem, state.target, cur.weapon, b);
   if (esouCache.has(key)) { drawEsou(esouCache.get(key)); return; }
+  $('section.dps').classList.add('wait');
   if (!box.firstChild) box.append(el('p', { class: 'note' }, waitDots()));
   box.classList.add('stale');
   const search = esouSearcher(c, sp, specTotals(sp, b.totals), elem);
@@ -1442,6 +1549,7 @@ function renderEsou() {
     if (esouCache.size > 40) esouCache.clear();
     esouCache.set(key, plans);
     drawEsou(plans);
+    settleEsou();
   };
   setTimeout(tick, 30);
 }
@@ -1450,8 +1558,10 @@ function drawEsou(plans) {
   blk.hidden = !plans.length;
   box.classList.remove('stale');
   box.innerHTML = ''; note.textContent = '';
-  if (!plans.length) { renderMix(); return; }
+  cur.esouDone = true; cur.plan = null;
+  if (!plans.length) return;
   const c = currentChar(), elem = charElement(c), E = DATA.esou, best = plans[0];
+  cur.plan = { elem, tot: best.tot, gain: best.gain };
   box.append(...esouRows(best, elem));
   const setBody = [];
   for (const x of best.sets) for (const g of E.sets[x.sid].stages) if (g.count <= x.n) setBody.push(el('p', { text: `${x.name} ${g.count}セット　${g.text}${g.rate ? `（発動率 ${Math.round(g.rate * 100)}% で計算）` : ''}` }));
@@ -1471,8 +1581,6 @@ function drawEsou(plans) {
         el('div', { class: 'rowBody esouAlt' }, ...esouRows(r, elem)))))));
   }
   note.textContent = 'レジェンド・Lv10 で計算';
-  cur.esou = { armor: cur.armor, total: dpsOf(cur.weapon, cur.armor.score) * (1 + best.gain / 100), gain: best.gain };
-  renderMix();
 }
 
 /* ---------- compare ---------- */
@@ -1486,9 +1594,11 @@ function compareAxes(c) {
     .sort((a, b) => b.max - a.max).slice(0, 5);
 }
 function renderCompare(rows) {
+  cur.lastCompare = rows;
+  if (esouPending()) return;
   const box = $('#compareList'); box.innerHTML = '';
   if (!rows || !rows.length) { box.append(el('p', { class: 'note', text: '比べられる構成がまだありません。' })); return; }
-  const dps = rows.map(r => dpsOf(cur.weapon, r.score));
+  const dps = rows.map(r => fullDps(cur.weapon, r.score, r.set.totals));
   const top = Math.max(...dps);
   rows.forEach((r, i) => {
     box.append(el('details', { class: 'row two' },
@@ -1499,14 +1609,18 @@ function renderCompare(rows) {
 }
 
 /* ---------- 次のランクで変わること ---------- */
+// 「次のランクで変わること」は、変わることがあるときだけ出す
+function syncNextFold() { $('#foldNext').hidden = !(cur.nextShown > 0 || cur.goalSame === false); }
 function renderNext(res) {
+  cur.lastNext = res;
+  if (esouPending()) return;
   const nl = $('#nextList'); nl.innerHTML = '';
   const c = currentChar();
-  const base = dpsOf(cur.weapon, cur.armor ? cur.armor.score : 0);
+  const base = cur.armor ? mainDps() : dpsOf(cur.weapon, 0);
   let last = base, shown = 0;
   for (const x of (res.milestones || [])) {
     const wb = weaponCands(c, { rank: x.rank })[0] || null;
-    const dps = dpsOf(wb, x.score);
+    const dps = fullDps(wb, x.score, x.totals);
     if (dps <= last + 0.5) continue;
     last = dps; shown++;
     const weaponUp = wb && cur.weapon && (wb.w.name !== cur.weapon.w.name || wb.r !== cur.weapon.r);
@@ -1517,15 +1631,16 @@ function renderNext(res) {
       el('summary', {}, el('span', { class: 'rowMain', text: x.label }), el('span', { class: 'rowSide', text: `${fmtInt(dps)}（${fmtPct((dps / base - 1) * 100)}）` })),
       el('div', { class: 'rowBody' }, x.why ? el('p', { text: x.why }) : null, el('p', { text: parts.join('　') || x.skills }))));
   }
-  if (!shown) nl.append(el('p', { class: 'note', text: 'この先ランクを上げても、いまの装備から変わりません。' }));
+  cur.nextShown = shown; syncNextFold();
 }
 function renderGoal() {
   const box = $('#goalBody'); box.innerHTML = '';
   const b = cur.goal;
-  if (!b) return;
+  if (!b || esouPending()) return;
   const gw = cur.goalWeapon;
-  const goal = dpsOf(gw, b.score);
-  const now = cur.armor ? dpsOf(cur.weapon, cur.armor.score) : 0;
+  const goal = fullDps(gw, b.score, b.totals);
+  const now = cur.armor ? mainDps() : 0;
+  cur.goalSame = !!now && goal <= now + 0.5; syncNextFold();
   box.append(el('p', { class: 'note', text: '全部の武器・防具が作れて、最大まで強化できたとき。' }),
     el('div', { class: 'rows' }, el('details', { class: 'row two' },
       el('summary', {}, el('span', { class: 'rowMain', text: '到達点' }), el('span', { class: 'rowSide', text: `${fmtInt(goal)}${now ? `（今は${Math.round((now / goal) * 100)}%）` : ''}` })),
@@ -1549,19 +1664,26 @@ function renderPriorities() {
     const lv = p.targetLv || arr.length;
     return { p, key, lv, w: arr.length ? arr[Math.min(lv, arr.length) - 1] : 0 };
   }).filter(({ key, w }) => !(w <= 0 && state.target !== 'yuko' && yukoOnly(key))).sort((a, b) => b.w - a.w);
-  for (const { p, key, lv, w } of items) {
-    list.append(el('details', { class: 'row two' },
+  const TOP = 6;
+  let rest = null;
+  items.forEach(({ p, key, lv, w }, i) => {
+    if (i === TOP) rest = el('div', { class: 'rows' });
+    (rest || list).append(el('details', { class: 'row two' },
       el('summary', {}, el('span', { class: 'rowMain', text: `${key} Lv${lv}` }), el('span', { class: 'rowSide', text: c.scoreMode === 'log' ? fmtGain(w) : '' })),
       el('div', { class: 'rowBody' }, p.reason ? el('p', { text: p.reason }) : null,
         p.sources && p.sources.length ? el('p', { text: '出典：' + p.sources.join('・') }) : null)));
-  }
+  });
   if (!items.length) list.append(el('p', { class: 'note', text: 'このキャラの優先スキルはまだ未登録です。' }));
   const sl = $('#sourceList'); sl.innerHTML = '';
-  if (c.note) sl.append(el('p', { text: c.note }));
+  const tail = el('div', { class: 'moreBody' }), prose = el('div', { class: 'prose' });
+  if (rest) tail.append(rest);
+  tail.append(prose);
+  if (rest || c.note || (c.sources && c.sources.length)) sl.append(el('details', { class: 'more' }, el('summary', { text: rest ? `ほかのスキル ${items.length - TOP}件と出典` : '出典' }), tail));
+  if (c.note) prose.append(el('p', { text: c.note }));
   if (c.sources && c.sources.length) {
     const p = el('p', {}, '参照：');
     c.sources.forEach((u, i) => p.append(el('a', { href: u.url || u, target: '_blank', rel: 'noopener', text: u.title || `[${i + 1}]` }), ' '));
-    sl.append(p);
+    prose.append(p);
   }
 }
 

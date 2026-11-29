@@ -412,7 +412,7 @@ function solveNext(msg, base, baseIds) {
     if (Wb !== W) top = rescore(top, W);
     const d = describe(top[0], W);
     out.push({ rank: m.rank, label: m.label, why: m.why, delta: top[0].score - base, score: top[0].score, wants: wantStatus(d, msg.wants),
-      changed: d.pieces.filter(p => !baseIds.has(p.id)).map(p => p.name), skills: d.totals.filter(t => t.value > 0.3).map(t => `${t.skill}${t.lv}`).join('・') });
+      changed: d.pieces.filter(p => !baseIds.has(p.id)).map(p => p.name), totals: d.totals, skills: d.totals.filter(t => t.value > 0.3).map(t => `${t.skill}${t.lv}`).join('・') });
   }
   return { milestones: out };
 }

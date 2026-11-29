@@ -31,7 +31,16 @@
   <!-- 「変更」で下から出る札：全キャラ・主人公の武器と属性・冒険ランク -->
   <dialog id="picker" class="sheet" aria-label="キャラとランクを選ぶ">
     <div class="sheetBody" tabindex="-1">
-      <div class="hdRow">
+      <h2 class="hd">冒険ランク</h2>
+      <div class="rankRow">
+        <button type="button" class="nudge" data-nudge="-1" aria-label="ランクを1下げる">−</button>
+        <span class="rankWrap"><input id="rank" type="range" min="1" max="60" step="1" value="1" aria-label="冒険ランク"><span class="notches" id="rankNotches" aria-hidden="true"></span></span>
+        <button type="button" class="nudge" data-nudge="1" aria-label="ランクを1上げる">＋</button>
+        <span class="rankVal" id="rankVal">1</span>
+      </div>
+      <p class="note" id="capNote"></p>
+      <div id="capFix"></div>
+      <div class="hdRow" id="charHd">
         <h2 class="hd">キャラ</h2>
         <button type="button" class="linkBtn" id="rosterEdit" aria-pressed="false">上に並べるキャラを選ぶ</button>
       </div>
@@ -42,15 +51,6 @@
         <h2 class="hd">属性</h2>
         <div class="chips" id="elementTabs"></div>
       </div>
-      <h2 class="hd">冒険ランク</h2>
-      <div class="rankRow">
-        <button type="button" class="nudge" data-nudge="-1" aria-label="ランクを1下げる">−</button>
-        <span class="rankWrap"><input id="rank" type="range" min="1" max="60" step="1" value="1" aria-label="冒険ランク"><span class="notches" id="rankNotches" aria-hidden="true"></span></span>
-        <button type="button" class="nudge" data-nudge="1" aria-label="ランクを1上げる">＋</button>
-        <span class="rankVal" id="rankVal">1</span>
-      </div>
-      <p class="note" id="capNote"></p>
-      <div id="capFix"></div>
       <button type="button" class="btn solid" id="pickDone">閉じる</button>
     </div>
   </dialog>
@@ -69,7 +69,7 @@
         <button type="button" data-target="normal" aria-pressed="true">通常</button><button type="button" data-target="yuko" aria-pressed="false">融光種</button>
       </div>
     </div>
-    <div class="mix" id="dpsSub"></div>
+    <p class="note" id="dpsSub"></p>
   </section>
 
   <section class="view" id="viewCalc" role="tabpanel" aria-labelledby="tabCalc">
