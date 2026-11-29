@@ -68,7 +68,7 @@ COLLECT = r"""
   const lum = (c) => .2126 * lin(c.r) + .7152 * lin(c.g) + .0722 * lin(c.b);
   const ratio = (a, b) => { const l1 = lum(a), l2 = lum(b); return (Math.max(l1, l2) + .05) / (Math.min(l1, l2) + .05); };
   const mix = (f, b, a) => ({ r: f.r * a + b.r * (1 - a), g: f.g * a + b.g * (1 - a), b: f.b * a + b.b * (1 - a), a: 1 });
-  const bgOf = (el) => { for (let e = el; e; e = e.parentElement) { const c = parse(getComputedStyle(e).backgroundColor); if (c && c.a > .5) return c; } return parse(getComputedStyle(document.documentElement).backgroundColor) || { r: 255, g: 255, b: 255, a: 1 }; };
+  const bgOf = (el) => { for (let e = el; e; e = e.parentElement) { if (e.matches('.seg button[aria-pressed="true"], .seg button[aria-selected="true"]')) { const s = parse(getComputedStyle(e.parentElement, '::before').backgroundColor); if (s && s.a > .5) return s; } /* 選んだ側は .seg::before の墨の札の上 */ const c = parse(getComputedStyle(e).backgroundColor); if (c && c.a > .5) return c; } return parse(getComputedStyle(document.documentElement).backgroundColor) || { r: 255, g: 255, b: 255, a: 1 }; };
   const opac = (el) => { let o = 1; for (let e = el; e; e = e.parentElement) o *= parseFloat(getComputedStyle(e).opacity); return o; };
   const seenEl = new Set();
   const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);

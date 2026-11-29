@@ -365,6 +365,36 @@ summary { -webkit-tap-highlight-color: transparent; }
 .candTop { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 50px; padding-right: 18px; }
 .candTop .rowMain { font-weight: 700; }
 
+/* ---------- 小さな動き ---------- */
+/* 切り替え：墨の札が選んだ側へすべる（:has が使えない端末では今までどおり） */
+.seg { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; position: relative; }
+.seg.wide { display: grid; }
+@supports selector(:has(*)) {
+  .seg::before { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 50%; background: var(--ink); transition: transform .22s var(--ease-out-3); }
+  .seg:has(button:nth-child(2):is([aria-pressed="true"], [aria-selected="true"]))::before { transform: translateX(100%); }
+  .seg button { position: relative; }
+  .seg button[aria-pressed="true"], .seg button[aria-selected="true"] { background: none; }
+}
+/* 読み込み中：装備の行の骨組みを先に出す（武器の行だけ出ている間と、何も無い間） */
+#gear:empty, .calc #gear:has(> :only-child)::after { overflow: hidden;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .5) 50%, transparent 70%) 150% 0 / 200% 100% no-repeat,
+    linear-gradient(var(--rule2), var(--rule2)) 16px 16px / 26px 52px repeat-y, linear-gradient(var(--rule2), var(--rule2)) 54px 19px / 46% 52px repeat-y;
+  animation: shimmer 1.3s linear infinite; }
+#gear:empty { min-height: 312px; }
+.calc #gear:has(> :only-child)::after { content: ''; display: block; height: 260px;
+  -webkit-mask: linear-gradient(#000 20px, transparent 20px) 0 16px / 100% 52px; mask: linear-gradient(#000 20px, transparent 20px) 0 16px / 100% 52px; }
+@keyframes shimmer { to { background-position: -50% 0, 16px 16px, 54px 19px; } }
+/* 届かない指定：欄を左右に揺らす */
+.want.shake { animation: shake .4s var(--ease-out-3); }
+@keyframes shake { 20% { transform: translateX(-6px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(2px); } }
+/* 下から短く出る知らせ */
+#toast { position: fixed; z-index: 40; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); margin: 0 auto; max-width: 420px; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 2px 6px 2px 16px;
+  background: var(--ink); color: var(--card); border-radius: 3px; box-shadow: var(--shadow-2); font-size: var(--f-m); opacity: 0; transform: translateY(12px); }
+#toast[hidden] { display: none; }
+#toast.in { opacity: 1; transform: none; transition: opacity .18s var(--ease-out-3), transform .22s var(--ease-out-3); }
+#toast.out { opacity: 0; transform: translateY(8px); transition: opacity .16s ease-in, transform .16s ease-in; }
+.toastUndo { flex: none; min-height: 44px; padding: 0 10px; color: var(--card); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; } }
 
 /* 絵装：左の札はコスト（コアは朱）、モンスターの印、名前の下にセット、右はサブステータスの札 */

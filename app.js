@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.11.29-2';
+const APP_VERSION = '2026.11.29-3';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -250,19 +250,39 @@ const skillMaxLv = (name) => { const sk = DATA.skills.skills.find(x => x.name ==
 let wantOpen = false, wantCat = '効く順', wantTimer = null, wantMode = 'in';
 // 外すスキル（全キャラ共通）。このスキルが1でも付く防具・組み合わせは使わない（体力が減る融光怪力など）
 const banList = () => (state.ban = state.ban || []);
-function setBan(name, on) {
+// 画面の下に短く出る知らせ。押し間違いは「元に戻す」で戻せる
+let toastTimer = null;
+function toast(text, undo) {
+  let t = $('#toast');
+  if (!t) { t = el('div', { id: 'toast', role: 'status' }); document.body.append(t); }
+  t.innerHTML = ''; t.classList.remove('out');
+  t.append(el('span', { text }));
+  if (undo) t.append(el('button', { type: 'button', class: 'toastUndo', onclick: () => { hideToast(); undo(); }, text: '元に戻す' }));
+  t.hidden = false; void t.offsetWidth; t.classList.add('in');
+  clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, 4500);
+}
+function hideToast() {
+  const t = $('#toast'); if (!t || t.hidden) return;
+  clearTimeout(toastTimer); t.classList.remove('in'); t.classList.add('out');
+  toastTimer = setTimeout(() => { t.hidden = true; t.classList.remove('out'); }, reduceMotion() ? 0 : 180);
+}
+function setBan(name, on, quiet) {
   const b = banList(), i = b.indexOf(name);
+  if (on && i < 0 && !quiet) toast(`${name}を外しました`, () => setBan(name, false, true));
   if (on && i < 0) b.push(name); if (!on && i >= 0) b.splice(i, 1);
   saveState();
   cur.armor = null; cur.free = null;
   renderWants();
   clearTimeout(wantTimer); wantTimer = setTimeout(() => { cur.elemDps = {}; solve(); }, 250);
 }
-function setWant(name, lv) {
+function setWant(name, lv, quiet) {
   const c = currentChar();
   state.wants = state.wants || {};
   const raw = (state.wants[c.id] = state.wants[c.id] || {});
   const k = wantKey(c, name);
+  const prev = raw[k] || 0;
+  if (!quiet && !prev && lv > 0) toast(`${name}を指定しました`, () => setWant(name, 0, true));
+  if (!quiet && prev && lv <= 0) toast(`${name}の指定を外しました`, () => setWant(name, prev, true));
   if (lv <= 0) delete raw[k]; else raw[k] = Math.min(lv, skillMaxLv(name));
   saveState();
   cur.armor = null; cur.free = null;
@@ -281,6 +301,7 @@ function armorSkillNames() {
   }
   return armorSkillSet;
 }
+let shook = '';
 const WANT_CATS = ['効く順', '火力', '会心', '弾・矢', '生存', 'その他'];
 function renderWants() {
   const c = currentChar();
@@ -288,19 +309,21 @@ function renderWants() {
   const wants = wantsFor(c);
   const names = Object.keys(wants);
   const got = new Map(((cur.armor && cur.armor.wants) || []).map(w => [w.skill, w.lv]));
-  let short = 0;
+  let short = 0, shakeNow = false;
   for (const name of names) {
     const lv = wants[name], max = skillMaxLv(name);
     const have = cur.armor ? Math.min(got.get(name) || 0, lv) : lv; // 計算中は指定どおりに描く
     const miss = have < lv; if (miss) short++;
     const plus = el('button', { type: 'button', class: 'step', 'aria-label': `${name}の指定を1上げる`, onclick: () => setWant(name, lv + 1), text: '＋' });
     if (lv >= max) plus.disabled = true;
-    box.append(el('div', { class: 'want' },
+    const shake = miss && shook !== cur.key; if (shake) shakeNow = true; // 届かない指定は、答えが出たときに1回だけ揺らす
+    box.append(el('div', { class: 'want' + (shake ? ' shake' : '') },
       el('div', { class: 'wantName' }, name, miss ? el('span', { class: 'note need', text: (names.length > 1 ? 'ほかの指定と合わせると' : '今のランクでは') + (have ? `Lv${have}まで` : '付けられない') }) : null),
       el('button', { type: 'button', class: 'step', 'aria-label': lv > 1 ? `${name}の指定を1下げる` : `${name}の指定を外す`, onclick: () => setWant(name, lv - 1), text: lv > 1 ? '−' : '×' }),
       el('div', { class: 'wantLv' }, pips(have, max, lv), el('span', { class: 'lv', text: `Lv${lv}以上` })),
       plus));
   }
+  if (shakeNow) shook = cur.key;
   for (const name of banList()) {
     box.append(el('div', { class: 'want ban' },
       el('div', { class: 'wantName' }, name),
