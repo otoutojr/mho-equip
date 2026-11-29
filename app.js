@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.11.29-1';
+const APP_VERSION = '2026.11.29-2';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -51,7 +51,7 @@ let reqId = 0;
 const cur = { armor: null, goal: null, weapon: null, goalWeapon: null, elemDps: {}, free: null };
 
 function loadState() {
-  const def = { char: 'hero', heroWeapon: 'hbg', heroElement: '火', rank: 1, target: 'normal', view: 'calc', seen: false, wants: {}, fix: { weapons: {}, armor: {}, rankCap: null } };
+  const def = { char: 'hero', heroWeapon: 'hbg', heroElement: '火', rank: 56, target: 'normal', view: 'calc', seen: false, wants: {}, fix: { weapons: {}, armor: {}, rankCap: null } };
   let had = false;
   try { had = !!localStorage.getItem(STORE_KEY); } catch {}
   let st;
