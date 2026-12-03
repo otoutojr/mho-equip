@@ -19,7 +19,7 @@ function compileSpec(sp) {
     if (i != null) by[i] = { n: t.D.length, D: t.D, U: t.U, A: t.A, C: t.C, E: t.E };
   }
   // 連動：need のスキルが lv 以上のとき、s のスキルに D を足す（背水の陣は融光怪力Lv3で常に発動）
-  const links = (sp.links || []).map(L => ({ s: DB.skillIndex.get(L.skill), need: DB.skillIndex.get(L.need), lv: L.lv, D: L.D }))
+  const links = (sp.links || []).map(L => ({ s: DB.skillIndex.get(L.skill), need: DB.skillIndex.get(L.need), lv: L.lv, D: L.D, block: L.block ? DB.skillIndex.get(L.block) ?? -1 : -1 }))
     .filter(L => L.s != null && L.need != null && L.D.length);
   const out = { ...sp, by, links, W0: null };
   out.dps0 = specDps(out, 0, 0, 0, 0, 0);
@@ -30,7 +30,7 @@ function linkD(lvOf) {
   let D = 0;
   for (const L of SPEC.links) {
     const a = lvOf(L.s);
-    if (a > 0 && lvOf(L.need) >= L.lv) D += L.D[Math.min(a, L.D.length) - 1];
+    if (a > 0 && lvOf(L.need) >= L.lv && !(L.block >= 0 && lvOf(L.block) > 0)) D += L.D[Math.min(a, L.D.length) - 1];
   }
   return D;
 }

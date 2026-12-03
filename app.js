@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.12.03-1';
+const APP_VERSION = '2026.12.03-2';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -431,7 +431,7 @@ function damageSpec(c, elem, weapon) {
     sp.skills[name] = t;
     if (def.link && levels.length && (def.kind || 'dmg') === 'dmg') {
       const k = (def.link.uptime ?? 1) - up; // 連動したときに増える発動率の分
-      sp.links.push({ skill: name, need: def.link.skill, lv: def.link.lv || 1,
+      sp.links.push({ skill: name, need: def.link.skill, lv: def.link.lv || 1, block: def.link.block || null,
         D: levels.map((l) => { const pct = l.pct || 0; return ((yuko ? (l.pctYuko ?? pct) : pct) || 0) * k * share; }) });
     }
   }
@@ -455,7 +455,7 @@ function specTotals(sp, totals) {
     const i = Math.min(t.lv, k.D.length) - 1;
     for (const f of 'DUACE') tot[f] += k[f][i];
   }
-  for (const L of sp.links || []) { const a = lvOf[L.skill] || 0; if (a > 0 && (lvOf[L.need] || 0) >= L.lv) tot.D += L.D[Math.min(a, L.D.length) - 1]; }
+  for (const L of sp.links || []) { const a = lvOf[L.skill] || 0; if (a > 0 && (lvOf[L.need] || 0) >= L.lv && !(L.block && lvOf[L.block])) tot.D += L.D[Math.min(a, L.D.length) - 1]; }
   return tot;
 }
 // スキルを1つだけ積んだときの伸び（候補の絞り込みと「効く順」の表示に使う。足し算なので、重ねたときはこれより少し小さくなる）
