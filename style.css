@@ -1,9 +1,11 @@
 /* 融光工房
    方針: 答え（DPSと装備）だけを見せる。キャラは上の帯で1回押して切り替え、ほかの選択は下から出る札に、比較や説明は下の折りたたみに入れる。
    見た目: 「受注書」。生成りの紙に墨の文字、強い色は朱と属性の色だけ。
-   - 飾りは減らす：枠は1本、見出しは罫線だけ、数字は明朝
-   - 属性の色（--el）は、判子と武器の札（と属性を選ぶ札）だけ。<html data-el="火"> で切り替わる
-   - 朱（--shu）は「強化が要る場所」と「届いていない指定」にだけ使う（火属性の赤と混ざらないように、ほかは墨と紙）
+   - 墨で塗るのは「いま選んでいるキャラ」だけ。画面の切り替え（相手・構成の出し方）は下線で示す
+   - 線は1種類：札に枠は付けず、行の間に細い線だけ。金額欄（DPS）だけ二重線
+   - 属性の色（--el）は、判子と武器の印（と属性を選ぶ札）だけ。<html data-el="火"> で切り替わる
+   - 朱（--shu）は「強化が要る場所」と「届いていない指定」にだけ使う（火属性の赤と混ざらないように、ほかは墨と紙）。丸で囲むのは、強化するといちばん伸びる1か所だけ
+   - 最初の1画面（iPhone の Safari、高さ664px）に、DPSと装備6つが全部入る
    - 計算中は前の答えを薄くして残し（.calc）、判子のまわりで点線が回る
    - 文字は5サイズ（48 / 22 / 17 / 15 / 13px）。見出しと数字は明朝（Shippori Mincho B1 ExtraBold を同梱）、本文はゴシック
    外から借りたもの（出どころとライセンスは THIRD_PARTY_NOTICES.md）:
@@ -50,7 +52,7 @@
   --ease-out-3: cubic-bezier(0, 0, .3, 1);
   --ease-spring-3: linear(0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1);
   /* 紙の粒：Open Props の --noise-* と同じ feTurbulence の SVG に、茶色の薄い斑点になる色行列を足したもの（180px の升を敷き詰める） */
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36  0 0 0 0 .27  0 0 0 0 .13  .45 0 0 0 -.19'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36  0 0 0 0 .27  0 0 0 0 .13  .17 0 0 0 -.075'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 [data-el="火"] { --el: #bf3f1a; --el-on: #ffffff; --el-text: #a93514; }
 [data-el="水"] { --el: #1f62ae; --el-on: #ffffff; --el-text: #1b5799; }
@@ -86,9 +88,8 @@ a { color: var(--ink); }
 .foot { padding: 0 4px; }
 .need { color: var(--shu); font-weight: 700; }
 
-/* 紙の札。frame は墨の枠（1本） */
+/* 紙の札 */
 .card { position: relative; background: var(--grain) 0 0 / 180px 180px, var(--card); border: 1px solid var(--rule); border-radius: 3px; box-shadow: var(--shadow-2); }
-.card.frame { border-color: var(--ink); box-shadow: var(--shadow-3); }
 
 /* 見出し：見出し ―――― */
 .hd { display: flex; align-items: center; gap: 8px; font: 700 var(--f-m)/1.4 var(--serif); letter-spacing: .08em; }
@@ -177,7 +178,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 #pickDone { margin-top: 8px; }
 
 /* DPS：数字と相手の切り替えを1行に。判子は札の右上、枠にかけて押す */
-.dps { display: flex; flex-direction: column; padding: 12px 16px 12px; }
+.dps { display: flex; flex-direction: column; }
 .dps .lbl { font-family: var(--serif); font-weight: 700; letter-spacing: .1em; color: var(--ink); }
 .dpsRow { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .dpsNum { min-width: 0; font: 700 clamp(38px, 12.2vw, var(--f-xl))/1.2 var(--serif); letter-spacing: -.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -200,7 +201,6 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 .seg { display: flex; border: 1px solid var(--ink); border-radius: 3px; background: var(--card); flex: none; overflow: hidden; }
 .seg button { min-height: 44px; padding: 0 14px; font-size: var(--f-m); font-weight: 500; }
 .seg button + button { border-left: 1px solid var(--ink); }
-.seg.wide button { flex: 1; font-family: var(--serif); font-weight: 700; letter-spacing: .04em; }
 .seg button[aria-pressed="true"], .seg button[aria-selected="true"] { background: var(--ink); color: var(--card); font-weight: 700; }
 .view { display: flex; flex-direction: column; gap: 22px; }
 .block { display: flex; flex-direction: column; gap: 8px; }
@@ -367,7 +367,6 @@ summary { -webkit-tap-highlight-color: transparent; }
 /* ---------- 小さな動き ---------- */
 /* 切り替え：墨の札が選んだ側へすべる（:has が使えない端末では今までどおり） */
 .seg { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; position: relative; }
-.seg.wide { display: grid; }
 @supports selector(:has(*)) {
   .seg::before { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 50%; background: var(--ink); transition: transform .22s var(--ease-out-3); }
   .seg:has(button:nth-child(2):is([aria-pressed="true"], [aria-selected="true"]))::before { transform: translateX(100%); }
@@ -397,9 +396,6 @@ summary { -webkit-tap-highlight-color: transparent; }
 .tickDown { animation: tickDown .22s var(--ease-out-3); }
 @keyframes tickUp { from { transform: translateY(55%); opacity: 0; } }
 @keyframes tickDown { from { transform: translateY(-55%); opacity: 0; } }
-/* 強化が要る数の札（朱は強化が要る所だけ） */
-.badge.pop { animation: pop .3s var(--ease-out-3); }
-@keyframes pop { from { transform: scale(.5); opacity: 0; } 60% { transform: scale(1.12); } }
 /* 計算中の3つの点 */
 .wait { display: inline-flex; gap: 6px; padding: 6px 0; vertical-align: middle; }
 .wait i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); animation: waitDot 1s ease-in-out infinite; }
@@ -452,11 +448,7 @@ summary { -webkit-tap-highlight-color: transparent; }
 .coreTag { padding: 1px 5px; border-radius: 2px; background: var(--ink); color: var(--card); font: 700 12px/1.3 var(--sans); }
 .altList { gap: 0; color: var(--ink); }
 .altList > .row + .row { border-top: 1px dotted var(--rule); }
-/* スキル：効く順の棒 */
-.rowMain.skl { display: flex; flex-direction: column; gap: 6px; padding: 10px 0; }
 .skl .lv { margin-left: 8px; }
-.bar { display: block; height: 6px; border-radius: 2px; background: var(--rule2); }
-.bar i { display: block; height: 6px; border-radius: 2px; background: var(--ink); }
 /* キャラを選ぶ札：選んだ札は帯と同じ墨 */
 #charTabs .chip.el[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--card); }
 #charTabs .chip.el[aria-pressed="true"] .eldot { background: var(--el); color: var(--el-on); box-shadow: 0 0 0 1.5px var(--card); }
@@ -469,7 +461,6 @@ summary { -webkit-tap-highlight-color: transparent; }
 /* 行の左：部位の札（墨）と印。装備は52px、攻略サイトの構成は同じ作りで少し詰める */
 .plate { border-color: var(--ink); color: var(--ink); }
 #gear .row > summary { grid-template-columns: 28px 32px minmax(0, 1fr) auto 12px; column-gap: 8px; min-height: 52px; }
-.rowMain.span2 { grid-column: span 2; }
 #gear summary > .micon-box, .rowStatic > .micon-box, #esou summary > .micon-box { margin-right: 0; }
 #gear summary :is(.micon, .seal), #esou > .row:not(.two) > summary :is(.micon, .seal) { width: 32px; height: 32px; }
 #gear summary .seal .ml { font-size: 11px; }
@@ -481,15 +472,126 @@ summary { -webkit-tap-highlight-color: transparent; }
 #esou > .row:not(.two) > .rowBody { padding-left: 42px; }
 .rowMain.etext { display: flex; flex-direction: column; gap: 1px; }
 .coreTag { flex: none; }
-/* 強化が要る数：朱の字だけ（塗った丸は属性の印と紛れるので使わない） */
-.badge { flex: none; color: var(--shu); font: 700 var(--f-s)/1.3 var(--sans); letter-spacing: 0; }
 /* 火は朱から少し橙へ離す */
 [data-el="火"] { --el: #c4501a; --el-on: #ffffff; --el-text: #a8400f; }
 /* 枠と小道具を引く：帯の札の枠、見出しの二重線、札の紙の粒と影 */
 .rchip:not([aria-pressed="true"]):not(.more) { border-color: transparent; }
 .hd::after { box-shadow: none; }
 .card { background: var(--card); box-shadow: none; }
-.card.frame { border-width: 1.5px; box-shadow: none; }
 .sheet { background: var(--card); }
 #prioList + .prose .more { padding: 0; }
 #sourceList .rows > * + * { border-top: 1px dotted var(--rule); }
+
+/* ---------- 2026.12.26-2：枠を引き、線を1種類に。金額欄・下線の切り替え・罫線を兼ねた棒・絵装のます目 ---------- */
+:root { --line: rgba(42, 32, 24, .13); }
+main { gap: 18px; }
+.top { min-height: 44px; }
+.rankBtn { border-color: transparent; }
+.card { border-color: transparent; border-radius: 4px; }
+.hd { font-size: var(--f-l); }
+.block > .hd { padding: 0 2px; }
+.hd::after { display: none; }
+.view { gap: 26px; }
+.block { gap: 10px; }
+.rows > * + *, .altList > .row + .row, #sourceList .rows > * + * { border-top: 1px solid var(--line); }
+.folds > .fold + .fold { border-top: 0; }
+.folds > .fold:not([hidden]) ~ .fold:not([hidden]) { border-top: 1px solid var(--line); }
+
+/* 下線の切り替え：選んだほうだけ墨の太字と下線 */
+.tabs { display: flex; }
+.tabs button { position: relative; min-height: 44px; padding: 0 12px; font-size: var(--f-m); color: var(--muted); }
+.tabs button::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 6px; height: 2px; background: var(--ink); transform: scaleX(0); transition: transform .22s var(--ease-out-3); }
+.tabs button:is([aria-pressed="true"], [aria-selected="true"]) { color: var(--ink); font-weight: 700; }
+.tabs button:is([aria-pressed="true"], [aria-selected="true"])::after { transform: none; }
+.tabs button:active { background: var(--fill); }
+@media (hover: hover) { .tabs button:hover { color: var(--ink); } }
+.tabs.wide { margin: -4px 0 -18px; border-bottom: 1px solid var(--rule); }
+#gear { border-radius: 0 0 4px 4px; }
+#viewDb { padding-top: 14px; }
+.tabs.wide button { flex: 1; font-family: var(--serif); font-weight: 700; letter-spacing: .04em; }
+.tabs.wide button::after { left: 0; right: 0; bottom: -1px; }
+
+/* 金額欄：左に項目名、右に相手。数字の下に二重線、右端に判子を重ねて押す */
+.dps { margin-top: -6px; }
+.dpsTop { display: flex; align-items: center; justify-content: space-between; margin-right: -12px; }
+.dps .lbl { font-size: var(--f-m); }
+.dpsRow { position: relative; padding: 0 84px 4px 0; border-bottom: 4px double var(--ink); }
+.dpsNum { font-size: clamp(46px, 15.6vw, 62px); line-height: 1.12; }
+.dps #dpsSub { padding-top: 6px; }
+.stamp { top: auto; right: 6px; bottom: -16px; width: 62px; height: 62px; border-width: 2px; background: none; box-shadow: none; outline: 1px solid currentColor; outline-offset: -6px; font-size: 27px; mix-blend-mode: multiply; }
+
+/* 装備：武器も防具も「部位・印・名前」の3列。強化の右は、先のレアと伸び */
+#gear .row > summary { min-height: 50px; }
+.wtile { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 4px; background: var(--el); color: var(--el-on); }
+.wtile .wicon { width: 22px; height: 22px; }
+.rowStatic .wtile { width: 26px; height: 26px; } .rowStatic .wtile .wicon { width: 18px; height: 18px; }
+.plate { border-color: transparent; width: 20px; font-size: var(--f-m); color: var(--muted); }
+#gear .row > summary { grid-template-columns: 20px 32px minmax(0, 1fr) auto 14px; column-gap: 10px; }
+#gear .rowBody { padding-left: 72px; }
+#gear .fixWrap { margin-left: 0; }
+.rowStatic { grid-template-columns: 20px 26px minmax(0, 1fr) auto; }
+.micon { border-color: var(--line); }
+#gear .rowSide.need { display: grid; justify-items: end; gap: 1px; line-height: 1.25; }
+.gain { font-size: 12px; font-weight: 400; color: var(--muted); }
+.gain:empty { display: none; }
+
+/* スキル：行の罫線が、そのまま効き目の棒になる */
+#skillTotals > * + * { border-top: 0; }
+#skillTotals .row > summary { min-height: 46px; background: linear-gradient(var(--ink), var(--ink)) left bottom / var(--w, 0%) 3px no-repeat, linear-gradient(var(--line), var(--line)) left bottom / 100% 1px no-repeat; }
+#skillTotals .row > .rowBody { padding-top: 10px; }
+#skillTotals { padding-bottom: 12px; }
+
+/* 絵装：5枚を1段に。同じセットは括弧でくくる */
+#esou > .tilesWrap { margin: 0; padding: 14px 8px 12px; }
+.tiles { display: flex; gap: 6px; }
+.tg { flex: var(--n) 1 0; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-content: start; }
+.tile { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 4px 0 6px; border-radius: 4px; }
+.tile[aria-expanded="true"] { background: var(--fill); }
+.tile:active { background: var(--fill); }
+.tIcon { position: relative; margin-bottom: 8px; }
+.tIcon .micon-box { margin: 0; }
+.tIcon :is(.micon, .seal) { width: 44px; height: 44px; }
+.tIcon .seal .ml { font-size: 13px; }
+.tIcon .seal .yb { display: none; }
+.tIcon .coreTag { position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%); white-space: nowrap; }
+.tIcon > .yk { position: absolute; right: -5px; top: -5px; width: 17px; height: 17px; margin: 0; font-size: 12px; box-shadow: 0 0 0 1px #b88a22; }
+.tName { font-size: 12px; line-height: 1.25; min-height: 2.5em; display: grid; align-content: center; text-align: center; letter-spacing: -.02em; word-break: keep-all; }
+.tCost { font-size: 12px; line-height: 1.3; color: var(--muted); }
+.tSet { grid-column: 1 / -1; margin: 2px 4px 0; padding-top: 12px; text-align: center; font: 700 var(--f-m)/1.2 var(--serif); letter-spacing: .04em;
+  background: linear-gradient(var(--ink), var(--ink)) 0 4px / 100% 1.5px no-repeat, linear-gradient(var(--ink), var(--ink)) 0 0 / 1.5px 5px no-repeat, linear-gradient(var(--ink), var(--ink)) 100% 0 / 1.5px 5px no-repeat; }
+.tSet.none { background: none; }
+.tileBody.rowBody { margin: 10px 4px 0; padding: 10px 12px; border-radius: 4px; background: var(--fill); }
+.tHead { color: var(--ink); font-weight: 700; font-size: var(--f-m); }
+.tSub { margin-top: 10px; text-align: center; font-size: var(--f-s); color: var(--muted); }
+.tSub b { color: var(--ink); }
+
+/* 下から出る札：強化上限の行に「直す」を並べる */
+.capRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 12px; margin-top: -4px; }
+#capFix:has(.fix) { flex-basis: 100%; }
+
+/* キャラ：顔のます目 */
+.faces { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.face { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 80px; padding: 8px 2px 7px; border-radius: 4px; font-size: var(--f-s); line-height: 1.2; }
+.face .cface, .face .eldot { width: 44px; height: 44px; border-width: 2px; }
+.face .eldot { font-size: 20px; }
+.face[aria-pressed="true"] { background: var(--ink); color: var(--card); font-weight: 700; }
+.face[aria-pressed="true"] .cface { border-color: var(--card); }
+.face:not([aria-pressed="true"]):active { background: var(--fill); }
+@media (hover: hover) { .face:not([aria-pressed="true"]):hover { background: var(--fill); } }
+
+/* 幅320pxの端末：切り替えと名前を1行に収める */
+@media (max-width: 350px) {
+  .tabs.wide button { padding: 0 4px; font-size: 14px; letter-spacing: 0; }
+  #gear .row > summary { column-gap: 7px; }
+  #gear .rowMain, .rowStatic .rowMain { font-size: 14px; }
+  .tiles { gap: 3px; }
+  .tName, .tCost { font-size: 11px; }
+}
+
+/* 主人公の武器（4列）と属性（5列）も、顔と同じます目 */
+#weaponTabs, #elementTabs { display: grid; gap: 6px; }
+#weaponTabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#elementTabs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+#weaponTabs .chip, #elementTabs .chip { flex-direction: column; justify-content: center; gap: 5px; min-height: 66px; padding: 6px 2px; border-color: transparent; font-size: var(--f-s); }
+#weaponTabs .chip .wicon { font-size: 26px; }
+#elementTabs .chip .eldot { width: 30px; height: 30px; font-size: var(--f-m); }

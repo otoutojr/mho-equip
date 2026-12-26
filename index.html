@@ -38,13 +38,12 @@
         <button type="button" class="nudge" data-nudge="1" aria-label="ランクを1上げる">＋</button>
         <span class="rankVal" id="rankVal">1</span>
       </div>
-      <p class="note" id="capNote"></p>
-      <div id="capFix"></div>
+      <div class="capRow"><p class="note" id="capNote"></p><div id="capFix"></div></div>
       <div class="hdRow" id="charHd">
         <h2 class="hd">キャラ</h2>
         <button type="button" class="linkBtn" id="rosterEdit" aria-pressed="false">上に並べるキャラを選ぶ</button>
       </div>
-      <div class="chips" id="charTabs"></div>
+      <div class="faces" id="charTabs"></div>
       <div class="pickSub" id="heroSel" hidden>
         <h2 class="hd">武器</h2>
         <div class="chips" id="weaponTabs"></div>
@@ -55,26 +54,29 @@
     </div>
   </dialog>
 
-  <div class="seg wide" role="tablist" aria-label="構成の出し方">
-    <button type="button" role="tab" id="tabCalc" aria-selected="true" aria-controls="viewCalc">計算の最強</button>
-    <button type="button" role="tab" id="tabDb" aria-selected="false" aria-controls="viewDb">攻略サイトの構成 <span id="dbCount"></span></button>
-  </div>
-
-  <section class="dps card frame" aria-live="polite">
-    <span class="stamp" id="elStamp" aria-hidden="true"></span>
-    <p class="lbl" id="dpsLbl">DPS目安</p>
-    <div class="dpsRow">
-      <p class="dpsNum" id="dpsNum">―</p>
-      <div class="seg" id="targetTabs" role="group" aria-label="相手">
+  <!-- 受注書の金額欄：相手を選ぶ → 数字に二重線 → 右端に属性の判子 -->
+  <section class="dps" aria-live="polite">
+    <div class="dpsTop">
+      <p class="lbl" id="dpsLbl">DPS目安</p>
+      <div class="tabs" id="targetTabs" role="group" aria-label="相手">
         <button type="button" data-target="normal" aria-pressed="true">通常</button><button type="button" data-target="yuko" aria-pressed="false">融光種</button>
       </div>
+    </div>
+    <div class="dpsRow">
+      <p class="dpsNum" id="dpsNum">―</p>
+      <span class="stamp" id="elStamp" aria-hidden="true"></span>
     </div>
     <p class="note" id="dpsSub"></p>
   </section>
 
+  <div class="tabs wide" role="tablist" aria-label="構成の出し方">
+    <button type="button" role="tab" id="tabCalc" aria-selected="true" aria-controls="viewCalc">計算の最強</button>
+    <button type="button" role="tab" id="tabDb" aria-selected="false" aria-controls="viewDb">攻略サイトの構成 <span id="dbCount"></span></button>
+  </div>
+
   <section class="view" id="viewCalc" role="tabpanel" aria-labelledby="tabCalc">
     <div class="block">
-      <h2 class="hd">装備<span class="badge" id="needBadge" hidden></span></h2>
+      <h2 class="vh">装備</h2>
       <div class="rows card" id="gear"></div>
       <p class="note foot" id="resultHint"></p>
     </div>

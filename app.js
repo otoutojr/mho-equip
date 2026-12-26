@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.12.26-1';
+const APP_VERSION = '2026.12.26-2';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -206,13 +206,13 @@ function renderPicker() {
   const eb = $('#rosterEdit');
   eb.setAttribute('aria-pressed', String(rosterEditing));
   eb.textContent = rosterEditing ? '選び終わる' : '上に並べるキャラを選ぶ';
-  const cchip = (label, elem, on, fn, face = null) => { const b = chip(label, on, fn, face || eldot(elem), 'chip el'); b.dataset.el = elem; return b; };
+  const cchip = (label, elem, on, fn, face = null) => { const b = chip(el('span', { text: label }), on, fn, face || eldot(elem), 'face'); b.dataset.el = elem; return b; };
   const elemOf = (c) => (HERO_ELEMENTS.includes(c.element) ? c.element : '無');
   if (rosterEditing) {
     // 押すたびに、上の帯に並べる・並べないが切り替わる（塗ってあるのが並べるキャラ）
     for (const c of uniqueChars()) {
       const on = ids.includes(c.id);
-      box.append(chip(c.name, on, () => { state.roster = on ? rosterIds().filter(x => x !== c.id) : [...rosterIds(), c.id]; saveState(); renderPicker(); renderRoster(); }, eldot(elemOf(c))));
+      box.append(cchip(c.name, elemOf(c), on, () => { state.roster = on ? rosterIds().filter(x => x !== c.id) : [...rosterIds(), c.id]; saveState(); renderPicker(); renderRoster(); }, charFace(c.name, elemOf(c))));
     }
   } else {
     box.append(cchip('主人公', heroElement(), state.char === 'hero', () => selectChar({ char: 'hero' }))); // 主人公は武器と属性を選ぶので開いたまま
@@ -948,8 +948,7 @@ const rarText = (base, r) => (r > base ? `レア${base} → ${r}` : `レア${r}`
 // 行の左：部位の札と、モンスターの印（武器は武器種の印）。計算の最強も攻略サイトの構成も同じ作り
 function rowHead(part, name) {
   const parts = [].concat(name);
-  // 武器の行は印を置かず、名前を印の列まで広げる（武器種は上の札に出ている）
-  if (part === '武器') return [el('span', { class: 'plate', text: '武' }), el('span', { class: 'rowMain span2' }, ...parts)];
+  if (part === '武器') return [el('span', { class: 'plate', text: '武' }), el('span', { class: 'micon-box' }, el('span', { class: 'wtile', 'aria-hidden': 'true' }, wicon(charWeaponType(currentChar())))), el('span', { class: 'rowMain' }, ...parts)];
   const icon = parts[0] instanceof Element && parts[0].classList.contains('micon-box') ? parts.shift() : el('span', { class: 'micon-box' });
   return [el('span', { class: 'plate', text: part }), icon, el('span', { class: 'rowMain' }, ...parts)];
 }
@@ -979,7 +978,8 @@ function renderBuildList(rows) {
   const items = list.map((b) => {
     const row = byKey.get(b.id);
     const openAt = buildOpenRank(b);
-    let wdef = b.weapon && b.weapon.name ? DATA.weapons.weapons.find(w => w.name === b.weapon.name) : null;
+    const wn = b.weapon ? (b.weapon.name || String(b.weapon.raw || '').replace(/[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+$/, '').trim()) : '';
+    let wdef = wn ? DATA.weapons.weapons.find(w => w.name === wn) : null;
     // サイトが派生前の名前で載せている武器（融光種アクアアサルト → 融光種ウォーターキャノンなど）は、強化先までたどる
     const wbase = wdef;
     for (let i = 0; wdef && i < 4 && (wdef.maxRarity || 0) < cap; i++) {
@@ -1131,7 +1131,7 @@ function renderMeter() {
   const calc = mainDps();
   // 「攻略サイトの構成」を見ているときは、作れる構成のうち一番高い数字を出す
   const db = state.view === 'db' && cur.dbBest ? cur.dbBest : null;
-  $('#dpsLbl').textContent = db ? '攻略サイトの構成の最高' : 'DPS目安';
+  $('#dpsLbl').textContent = db ? '攻略サイトの最高' : 'DPS目安';
   animateNumber(db || calc);
   const sub = $('#dpsSub');
   if (db) sub.textContent = db < calc - 0.5 ? `計算の最強 ${fmtInt(calc)} より ${fmtPct((db / calc - 1) * 100)}` : '計算の最強と同じ';
@@ -1167,12 +1167,50 @@ function iconBox(key, label, yuko) {
   return box;
 }
 function monIcon(series) { return iconBox(series, monLabel(series), series.startsWith('融光種')); }
-function gearRow(part, name, side, need, body) {
+function gearRow(part, name, side, need, body, key) {
+  const sideEl = need ? el('span', { class: 'rowSide need', 'data-k': key }, el('span', { class: 'to', text: side }), el('span', { class: 'gain' })) : el('span', { class: 'rowSide', text: side });
   return el('details', { class: 'row' },
-    el('summary', {}, ...rowHead(part, name), el('span', { class: 'rowSide' + (need ? ' need' : ''), text: side })),
+    el('summary', {}, ...rowHead(part, name), sideEl),
     el('div', { class: 'rowBody' }, ...body));
 }
-// 強化が要る所を朱の手書きの丸で囲む（Rough Notation、vendor/rough-notation）。描き直すたびに前の丸は消す
+// 強化するとDPSが何%上がるか：ほかはぜんぶ強化してあるとして、そこだけ生産したてのレアに戻したときとの差
+function upgradeGains() {
+  const c = currentChar(), wb = cur.weapon, b = cur.armor, out = {};
+  if (!wb || !b || !c.modelSkills) return out;
+  const elem = charElement(c), pl = cur.plan && cur.plan.tot;
+  const dps = (weapon, totals) => {
+    const sp = specFor(c, elem, weapon), t = specTotals(sp, totals);
+    if (pl) for (const f of 'DUAP') t[f] = (t[f] || 0) + pl[f];
+    return specDps(sp, t);
+  };
+  const full = dps(wb, b.totals), base = wb.w.baseRarity || 1;
+  const st0 = wb.r > base ? weaponStatsAt(wb.w, base) : null;
+  if (st0) out.weapon = full / dps({ ...wb, r: base, st: st0 }, b.totals) - 1;
+  for (const p of b.pieces) {
+    if (p.rarity <= p.baseRarity) continue;
+    const src = DATA.armor.series.flatMap(sr => sr.pieces).find(x => x.id === p.id); if (!src) continue;
+    const at = {}; // 生産したてのときのLv
+    for (const k of src.skills) if ((k.rarity ?? src.baseRarity) <= src.baseRarity) at[k.name] = Math.max(at[k.name] || 0, k.lv);
+    const now = Object.fromEntries(p.skills.map(k => [k.name, k.lv]));
+    const totals = b.totals.map(t => ({ skill: t.skill, lv: Math.min(t.max, (t.raw ?? t.lv) - (now[t.skill] || 0) + (at[t.skill] || 0)) }));
+    out[p.id] = full / dps(wb, totals) - 1;
+  }
+  return out;
+}
+// 行の右に「+13%」を添え、いちばん伸びる1か所だけを朱の丸で囲む（どこから強化するかがひと目で分かるように）
+function renderGains() {
+  const g = upgradeGains(), sides = [...document.querySelectorAll('#gear .rowSide.need')];
+  let top = null;
+  for (const s of sides) {
+    const v = g[s.dataset.k];
+    s.querySelector('.gain').textContent = v == null ? '' : v >= 1 ? `DPS ×${(1 + v).toFixed(1)}` : `DPS ${fmtPct(v * 100)}`;
+    s.classList.remove('first');
+    if (v != null && (!top || v > top.v)) top = { v, s };
+  }
+  if (top) top.s.classList.add('first');
+  queueMarks();
+}
+// 朱の手書きの丸（Rough Notation、vendor/rough-notation）。描き直すたびに前の丸は消す
 let needMarks = [], markQueued = false;
 function markNeeds() {
   markQueued = false;
@@ -1180,24 +1218,22 @@ function markNeeds() {
   if (!window.RoughNotation) return;
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const color = getComputedStyle(document.documentElement).getPropertyValue('--shu').trim() || '#b3311f';
-  for (const s of document.querySelectorAll('#gear .rowSide.need')) {
-    const a = RoughNotation.annotate(s, { type: 'circle', color, strokeWidth: 1.6, padding: [8, 7, 8, 10], animate: !reduce, animationDuration: 700 });
+  for (const s of document.querySelectorAll('#gear .rowSide.first')) {
+    const a = RoughNotation.annotate(s, { type: 'circle', color, strokeWidth: 1.6, padding: [6, 9, 6, 9], animate: !reduce, animationDuration: 700 });
     a.show(); needMarks.push(a);
     const svg = s.nextElementSibling; // Rough Notation は丸の SVG を対象のすぐ後ろに入れる。飾りなので読み上げない
     if (svg && svg.classList.contains('rough-annotation')) svg.setAttribute('aria-hidden', 'true');
   }
 }
 const queueMarks = () => { if (!markQueued) { markQueued = true; requestAnimationFrame(markNeeds); } };
-// 戻り値：強化が要る行の数
 function renderGear() {
   const c = currentChar();
   queueMarks();
   const box = $('#gear'); box.innerHTML = '';
-  let nNeed = 0;
   const wb = cur.weapon;
   if (wb) {
     const { w, r, st } = wb;
-    const need = r > (w.baseRarity || 1); if (need) nNeed++;
+    const need = r > (w.baseRarity || 1);
     const aff = st.affinity ?? w.affinity;
     const body = [el('p', { text: `${w.type}　攻撃${st.attack}・${w.element}${st.element || '―'}${aff ? `・会心${aff}%` : ''}${st.user ? '（自分で入力した数値）' : ''}` })];
     if (w.guild) body.push(el('p', { text: 'このランクで作れるほかの武器が無いので冒険団武器。モンスター武器が作れるようになったら乗り換え推奨。' }));
@@ -1207,25 +1243,23 @@ function renderGear() {
       if (alt) body.push(el('p', { text: `この属性で作っていなければ：${alt.w.name}（レア${alt.r}・実効${fmtInt(alt.power)}）` }));
     }
     body.push(fixToggle(() => weaponEditor(w.name, r)));
-    box.append(gearRow('武器', yukoLabel(w.name), rarText(w.baseRarity || 1, r), need, body));
+    box.append(gearRow('武器', yukoLabel(w.name), rarText(w.baseRarity || 1, r), need, body, 'weapon'));
   } else if (DATA.weapons) {
     box.append(el('p', { class: 'note', text: `このランクで作れる${charElement(c)}属性の${charWeaponType(c)}が見つかりません。` }));
   }
   const b = cur.armor;
-  if (!b) return nNeed;
+  if (!b) return;
   const capNow = rankCap();
-  const bd = $('#needBadge'), n0 = nNeed + b.pieces.filter(p => p.rarity > p.baseRarity).length;
-  if (bd.textContent !== (n0 ? `強化 ${n0}` : '')) { bd.textContent = n0 ? `強化 ${n0}` : ''; bd.hidden = !n0; if (n0) { bd.classList.remove('pop'); void bd.offsetWidth; bd.classList.add('pop'); } }
   for (const p of b.pieces) {
-    const need = p.rarity > p.baseRarity; if (need) nNeed++;
+    const need = p.rarity > p.baseRarity;
     const body = [el('p', { class: 'full', text: p.name }), el('p', { text: p.skills.map(k => `${k.name}${k.lv}`).join('・') || 'スキルなし' })];
     // スキルはレアp.rarityで揃う。それより上は、攻略サイトにスキルが載っているレア（docMax）までは増えないと分かっている
     if (capNow > p.rarity && p.docMax >= capNow) body.push(el('p', { text: 'これ以上強化しても、DPSに効くスキルは増えません。' }));
     if ((fixes().armor[p.id])) body.push(el('p', { text: 'この防具は、自分で直した数値を使っています。' }));
     body.push(fixToggle(() => armorEditor(p.part, p.id, Math.max(p.rarity, Math.min(capNow, armorRarMax(p))))));
-    box.append(gearRow(PART_JP[p.part], armorLabel(p), rarText(p.baseRarity, p.rarity), need, body));
+    box.append(gearRow(PART_JP[p.part], armorLabel(p), rarText(p.baseRarity, p.rarity), need, body, p.id));
   }
-  return nNeed;
+  renderGains();
 }
 function renderResult() {
   const b = cur.armor;
@@ -1247,8 +1281,7 @@ function renderResult() {
     const info = DATA.skills.skills.find(s => s.name === t.skill);
     const eff = info && info.levels && info.levels[t.lv - 1] ? info.levels[t.lv - 1].effect : '';
     tot.append(el('details', { class: 'row two' },
-      el('summary', {}, el('span', { class: 'rowMain skl' }, el('span', {}, t.skill, el('b', { class: 'lv', text: `Lv${t.lv}` })),
-        el('span', { class: 'bar', 'aria-hidden': 'true' }, el('i', { style: `width:${t.value > 0.05 ? Math.max(2, gainPct(t.value) / topGain * 100).toFixed(1) : 0}%` }))),
+      el('summary', { style: `--w:${t.value > 0.05 ? Math.max(1.5, gainPct(t.value) / topGain * 100).toFixed(1) : 0}%` }, el('span', { class: 'rowMain skl' }, t.skill, el('b', { class: 'lv', text: `Lv${t.lv}` })),
         el('span', { class: 'rowSide', text: t.value > 0.05 ? fmtGain(t.value) : '指定' })),
       el('div', { class: 'rowBody' }, eff ? el('p', { text: eff }) : null, el('p', { text: t.lv >= t.max ? 'これが最大Lv。' : `最大はLv${t.max}。` }),
         // 指定していないスキルは、ここから外せる（下の「スキルを指定」の一覧に入り、×で戻せる）
@@ -1453,7 +1486,7 @@ function settleEsou() {
 }
 // 絵装の計算を待って、下の数字を出し直す
 function refreshNumbers() {
-  renderMeter();
+  renderMeter(); renderGains();
   if (cur.armor) { const cands = $('#candList'); cands.innerHTML = ''; renderCandidates(cur.armor, cands); }
   renderWants();
   if (cur.lastBuilds) renderBuilds(cur.lastBuilds);
@@ -1496,6 +1529,46 @@ function esouSubChips(subs, elem) {
   const n = {}; for (const k of subs) n[k] = (n[k] || 0) + 1;
   const parts = ['U', 'A'].filter(k => n[k]).map(k => (k === 'U' ? `${elem}属性` : '会心') + (n[k] > 1 ? `×${n[k]}` : ''));
   return el('span', { class: 'rowSide subs', text: parts.join('・') || '―' });
+}
+// ます目に入る名前の折り返し位置（カタカナの途中で切れないように、言葉の切れ目で折る）
+const NAME_CUT = [/^(ドス)(?=.)/, /^(ディア)(?=ブロス)/, /^(ラド)(?=バル)/, /^(ツィツィ)(?=ヤ)/, /^(クシャル)(?=ダ)/, /^(パオ)(?=ウ)/, /^(アン)(?=ジャ)/, /^(ルガ・)(?=エ)/, /^(ヴォル)(?=ガ)/, /^(ネル)(?=ギ)/, /^(クルル)(?=ヤ)/, /^(ジュラ)(?=ト)/, /^(パジャプー)(?=.)/, /^(.+)(?=亜種$)/];
+function cutName(n) {
+  for (const r of NAME_CUT) { const m = n.match(r); if (m) return [m[1], el('wbr'), n.slice(m[1].length)]; }
+  return [n];
+}
+// 1位の5枚：同じセットを隣に並べて、下の括弧でセット名と枚数を示す。押すとその1枚の中身が下に出る
+function esouTiles(r, elem) {
+  const E = DATA.esou, rows = esouRows(r, elem); // 中身（サブ・固有効果・同じ役）は行の表示と同じものを使う
+  const list = [{ card: r.core.card, cost: r.core.card.cost, sid: r.core.sid, subs: r.core.subs, core: true }, ...r.others.map(o => ({ card: o.card, cost: o.k.cost, sid: o.k.sid, subs: o.k.subs, any: !o.k.sid }))]
+    .map((x, i) => ({ ...x, body: rows[i].querySelector('.rowBody') }));
+  const groups = [];
+  for (const x of list) { const k = x.any ? '' : x.sid || '-'; const g = groups.find(y => y.k === k); if (g) g.items.push(x); else groups.push({ k, items: [x] }); }
+  const subKey = (x) => [...x.subs].sort().join(''), same = list.every(x => subKey(x) === subKey(list[0]));
+  const subText = (x) => ['U', 'A'].map(k => [k, x.subs.filter(s => s === k).length]).filter(([, n]) => n).map(([k, n]) => (k === 'U' ? `${elem}属性` : '会心') + (n > 1 ? `×${n}` : '')).join('・') || '―';
+  const strip = el('div', { class: 'tiles' }), detail = el('div', { class: 'tileBody rowBody', id: 'esouDetail', hidden: '' });
+  const btns = [];
+  for (const g of groups) {
+    const box = el('div', { class: 'tg', style: `--n:${g.items.length}` });
+    for (const x of g.items) {
+      const full = esouName(x.card.name), yuko = full.startsWith('融光種');
+      let icon = esouIcon(x.card); if (x.any) { icon = iconBox(null, '任意', false); icon.firstChild.classList.add('any'); }
+      const b = el('button', { type: 'button', class: 'tile', 'aria-expanded': 'false', 'aria-controls': 'esouDetail', 'aria-label': `${x.core ? 'コア、' : ''}${x.any ? 'どの絵装でもよい' : full}、コスト${x.cost}、${subText(x)}` },
+        el('span', { class: 'tIcon' }, icon, x.core ? el('b', { class: 'coreTag', text: 'コア' }) : null, yuko && !x.any ? el('b', { class: 'yk', text: '光' }) : null),
+        el('span', { class: 'tName' }, ...(x.any ? ['どれでも'] : cutName(yuko ? full.slice(3) : full))),
+        el('span', { class: 'tCost', text: `コスト${x.cost}` }), same ? null : el('span', { class: 'tCost', text: subText(x).replace('属性', '') }));
+      b.addEventListener('click', () => {
+        const on = b.getAttribute('aria-expanded') !== 'true';
+        for (const y of btns) y.setAttribute('aria-expanded', 'false');
+        b.setAttribute('aria-expanded', String(on)); detail.hidden = !on; detail.innerHTML = '';
+        if (on) detail.append(el('p', { class: 'tHead', text: x.any ? 'どれでも' : full }), ...[...x.body.cloneNode(true).childNodes]);
+      });
+      btns.push(b); box.append(b);
+    }
+    const set = g.k && g.k !== '-' ? E.sets[g.k].name.replace(/^絵装の/, '') : '', n = g.items.length + (g.items.some(x => x.core) ? E.coreCount - 1 : 0);
+    box.append(el('span', { class: 'tSet' + (set ? '' : ' none') }, set ? `${set}${n}` : ''));
+    strip.append(box);
+  }
+  return el('div', { class: 'tilesWrap' }, strip, detail, same ? el('p', { class: 'tSub' }, 'サブは5枚とも ', el('b', { text: subText(list[0]) })) : null);
 }
 // 1枚＝1行：左の札（コア／コスト）、モンスターの印、名前とセット、右にサブステータス
 function esouRows(r, elem) {
@@ -1567,11 +1640,11 @@ function drawEsou(plans) {
   if (!plans.length) return;
   const c = currentChar(), elem = charElement(c), E = DATA.esou, best = plans[0];
   cur.plan = { elem, tot: best.tot, gain: best.gain };
-  box.append(...esouRows(best, elem));
+  box.append(esouTiles(best, elem));
   const setBody = [];
   for (const x of best.sets) for (const g of E.sets[x.sid].stages) if (g.count <= x.n) setBody.push(el('p', { text: `${x.name} ${g.count}セット　${g.text}${g.rate ? `（発動率 ${Math.round(g.rate * 100)}% で計算）` : ''}` }));
   box.append(el('details', { class: 'row two' },
-    el('summary', {}, el('span', { class: 'rowMain' }, 'セット　', el('b', { text: esouSetLine(best) })), el('span', { class: 'rowSide', text: `DPS ${fmtPct(best.gain)}` })),
+    el('summary', {}, el('span', { class: 'rowMain', text: 'セットの効果' }), el('span', { class: 'rowSide', text: `DPS ${fmtPct(best.gain)}` })),
     el('div', { class: 'rowBody' }, ...setBody)));
   // ほかの案（2位・3位）は1行に畳む
   const alts = plans.slice(1);
