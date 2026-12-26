@@ -871,8 +871,8 @@
      "name": "ジャグラスヘルム",
      "part": "head",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスジャグラスの抵抗",
      "orbTier": 1,
      "skills": [
@@ -900,6 +900,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -922,7 +932,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -930,8 +941,8 @@
      "name": "ジャグラスメイル",
      "part": "body",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスジャグラスの抵抗",
      "orbTier": 1,
      "skills": [
@@ -954,6 +965,16 @@
        "name": "節約術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -976,7 +997,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -984,8 +1006,8 @@
      "name": "ジャグラスアーム",
      "part": "arm",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスジャグラスの抵抗",
      "orbTier": 1,
      "skills": [
@@ -1013,6 +1035,11 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1035,7 +1062,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1043,8 +1071,8 @@
      "name": "ジャグラスコイル",
      "part": "waist",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスジャグラスの抵抗",
      "orbTier": 1,
      "skills": [
@@ -1062,6 +1090,16 @@
        "name": "好機・抜刀一閃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1080,7 +1118,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1088,8 +1127,8 @@
      "name": "ジャグラスグリーヴ",
      "part": "leg",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスジャグラスの抵抗",
      "orbTier": 1,
      "skills": [
@@ -1112,6 +1151,16 @@
        "name": "集中・満腹術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1130,7 +1179,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -1150,8 +1200,8 @@
      "name": "クルルヘルム",
      "part": "head",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "クルルヤックの閃撃",
      "orbTier": 1,
      "skills": [
@@ -1174,6 +1224,16 @@
        "name": "復活",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1196,7 +1256,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1258,8 +1319,8 @@
      "name": "クルルアーム",
      "part": "arm",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "クルルヤックの閃撃",
      "orbTier": 1,
      "skills": [
@@ -1282,6 +1343,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1304,7 +1375,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1312,8 +1384,8 @@
      "name": "クルルコイル",
      "part": "waist",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "クルルヤックの閃撃",
      "orbTier": 1,
      "skills": [
@@ -1346,6 +1418,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1365,7 +1447,8 @@
       "Gamerch",
       "gamewith.ai",
       "ゲーム画面とアウかる（mhnowcalc.com）のデータ（2026-11-21）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "conflicts": [
       {
@@ -1462,8 +1545,8 @@
      "name": "プケプケヘルム",
      "part": "head",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "プケプケの尻尾振り",
      "orbTier": 1,
      "skills": [
@@ -1491,6 +1574,11 @@
        "name": "警戒心",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1513,7 +1601,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1521,8 +1610,8 @@
      "name": "プケプケメイル",
      "part": "body",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "プケプケの尻尾振り",
      "orbTier": 1,
      "skills": [
@@ -1545,6 +1634,16 @@
        "name": "協力射撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1567,7 +1666,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1575,8 +1675,8 @@
      "name": "プケプケアーム",
      "part": "arm",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "プケプケの尻尾振り",
      "orbTier": 1,
      "skills": [
@@ -1599,6 +1699,11 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1621,7 +1726,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1629,8 +1735,8 @@
      "name": "プケプケコイル",
      "part": "waist",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "プケプケの尻尾振り",
      "orbTier": 1,
      "skills": [
@@ -1658,6 +1764,16 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1680,7 +1796,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1688,8 +1805,8 @@
      "name": "プケプケグリーヴ",
      "part": "leg",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "プケプケの尻尾振り",
      "orbTier": 1,
      "skills": [
@@ -1712,6 +1829,16 @@
        "name": "警戒心",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1730,7 +1857,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -1747,8 +1875,8 @@
      "name": "アロイヘルム",
      "part": "head",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "合金の風障",
      "orbTier": 1,
      "skills": [
@@ -1776,6 +1904,16 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力守勢",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力守勢",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1794,7 +1932,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1802,8 +1941,8 @@
      "name": "アロイメイル",
      "part": "body",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "合金の風障",
      "orbTier": 1,
      "skills": [
@@ -1826,6 +1965,16 @@
        "name": "協力強打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力強打",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1848,7 +1997,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1856,8 +2006,8 @@
      "name": "アロイアーム",
      "part": "arm",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "合金の風障",
      "orbTier": 1,
      "skills": [
@@ -1875,6 +2025,11 @@
        "name": "破壊王",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1893,7 +2048,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1901,8 +2057,8 @@
      "name": "アロイコイル",
      "part": "waist",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "合金の風障",
      "orbTier": 1,
      "skills": [
@@ -1925,6 +2081,16 @@
        "name": "協力強打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -1947,7 +2113,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -1955,8 +2122,8 @@
      "name": "アロイグリーヴ",
      "part": "leg",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "合金の風障",
      "orbTier": 1,
      "skills": [
@@ -1979,6 +2146,16 @@
        "name": "協力守勢",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力守勢",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2001,7 +2178,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -2079,8 +2257,8 @@
      "name": "ギルオスメイル",
      "part": "body",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "痺賊竜の不意打ち",
      "orbTier": 1,
      "skills": [
@@ -2103,6 +2281,16 @@
        "name": "雷の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2125,7 +2313,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2133,8 +2322,8 @@
      "name": "ギルオスアーム",
      "part": "arm",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "痺賊竜の不意打ち",
      "orbTier": 1,
      "skills": [
@@ -2162,6 +2351,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2184,7 +2383,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2320,8 +2520,8 @@
      "name": "ジュラヘルム",
      "part": "head",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の水御",
      "orbTier": 1,
      "skills": [
@@ -2349,6 +2549,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2371,7 +2581,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2379,8 +2590,8 @@
      "name": "ジュラメイル",
      "part": "body",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の水御",
      "orbTier": 1,
      "skills": [
@@ -2403,6 +2614,16 @@
        "name": "潮の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2425,7 +2646,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2433,8 +2655,8 @@
      "name": "ジュラアーム",
      "part": "arm",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の水御",
      "orbTier": 1,
      "skills": [
@@ -2462,6 +2684,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2480,7 +2712,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2488,8 +2721,8 @@
      "name": "ジュラコイル",
      "part": "waist",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の水御",
      "orbTier": 1,
      "skills": [
@@ -2512,6 +2745,16 @@
        "name": "協力チャージ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2530,7 +2773,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2538,8 +2782,8 @@
      "name": "ジュラグリーヴ",
      "part": "leg",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の水御",
      "orbTier": 1,
      "skills": [
@@ -2562,6 +2806,11 @@
        "name": "体力強化",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2584,7 +2833,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -2604,8 +2854,8 @@
      "name": "ボロスヘルム",
      "part": "head",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "土砂竜の泥障",
      "orbTier": 1,
      "skills": [
@@ -2633,6 +2883,16 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力強打",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2659,7 +2919,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2726,8 +2987,8 @@
      "name": "ボロスアーム",
      "part": "arm",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "土砂竜の泥障",
      "orbTier": 1,
      "skills": [
@@ -2745,6 +3006,11 @@
        "name": "弱点追撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2771,7 +3037,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2779,8 +3046,8 @@
      "name": "ボロスコイル",
      "part": "waist",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "土砂竜の泥障",
      "orbTier": 1,
      "skills": [
@@ -2803,6 +3070,16 @@
        "name": "協力強打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2829,7 +3106,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2837,8 +3115,8 @@
      "name": "ボロスグリーヴ",
      "part": "leg",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "土砂竜の泥障",
      "orbTier": 1,
      "skills": [
@@ -2861,6 +3139,16 @@
        "name": "警戒心",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力強打",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力強打",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2883,7 +3171,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -2900,8 +3189,8 @@
      "name": "チェーンヘッド",
      "part": "head",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "寒鉄錬成",
      "orbTier": 1,
      "skills": [
@@ -2924,6 +3213,16 @@
        "name": "冷気の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2938,7 +3237,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2946,8 +3246,8 @@
      "name": "チェーンベスト",
      "part": "body",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "寒鉄錬成",
      "orbTier": 1,
      "skills": [
@@ -2965,6 +3265,11 @@
        "name": "ポテンシャル解放",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -2983,7 +3288,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -2991,8 +3297,8 @@
      "name": "チェーングラブ",
      "part": "arm",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "寒鉄錬成",
      "orbTier": 1,
      "skills": [
@@ -3015,6 +3321,16 @@
        "name": "好機・溜め痛撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3029,7 +3345,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3037,8 +3354,8 @@
      "name": "チェーンベルト",
      "part": "waist",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "寒鉄錬成",
      "orbTier": 1,
      "skills": [
@@ -3066,6 +3383,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3084,7 +3411,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3092,8 +3420,8 @@
      "name": "チェーンパンツ",
      "part": "leg",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "寒鉄錬成",
      "orbTier": 1,
      "skills": [
@@ -3121,6 +3449,11 @@
        "name": "ガードテクニック",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3139,7 +3472,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -3156,8 +3490,8 @@
      "name": "ボーンヘルム",
      "part": "head",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "竜塚の神秘",
      "orbTier": 1,
      "skills": [
@@ -3185,6 +3519,11 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3203,7 +3542,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3211,8 +3551,8 @@
      "name": "ボーンメイル",
      "part": "body",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "竜塚の神秘",
      "orbTier": 1,
      "skills": [
@@ -3235,6 +3575,16 @@
        "name": "滅びの奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3253,7 +3603,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3261,8 +3612,8 @@
      "name": "ボーンアーム",
      "part": "arm",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "竜塚の神秘",
      "orbTier": 1,
      "skills": [
@@ -3285,6 +3636,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3303,7 +3664,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3356,8 +3718,8 @@
      "name": "ボーングリーヴ",
      "part": "leg",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "竜塚の神秘",
      "orbTier": 1,
      "skills": [
@@ -3385,6 +3747,16 @@
        "name": "警戒心",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3403,7 +3775,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -3420,8 +3793,8 @@
      "name": "ランゴヘルム",
      "part": "head",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨峰の絶縁",
      "orbTier": 1,
      "skills": [
@@ -3439,6 +3812,11 @@
        "name": "会心撃【属性】",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3461,7 +3839,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3469,8 +3848,8 @@
      "name": "ランゴメイル",
      "part": "body",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨峰の絶縁",
      "orbTier": 1,
      "skills": [
@@ -3488,6 +3867,11 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3510,7 +3894,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3518,8 +3903,8 @@
      "name": "ランゴアーム",
      "part": "arm",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨峰の絶縁",
      "orbTier": 1,
      "skills": [
@@ -3547,6 +3932,16 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3569,7 +3964,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3635,8 +4031,8 @@
      "name": "ランゴグリーヴ",
      "part": "leg",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨峰の絶縁",
      "orbTier": 1,
      "skills": [
@@ -3659,6 +4055,16 @@
        "name": "協力カウンター",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3685,7 +4091,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -3772,8 +4179,8 @@
      "name": "ジャナフメイル",
      "part": "body",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の灼炎",
      "orbTier": 1,
      "skills": [
@@ -3801,6 +4208,16 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3823,7 +4240,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3831,8 +4249,8 @@
      "name": "ジャナフアーム",
      "part": "arm",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の灼炎",
      "orbTier": 1,
      "skills": [
@@ -3855,6 +4273,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3877,7 +4305,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3885,8 +4314,8 @@
      "name": "ジャナフコイル",
      "part": "waist",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の灼炎",
      "orbTier": 1,
      "skills": [
@@ -3914,6 +4343,16 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3944,7 +4383,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -3952,8 +4392,8 @@
      "name": "ジャナフグリーヴ",
      "part": "leg",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の灼炎",
      "orbTier": 1,
      "skills": [
@@ -3976,6 +4416,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -3998,7 +4448,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -4018,8 +4469,8 @@
      "name": "融光種レイアヘルム",
      "part": "head",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雌火竜の感応",
      "orbTier": 1,
      "skills": [
@@ -4047,6 +4498,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4065,7 +4526,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4132,8 +4594,8 @@
      "name": "融光種レイアアーム",
      "part": "arm",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雌火竜の感応",
      "orbTier": 1,
      "skills": [
@@ -4156,6 +4618,16 @@
        "name": "空中特攻",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "空中特攻",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4182,7 +4654,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4190,8 +4663,8 @@
      "name": "融光種レイアコイル",
      "part": "waist",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雌火竜の感応",
      "orbTier": 1,
      "skills": [
@@ -4214,6 +4687,11 @@
        "name": "体力強化",
        "lv": 2,
        "rarity": 15
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4240,7 +4718,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4248,8 +4727,8 @@
      "name": "融光種レイアグリーヴ",
      "part": "leg",
      "baseRarity": 3,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雌火竜の感応",
      "orbTier": 1,
      "skills": [
@@ -4277,6 +4756,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4295,7 +4784,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -4315,8 +4805,8 @@
      "name": "融光種ジャグラスヘルム",
      "part": "head",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "賊竜の回避",
      "orbTier": 1,
      "skills": [
@@ -4344,6 +4834,16 @@
        "name": "協力チャージ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4367,7 +4867,8 @@
       "Gamerch",
       "gamewith.ai",
       "ゲーム画面とアウかる（mhnowcalc.com）のデータ（2026-11-21）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "conflicts": [
       {
@@ -4387,8 +4888,8 @@
      "name": "融光種ジャグラスメイル",
      "part": "body",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "賊竜の回避",
      "orbTier": 1,
      "skills": [
@@ -4416,6 +4917,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4438,7 +4949,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4446,8 +4958,8 @@
      "name": "融光種ジャグラスアーム",
      "part": "arm",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "賊竜の回避",
      "orbTier": 1,
      "skills": [
@@ -4470,6 +4982,16 @@
        "name": "集中・満腹術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4492,7 +5014,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4500,8 +5023,8 @@
      "name": "融光種ジャグラスコイル",
      "part": "waist",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "賊竜の回避",
      "orbTier": 1,
      "skills": [
@@ -4529,6 +5052,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4547,7 +5080,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4555,8 +5089,8 @@
      "name": "融光種ジャグラスグリーヴ",
      "part": "leg",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "賊竜の回避",
      "orbTier": 1,
      "skills": [
@@ -4579,6 +5113,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4597,7 +5141,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -4617,8 +5162,8 @@
      "name": "融光種プケプケヘルム",
      "part": "head",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "毒妖鳥の縄張り",
      "orbTier": 1,
      "skills": [
@@ -4646,6 +5191,11 @@
        "name": "植物専門家",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4668,7 +5218,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4676,8 +5227,8 @@
      "name": "融光種プケプケメイル",
      "part": "body",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "毒妖鳥の縄張り",
      "orbTier": 1,
      "skills": [
@@ -4705,6 +5256,16 @@
        "name": "環境の活用",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4727,7 +5288,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4735,8 +5297,8 @@
      "name": "融光種プケプケアーム",
      "part": "arm",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "毒妖鳥の縄張り",
      "orbTier": 1,
      "skills": [
@@ -4759,6 +5321,16 @@
        "name": "アイテム専門家",
        "lv": 2,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4781,7 +5353,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4789,8 +5362,8 @@
      "name": "融光種プケプケコイル",
      "part": "waist",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "毒妖鳥の縄張り",
      "orbTier": 1,
      "skills": [
@@ -4813,6 +5386,16 @@
        "name": "好機・気力",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4835,7 +5418,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4843,8 +5427,8 @@
      "name": "融光種プケプケグリーヴ",
      "part": "leg",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "毒妖鳥の縄張り",
      "orbTier": 1,
      "skills": [
@@ -4872,6 +5456,16 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4890,7 +5484,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -4907,8 +5502,8 @@
      "name": "パピメルテスタ",
      "part": "head",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "花蝶の親和",
      "orbTier": 1,
      "skills": [
@@ -4936,6 +5531,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "空中特攻",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -4954,7 +5559,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -4962,8 +5568,8 @@
      "name": "パピメルペット",
      "part": "body",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "花蝶の親和",
      "orbTier": 1,
      "skills": [
@@ -4986,6 +5592,16 @@
        "name": "協力カウンター",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5008,7 +5624,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5016,8 +5633,8 @@
      "name": "パピメルマーノ",
      "part": "arm",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "花蝶の親和",
      "orbTier": 1,
      "skills": [
@@ -5040,6 +5657,16 @@
        "name": "協力カウンター",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5058,7 +5685,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5066,8 +5694,8 @@
      "name": "パピメルアンカ",
      "part": "waist",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "花蝶の親和",
      "orbTier": 1,
      "skills": [
@@ -5085,6 +5713,16 @@
        "name": "協力射撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5107,7 +5745,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5115,8 +5754,8 @@
      "name": "パピメルガンバ",
      "part": "leg",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "花蝶の親和",
      "orbTier": 1,
      "skills": [
@@ -5139,6 +5778,16 @@
        "name": "空中特攻",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "空中特攻",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5161,7 +5810,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -5223,8 +5873,8 @@
      "name": "レザーベスト",
      "part": "body",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "複合ファイバー",
      "orbTier": 1,
      "skills": [
@@ -5247,6 +5897,16 @@
        "name": "復活",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5265,7 +5925,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5273,8 +5934,8 @@
      "name": "レザーグラブ",
      "part": "arm",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "複合ファイバー",
      "orbTier": 1,
      "skills": [
@@ -5297,6 +5958,16 @@
        "name": "流転・貫通撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5315,7 +5986,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5323,8 +5995,8 @@
      "name": "レザーベルト",
      "part": "waist",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "複合ファイバー",
      "orbTier": 1,
      "skills": [
@@ -5342,6 +6014,11 @@
        "name": "融光感知",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5360,7 +6037,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5368,8 +6046,8 @@
      "name": "レザーパンツ",
      "part": "leg",
      "baseRarity": 1,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "複合ファイバー",
      "orbTier": 1,
      "skills": [
@@ -5397,6 +6075,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5415,7 +6103,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -5435,8 +6124,8 @@
      "name": "カガチヘルム",
      "part": "head",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の雷鎧",
      "orbTier": 2,
      "skills": [
@@ -5464,6 +6153,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5490,7 +6189,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5498,8 +6198,8 @@
      "name": "カガチメイル",
      "part": "body",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の雷鎧",
      "orbTier": 2,
      "skills": [
@@ -5527,6 +6227,16 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5549,7 +6259,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5557,8 +6268,8 @@
      "name": "カガチアーム",
      "part": "arm",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の雷鎧",
      "orbTier": 2,
      "skills": [
@@ -5581,6 +6292,16 @@
        "name": "ポテンシャル解放",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5607,7 +6328,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5615,8 +6337,8 @@
      "name": "カガチコイル",
      "part": "waist",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の雷鎧",
      "orbTier": 2,
      "skills": [
@@ -5639,6 +6361,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5661,7 +6393,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5669,8 +6402,8 @@
      "name": "カガチグリーヴ",
      "part": "leg",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の雷鎧",
      "orbTier": 2,
      "skills": [
@@ -5693,6 +6426,16 @@
        "name": "好機・気力",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5715,7 +6458,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -5735,8 +6479,8 @@
      "name": "融光種ジャナフヘルム",
      "part": "head",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の怒り",
      "orbTier": 2,
      "skills": [
@@ -5759,6 +6503,16 @@
        "name": "好機・抜刀一閃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5789,7 +6543,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5797,8 +6552,8 @@
      "name": "融光種ジャナフメイル",
      "part": "body",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の怒り",
      "orbTier": 2,
      "skills": [
@@ -5821,6 +6576,16 @@
        "name": "狩人の第六感",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5843,7 +6608,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5851,8 +6617,8 @@
      "name": "融光種ジャナフアーム",
      "part": "arm",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の怒り",
      "orbTier": 2,
      "skills": [
@@ -5880,6 +6646,11 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5902,7 +6673,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5910,8 +6682,8 @@
      "name": "融光種ジャナフコイル",
      "part": "waist",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の怒り",
      "orbTier": 2,
      "skills": [
@@ -5934,6 +6706,16 @@
        "name": "好機・溜め痛撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -5964,7 +6746,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -5972,8 +6755,8 @@
      "name": "融光種ジャナフグリーヴ",
      "part": "leg",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "蛮顎竜の怒り",
      "orbTier": 2,
      "skills": [
@@ -6001,6 +6784,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6023,7 +6816,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -6040,8 +6834,8 @@
      "name": "タロスヘルム",
      "part": "head",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨甲の力",
      "orbTier": 1,
      "skills": [
@@ -6059,6 +6853,16 @@
        "name": "会心撃【属性】",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6081,7 +6885,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6089,8 +6894,8 @@
      "name": "タロスメイル",
      "part": "body",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨甲の力",
      "orbTier": 1,
      "skills": [
@@ -6113,6 +6918,16 @@
        "name": "集中・満腹術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6135,7 +6950,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6143,8 +6959,8 @@
      "name": "タロスアーム",
      "part": "arm",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨甲の力",
      "orbTier": 1,
      "skills": [
@@ -6172,6 +6988,16 @@
        "name": "警戒心",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6194,7 +7020,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6202,8 +7029,8 @@
      "name": "タロスコイル",
      "part": "waist",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨甲の力",
      "orbTier": 1,
      "skills": [
@@ -6226,6 +7053,16 @@
        "name": "滅びの奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6252,7 +7089,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6260,8 +7098,8 @@
      "name": "タロスグリーヴ",
      "part": "leg",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "巨甲の力",
      "orbTier": 1,
      "skills": [
@@ -6279,6 +7117,11 @@
        "name": "会心撃【属性】",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6305,7 +7148,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -6325,8 +7169,8 @@
      "name": "融光種クルルヘルム",
      "part": "head",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "掻鳥の巧技",
      "orbTier": 2,
      "skills": [
@@ -6349,6 +7193,11 @@
        "name": "高圧ガード",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6371,7 +7220,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6379,8 +7229,8 @@
      "name": "融光種クルルメイル",
      "part": "body",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "掻鳥の巧技",
      "orbTier": 2,
      "skills": [
@@ -6403,6 +7253,16 @@
        "name": "集中・精神統一",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6425,7 +7285,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6433,8 +7294,8 @@
      "name": "融光種クルルアーム",
      "part": "arm",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "掻鳥の巧技",
      "orbTier": 2,
      "skills": [
@@ -6457,6 +7318,16 @@
        "name": "徹底追撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6479,7 +7350,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6487,8 +7359,8 @@
      "name": "融光種クルルコイル",
      "part": "waist",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "掻鳥の巧技",
      "orbTier": 2,
      "skills": [
@@ -6516,6 +7388,16 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6534,7 +7416,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6542,8 +7425,8 @@
      "name": "融光種クルルグリーヴ",
      "part": "leg",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "掻鳥の巧技",
      "orbTier": 2,
      "skills": [
@@ -6571,6 +7454,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6589,7 +7482,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -6609,8 +7503,8 @@
      "name": "融光種ボロスヘルム",
      "part": "head",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "土砂竜の堅守",
      "orbTier": 2,
      "skills": [
@@ -6638,6 +7532,16 @@
        "name": "警戒心",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・装填",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・装填",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6664,7 +7568,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6721,8 +7626,8 @@
      "name": "融光種ボロスアーム",
      "part": "arm",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "土砂竜の堅守",
      "orbTier": 2,
      "skills": [
@@ -6750,6 +7655,16 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力強打",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力強打",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6776,7 +7691,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6784,8 +7700,8 @@
      "name": "融光種ボロスコイル",
      "part": "waist",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "土砂竜の堅守",
      "orbTier": 2,
      "skills": [
@@ -6808,6 +7724,16 @@
        "name": "集中・装填",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6834,7 +7760,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6908,8 +7835,8 @@
      "name": "融光種ジュラヘルム",
      "part": "head",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の癒流",
      "orbTier": 2,
      "skills": [
@@ -6932,6 +7859,16 @@
        "name": "狩人の第六感",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -6954,7 +7891,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -6962,8 +7900,8 @@
      "name": "融光種ジュラメイル",
      "part": "body",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の癒流",
      "orbTier": 2,
      "skills": [
@@ -6991,6 +7929,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7013,7 +7961,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7021,8 +7970,8 @@
      "name": "融光種ジュラアーム",
      "part": "arm",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の癒流",
      "orbTier": 2,
      "skills": [
@@ -7050,6 +7999,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7068,7 +8027,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7076,8 +8036,8 @@
      "name": "融光種ジュラコイル",
      "part": "waist",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の癒流",
      "orbTier": 2,
      "skills": [
@@ -7100,6 +8060,16 @@
        "name": "流転・貫通撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7118,7 +8088,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7126,8 +8097,8 @@
      "name": "融光種ジュラグリーヴ",
      "part": "leg",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "泥魚竜の癒流",
      "orbTier": 2,
      "skills": [
@@ -7150,6 +8121,16 @@
        "name": "潮の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7172,7 +8153,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -7247,8 +8229,8 @@
      "name": "レイアメイル",
      "part": "body",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雌火竜の強躯",
      "orbTier": 2,
      "skills": [
@@ -7276,6 +8258,16 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "空中特攻",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "空中特攻",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7298,7 +8290,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7306,8 +8299,8 @@
      "name": "レイアアーム",
      "part": "arm",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雌火竜の強躯",
      "orbTier": 2,
      "skills": [
@@ -7335,6 +8328,16 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7361,7 +8364,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7432,8 +8436,8 @@
      "name": "レイアグリーヴ",
      "part": "leg",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雌火竜の強躯",
      "orbTier": 2,
      "skills": [
@@ -7456,6 +8460,11 @@
        "name": "狩人の第六感",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7474,7 +8483,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -7494,8 +8504,8 @@
      "name": "レウスヘルム",
      "part": "head",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の弱点撃破",
      "orbTier": 2,
      "skills": [
@@ -7518,6 +8528,16 @@
        "name": "炎の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7536,7 +8556,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7544,8 +8565,8 @@
      "name": "レウスメイル",
      "part": "body",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の弱点撃破",
      "orbTier": 2,
      "skills": [
@@ -7568,6 +8589,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7590,7 +8621,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7598,8 +8630,8 @@
      "name": "レウスアーム",
      "part": "arm",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の弱点撃破",
      "orbTier": 2,
      "skills": [
@@ -7622,6 +8654,11 @@
        "name": "本気",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7648,7 +8685,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7719,8 +8757,8 @@
      "name": "レウスグリーヴ",
      "part": "leg",
      "baseRarity": 6,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の弱点撃破",
      "orbTier": 2,
      "skills": [
@@ -7748,6 +8786,11 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7766,7 +8809,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -7783,8 +8827,8 @@
      "name": "ハイメタヘルム",
      "part": "head",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "鉱脈の静寂",
      "orbTier": 1,
      "skills": [
@@ -7802,6 +8846,11 @@
        "name": "闘志",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7820,7 +8869,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7828,8 +8878,8 @@
      "name": "ハイメタメイル",
      "part": "body",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "鉱脈の静寂",
      "orbTier": 1,
      "skills": [
@@ -7857,6 +8907,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7871,7 +8931,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7879,8 +8940,8 @@
      "name": "ハイメタアーム",
      "part": "arm",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "鉱脈の静寂",
      "orbTier": 1,
      "skills": [
@@ -7908,6 +8969,11 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7926,7 +8992,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7934,8 +9001,8 @@
      "name": "ハイメタコイル",
      "part": "waist",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "鉱脈の静寂",
      "orbTier": 1,
      "skills": [
@@ -7963,6 +9030,11 @@
        "name": "防護",
        "lv": 2,
        "rarity": 15
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -7985,7 +9057,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -7993,8 +9066,8 @@
      "name": "ハイメタグリーヴ",
      "part": "leg",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "鉱脈の静寂",
      "orbTier": 1,
      "skills": [
@@ -8022,6 +9095,16 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8044,7 +9127,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -8061,8 +9145,8 @@
      "name": "オウビートテスタ",
      "part": "head",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "一角の神秘",
      "orbTier": 1,
      "skills": [
@@ -8085,6 +9169,16 @@
        "name": "好機・気力",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8103,7 +9197,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -8111,8 +9206,8 @@
      "name": "オウビートペット",
      "part": "body",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "一角の神秘",
      "orbTier": 1,
      "skills": [
@@ -8140,6 +9235,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "集中・装填",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8162,7 +9267,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -8225,8 +9331,8 @@
      "name": "オウビートアンカ",
      "part": "waist",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "一角の神秘",
      "orbTier": 1,
      "skills": [
@@ -8244,6 +9350,16 @@
        "name": "無垢",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8266,7 +9382,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "conflicts": [
       {
@@ -8294,8 +9411,8 @@
      "name": "オウビートガンバ",
      "part": "leg",
      "baseRarity": 4,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "一角の神秘",
      "orbTier": 1,
      "skills": [
@@ -8318,6 +9435,16 @@
        "name": "集中・装填",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "集中・装填",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8340,7 +9467,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -8462,8 +9590,8 @@
      "name": "インゴットアーム",
      "part": "arm",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "インゴットの耐爆",
      "orbTier": 2,
      "skills": [
@@ -8486,6 +9614,16 @@
        "name": "協力守勢",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力守勢",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8504,7 +9642,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -8512,8 +9651,8 @@
      "name": "インゴットコイル",
      "part": "waist",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "インゴットの耐爆",
      "orbTier": 2,
      "skills": [
@@ -8541,6 +9680,16 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力守勢",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力守勢",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8559,7 +9708,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -8567,8 +9717,8 @@
      "name": "インゴットグリーヴ",
      "part": "leg",
      "baseRarity": 5,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "インゴットの耐爆",
      "orbTier": 2,
      "skills": [
@@ -8596,6 +9746,16 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8614,7 +9774,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -8744,8 +9905,8 @@
      "name": "冒険者アーム",
      "part": "arm",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "荒野マスタリー",
      "orbTier": 1,
      "skills": [
@@ -8763,6 +9924,11 @@
        "name": "弱点攻撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8785,7 +9951,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -8793,8 +9960,8 @@
      "name": "冒険者コイル",
      "part": "waist",
      "baseRarity": 2,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "荒野マスタリー",
      "orbTier": 1,
      "skills": [
@@ -8822,6 +9989,11 @@
        "name": "環境の活用",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8848,7 +10020,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -8921,8 +10094,8 @@
      "name": "融光種カガチヘルム",
      "part": "head",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の激昂",
      "orbTier": 3,
      "skills": [
@@ -8950,6 +10123,16 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -8976,7 +10159,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -8984,8 +10168,8 @@
      "name": "融光種カガチメイル",
      "part": "body",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の激昂",
      "orbTier": 3,
      "skills": [
@@ -9003,6 +10187,16 @@
        "name": "闘志",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9025,7 +10219,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9033,8 +10228,8 @@
      "name": "融光種カガチアーム",
      "part": "arm",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の激昂",
      "orbTier": 3,
      "skills": [
@@ -9062,6 +10257,11 @@
        "name": "壁登りの達人",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9088,7 +10288,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9096,8 +10297,8 @@
      "name": "融光種カガチコイル",
      "part": "waist",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の雷鎧",
      "orbTier": 3,
      "skills": [
@@ -9120,6 +10321,11 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9142,7 +10348,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9150,8 +10357,8 @@
      "name": "融光種カガチグリーヴ",
      "part": "leg",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "飛雷竜の雷鎧",
      "orbTier": 3,
      "skills": [
@@ -9174,6 +10381,16 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9196,7 +10413,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -9216,8 +10434,8 @@
      "name": "融光種ギルオスヘルム",
      "part": "head",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスギルオスの統率",
      "orbTier": 3,
      "skills": [
@@ -9245,6 +10463,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9271,7 +10499,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9279,8 +10508,8 @@
      "name": "融光種ギルオスメイル",
      "part": "body",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスギルオスの統率",
      "orbTier": 3,
      "skills": [
@@ -9303,6 +10532,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9325,7 +10564,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9333,8 +10573,8 @@
      "name": "融光種ギルオスアーム",
      "part": "arm",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスギルオスの統率",
      "orbTier": 3,
      "skills": [
@@ -9357,6 +10597,16 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9379,7 +10629,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9387,8 +10638,8 @@
      "name": "融光種ギルオスコイル",
      "part": "waist",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "ドスギルオスの統率",
      "orbTier": 3,
      "skills": [
@@ -9416,6 +10667,16 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "痛打",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9446,7 +10707,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9568,8 +10830,8 @@
      "name": "ディアブロメイル",
      "part": "body",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "角竜の踏み締め",
      "orbTier": 3,
      "skills": [
@@ -9592,6 +10854,16 @@
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9614,7 +10886,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9622,8 +10895,8 @@
      "name": "ディアブロアーム",
      "part": "arm",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "角竜の踏み締め",
      "orbTier": 3,
      "skills": [
@@ -9651,6 +10924,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9669,7 +10952,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9736,8 +11020,8 @@
      "name": "ディアブログリーヴ",
      "part": "leg",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "角竜の踏み締め",
      "orbTier": 3,
      "skills": [
@@ -9760,6 +11044,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9782,7 +11076,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -9802,8 +11097,8 @@
      "name": "ツィツィヘルム",
      "part": "head",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の追撃",
      "orbTier": 3,
      "skills": [
@@ -9836,6 +11131,11 @@
        "name": "睡眠耐性",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9863,7 +11163,8 @@
       "Gamerch",
       "gamewith.ai",
       "ゲーム画面とアウかる（mhnowcalc.com）のデータ（2026-11-21）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "conflicts": [
       {
@@ -9883,8 +11184,8 @@
      "name": "ツィツィメイル",
      "part": "body",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の追撃",
      "orbTier": 3,
      "skills": [
@@ -9907,6 +11208,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9929,7 +11240,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9937,8 +11249,8 @@
      "name": "ツィツィアーム",
      "part": "arm",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の追撃",
      "orbTier": 3,
      "skills": [
@@ -9961,6 +11273,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -9983,7 +11305,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -9991,8 +11314,8 @@
      "name": "ツィツィコイル",
      "part": "waist",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の追撃",
      "orbTier": 3,
      "skills": [
@@ -10020,6 +11343,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10046,7 +11379,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10175,8 +11509,8 @@
      "name": "ウルムーメイル",
      "part": "body",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気迫",
      "orbTier": 3,
      "skills": [
@@ -10199,6 +11533,16 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力守勢",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10221,7 +11565,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10229,8 +11574,8 @@
      "name": "ウルムーアーム",
      "part": "arm",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気迫",
      "orbTier": 3,
      "skills": [
@@ -10253,6 +11598,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "空中特攻",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "空中特攻",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10275,7 +11630,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10283,8 +11639,8 @@
      "name": "ウルムーコイル",
      "part": "waist",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気迫",
      "orbTier": 3,
      "skills": [
@@ -10302,6 +11658,11 @@
        "name": "無垢",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10320,7 +11681,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10328,8 +11690,8 @@
      "name": "ウルムーグリーヴ",
      "part": "leg",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気迫",
      "orbTier": 3,
      "skills": [
@@ -10357,6 +11719,16 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力守勢",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10379,7 +11751,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -10399,8 +11772,8 @@
      "name": "融光種ウルムーヘルム",
      "part": "head",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気流",
      "orbTier": 4,
      "skills": [
@@ -10423,6 +11796,16 @@
        "name": "協力射撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10441,7 +11824,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10449,8 +11833,8 @@
      "name": "融光種ウルムーメイル",
      "part": "body",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気流",
      "orbTier": 4,
      "skills": [
@@ -10468,6 +11852,11 @@
        "name": "融光感知",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10490,7 +11879,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10498,8 +11888,8 @@
      "name": "融光種ウルムーアーム",
      "part": "arm",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気流",
      "orbTier": 4,
      "skills": [
@@ -10522,6 +11912,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10544,7 +11944,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10552,8 +11953,8 @@
      "name": "融光種ウルムーコイル",
      "part": "waist",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気流",
      "orbTier": 4,
      "skills": [
@@ -10571,6 +11972,16 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "空中特攻",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "空中特攻",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10589,7 +12000,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10597,8 +12009,8 @@
      "name": "融光種ウルムーグリーヴ",
      "part": "leg",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "浮空竜の気流",
      "orbTier": 4,
      "skills": [
@@ -10621,6 +12033,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "空中特攻",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "空中特攻",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10639,7 +12061,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -10659,8 +12082,8 @@
      "name": "バルキンヘルム",
      "part": "head",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の鉄壁",
      "orbTier": 3,
      "skills": [
@@ -10688,6 +12111,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10710,7 +12143,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10718,8 +12152,8 @@
      "name": "バルキンメイル",
      "part": "body",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の鉄壁",
      "orbTier": 3,
      "skills": [
@@ -10747,6 +12181,11 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10769,7 +12208,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10777,8 +12217,8 @@
      "name": "バルキンアーム",
      "part": "arm",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の鉄壁",
      "orbTier": 3,
      "skills": [
@@ -10796,6 +12236,16 @@
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10818,7 +12268,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10826,8 +12277,8 @@
      "name": "バルキンコイル",
      "part": "waist",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の鉄壁",
      "orbTier": 3,
      "skills": [
@@ -10850,6 +12301,16 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力強打",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力強打",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10880,7 +12341,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -10888,8 +12350,8 @@
      "name": "バルキングリーヴ",
      "part": "leg",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の鉄壁",
      "orbTier": 3,
      "skills": [
@@ -10907,6 +12369,11 @@
        "name": "怖いもの無し",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10933,7 +12400,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -10953,8 +12421,8 @@
      "name": "ギエナヘルム",
      "part": "head",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の舞",
      "orbTier": 3,
      "skills": [
@@ -10972,6 +12440,11 @@
        "name": "会心撃【属性】",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -10994,7 +12467,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11002,8 +12476,8 @@
      "name": "ギエナメイル",
      "part": "body",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の舞",
      "orbTier": 3,
      "skills": [
@@ -11026,6 +12500,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11048,7 +12532,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11056,8 +12541,8 @@
      "name": "ギエナアーム",
      "part": "arm",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の舞",
      "orbTier": 3,
      "skills": [
@@ -11085,6 +12570,16 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11115,7 +12610,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11123,8 +12619,8 @@
      "name": "ギエナコイル",
      "part": "waist",
      "baseRarity": 8,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の舞",
      "orbTier": 3,
      "skills": [
@@ -11142,6 +12638,16 @@
        "name": "冷気の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11164,7 +12670,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11242,8 +12749,8 @@
      "name": "ガロンヘルム",
      "part": "head",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "惨爪竜の靭性",
      "orbTier": 3,
      "skills": [
@@ -11271,6 +12778,16 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・気力",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11297,7 +12814,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11305,8 +12823,8 @@
      "name": "ガロンメイル",
      "part": "body",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "惨爪竜の靭性",
      "orbTier": 3,
      "skills": [
@@ -11329,6 +12847,11 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11351,7 +12874,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11359,8 +12883,8 @@
      "name": "ガロンアーム",
      "part": "arm",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "惨爪竜の靭性",
      "orbTier": 3,
      "skills": [
@@ -11378,6 +12902,11 @@
        "name": "弱点攻撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11400,7 +12929,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11408,8 +12938,8 @@
      "name": "ガロンコイル",
      "part": "waist",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "惨爪竜の靭性",
      "orbTier": 3,
      "skills": [
@@ -11432,6 +12962,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11454,7 +12994,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11462,8 +13003,8 @@
      "name": "ガロングリーヴ",
      "part": "leg",
      "baseRarity": 7,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "惨爪竜の靭性",
      "orbTier": 3,
      "skills": [
@@ -11491,6 +13032,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11509,7 +13060,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -11529,8 +13081,8 @@
      "name": "リオハートヘルム",
      "part": "head",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の鋭敏",
      "orbTier": 4,
      "skills": [
@@ -11553,6 +13105,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11579,7 +13141,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11587,8 +13150,8 @@
      "name": "リオハートメイル",
      "part": "body",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の鋭敏",
      "orbTier": 4,
      "skills": [
@@ -11606,6 +13169,11 @@
        "name": "洞察",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11628,7 +13196,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11636,8 +13205,8 @@
      "name": "リオハートアーム",
      "part": "arm",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の鋭敏",
      "orbTier": 4,
      "skills": [
@@ -11660,6 +13229,16 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・装填",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・装填",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11682,7 +13261,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11690,8 +13270,8 @@
      "name": "リオハートコイル",
      "part": "waist",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の鋭敏",
      "orbTier": 4,
      "skills": [
@@ -11714,6 +13294,16 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・装填",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・装填",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11736,7 +13326,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11744,8 +13335,8 @@
      "name": "リオハートグリーヴ",
      "part": "leg",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の鋭敏",
      "orbTier": 4,
      "skills": [
@@ -11768,6 +13359,11 @@
        "name": "毒耐性",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11786,7 +13382,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -11806,8 +13403,8 @@
      "name": "エアルダの誓約",
      "part": "head",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "光稜龍の威嚇",
      "orbTier": 4,
      "skills": [
@@ -11825,6 +13422,16 @@
        "name": "弱点追撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11855,7 +13462,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11863,8 +13471,8 @@
      "name": "エアルダの守護",
      "part": "body",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "光稜龍の威嚇",
      "orbTier": 4,
      "skills": [
@@ -11882,6 +13490,16 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11916,7 +13534,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11924,8 +13543,8 @@
      "name": "エアルダの裁き",
      "part": "arm",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "光稜龍の威嚇",
      "orbTier": 4,
      "skills": [
@@ -11948,6 +13567,16 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -11978,7 +13607,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -11986,8 +13616,8 @@
      "name": "エアルダの誠実",
      "part": "waist",
      "baseRarity": 9,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "光稜龍の威嚇",
      "orbTier": 4,
      "skills": [
@@ -12010,6 +13640,16 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・気力",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12040,7 +13680,8 @@
       "GameWith",
       "Gamerch",
       "gamewith.ai",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12122,8 +13763,8 @@
      "name": "融光種ガロンヘルム",
      "part": "head",
      "baseRarity": 10,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "惨爪竜の激動",
      "orbTier": 4,
      "skills": [
@@ -12141,6 +13782,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力チャージ",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12164,7 +13815,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/841582",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12325,8 +13977,8 @@
      "name": "融光種ガロングリーヴ",
      "part": "leg",
      "baseRarity": 10,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "惨爪竜の激動",
      "orbTier": 4,
      "skills": [
@@ -12344,6 +13996,11 @@
        "name": "狩人の第六感",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12359,7 +14016,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/841582",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -12379,8 +14037,8 @@
      "name": "融光種ツィツィヘルム",
      "part": "head",
      "baseRarity": 10,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の精密",
      "orbTier": 4,
      "skills": [
@@ -12403,6 +14061,16 @@
        "name": "潮の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12414,7 +14082,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/841218",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12422,8 +14091,8 @@
      "name": "融光種ツィツィメイル",
      "part": "body",
      "baseRarity": 10,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の精密",
      "orbTier": 4,
      "skills": [
@@ -12441,6 +14110,16 @@
        "name": "流転・貫通撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12452,7 +14131,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/841218",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12460,8 +14140,8 @@
      "name": "融光種ツィツィアーム",
      "part": "arm",
      "baseRarity": 10,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の精密",
      "orbTier": 4,
      "skills": [
@@ -12479,6 +14159,11 @@
        "name": "融光感知",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12490,7 +14175,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/841218",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12498,8 +14184,8 @@
      "name": "融光種ツィツィコイル",
      "part": "waist",
      "baseRarity": 10,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の精密",
      "orbTier": 4,
      "skills": [
@@ -12517,6 +14203,16 @@
        "name": "気絶耐性",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "流転・貫通撃",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12528,7 +14224,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/841218",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12536,8 +14233,8 @@
      "name": "融光種ツィツィグリーヴ",
      "part": "leg",
      "baseRarity": 10,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "眩鳥の精密",
      "orbTier": 4,
      "skills": [
@@ -12555,6 +14252,16 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "潮の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12566,7 +14273,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/841218",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     }
    ]
@@ -12641,8 +14349,8 @@
      "name": "融光種ディアブロメイル",
      "part": "body",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "角竜のシールド",
      "orbTier": 5,
      "skills": [
@@ -12660,6 +14368,16 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12679,7 +14397,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/843009",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12687,8 +14406,8 @@
      "name": "融光種ディアブロアーム",
      "part": "arm",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "角竜のシールド",
      "orbTier": 5,
      "skills": [
@@ -12711,6 +14430,11 @@
        "name": "警戒心",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12726,7 +14450,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/843009",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12734,8 +14459,8 @@
      "name": "融光種ディアブロコイル",
      "part": "waist",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "角竜のシールド",
      "orbTier": 5,
      "skills": [
@@ -12753,6 +14478,16 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・抜刀一閃",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "警戒心",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": [
@@ -12776,7 +14511,8 @@
      "sourceUrl": "https://game8.jp/mhoutlanders/843009",
      "sources": [
       "GameWith",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ]
     },
     {
@@ -12846,8 +14582,8 @@
      "gameName": "ディアネロヘルムVI",
      "part": "head",
      "baseRarity": 13,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "黒角竜の堅壁",
      "orbTier": null,
      "skills": [
@@ -12870,13 +14606,24 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -12973,8 +14720,8 @@
      "gameName": "ディアネロコイルVI",
      "part": "waist",
      "baseRarity": 13,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "黒角竜の堅壁",
      "orbTier": null,
      "skills": [
@@ -12992,13 +14739,24 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "滅びの奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13012,8 +14770,8 @@
      "gameName": "ディアネログリーヴVI",
      "part": "leg",
      "baseRarity": 13,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "黒角竜の堅壁",
      "orbTier": null,
      "skills": [
@@ -13031,13 +14789,24 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・気力",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・気力",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13066,8 +14835,8 @@
      "gameName": "融光種リオハートヘルムV",
      "part": "head",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の暴走",
      "orbTier": null,
      "skills": [
@@ -13090,13 +14859,24 @@
        "name": "毒耐性",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13110,8 +14890,8 @@
      "gameName": "融光種リオハートメイルV",
      "part": "body",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の暴走",
      "orbTier": null,
      "skills": [
@@ -13134,13 +14914,24 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "鼓舞術",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13155,8 +14946,8 @@
      "gameName": "融光種リオハートアームV",
      "part": "arm",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の暴走",
      "orbTier": null,
      "skills": [
@@ -13179,13 +14970,19 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13200,8 +14997,8 @@
      "gameName": "融光種リオハートコイルV",
      "part": "waist",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の暴走",
      "orbTier": null,
      "skills": [
@@ -13219,13 +15016,19 @@
        "name": "洞察",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13239,8 +15042,8 @@
      "gameName": "融光種リオハートグリーヴV",
      "part": "leg",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "桜火竜の暴走",
      "orbTier": null,
      "skills": [
@@ -13258,13 +15061,24 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・装填",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・装填",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13293,8 +15107,8 @@
      "gameName": "融光種バルキンヘルムV",
      "part": "head",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の無畏",
      "orbTier": null,
      "skills": [
@@ -13312,13 +15126,19 @@
        "name": "怖いもの無し",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13332,8 +15152,8 @@
      "gameName": "融光種バルキンメイルV",
      "part": "body",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の無畏",
      "orbTier": null,
      "skills": [
@@ -13351,13 +15171,24 @@
        "name": "自信",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力強打",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力強打",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13371,8 +15202,8 @@
      "gameName": "融光種バルキンアームV",
      "part": "arm",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の無畏",
      "orbTier": null,
      "skills": [
@@ -13395,13 +15226,19 @@
        "name": "睡眠耐性",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13415,8 +15252,8 @@
      "gameName": "融光種バルキンコイルV",
      "part": "waist",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の無畏",
      "orbTier": null,
      "skills": [
@@ -13439,13 +15276,19 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13459,8 +15302,8 @@
      "gameName": "融光種バルキングリーヴV",
      "part": "leg",
      "baseRarity": 12,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "骨鎚竜の無畏",
      "orbTier": null,
      "skills": [
@@ -13483,13 +15326,24 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力強打",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力強打",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13518,8 +15372,8 @@
      "gameName": "融光種ギエナヘルムV",
      "part": "head",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の加護",
      "orbTier": null,
      "skills": [
@@ -13537,13 +15391,24 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13557,8 +15422,8 @@
      "gameName": "融光種ギエナメイルV",
      "part": "body",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の加護",
      "orbTier": null,
      "skills": [
@@ -13576,13 +15441,24 @@
        "name": "絶妙な連携",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13596,8 +15472,8 @@
      "gameName": "融光種ギエナアームV",
      "part": "arm",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の加護",
      "orbTier": null,
      "skills": [
@@ -13620,13 +15496,24 @@
        "name": "冷気の奔流",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "冷気の奔流",
+       "lv": 2,
+       "rarity": 17
+      },
+      {
+       "name": "絶妙な連携",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13640,8 +15527,8 @@
      "gameName": "融光種ギエナコイルV",
      "part": "waist",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の加護",
      "orbTier": null,
      "skills": [
@@ -13659,13 +15546,19 @@
        "name": "洞察",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13679,8 +15572,8 @@
      "gameName": "融光種ギエナグリーヴV",
      "part": "leg",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "風漂竜の加護",
      "orbTier": null,
      "skills": [
@@ -13703,13 +15596,24 @@
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13738,8 +15642,8 @@
      "gameName": "融光種レウスヘルムV",
      "part": "head",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の烈心",
      "orbTier": null,
      "skills": [
@@ -13757,13 +15661,24 @@
        "name": "弱点攻撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "巨像",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13777,8 +15692,8 @@
      "gameName": "融光種レウスメイルV",
      "part": "body",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の烈心",
      "orbTier": null,
      "skills": [
@@ -13801,13 +15716,19 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "戦意高揚",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13821,8 +15742,8 @@
      "gameName": "融光種レウスアームV",
      "part": "arm",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の烈心",
      "orbTier": null,
      "skills": [
@@ -13840,13 +15761,24 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -13860,8 +15792,8 @@
      "gameName": "融光種レウスコイルV",
      "part": "waist",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の烈心",
      "orbTier": null,
      "skills": [
@@ -13879,13 +15811,24 @@
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "好機・溜め痛撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13899,8 +15842,8 @@
      "gameName": "融光種レウスグリーヴV",
      "part": "leg",
      "baseRarity": 11,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "火竜の烈心",
      "orbTier": null,
      "skills": [
@@ -13923,13 +15866,24 @@
        "name": "戦意高揚",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-21・冒険ランク55）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -13959,8 +15913,8 @@
      "gameName": "融光種ディアネロヘルムVI",
      "part": "head",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "黒角竜の背水",
      "orbTier": null,
      "skills": [
@@ -13978,13 +15932,19 @@
        "name": "弱点追撃",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "磐石",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-23・冒険ランク56）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -14042,8 +16002,8 @@
      "gameName": "融光種ディアネロアームVI",
      "part": "arm",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "黒角竜の背水",
      "orbTier": null,
      "skills": [
@@ -14061,13 +16021,24 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力守勢",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力守勢",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-23・冒険ランク56）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": true,
@@ -14125,8 +16096,8 @@
      "gameName": "融光種ディアネログリーヴVI",
      "part": "leg",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "黒角竜の背水",
      "orbTier": null,
      "skills": [
@@ -14149,13 +16120,19 @@
        "name": "磐石",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "自信",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
       "ゲーム画面（2026-11-23・冒険ランク56）",
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": {
       "skillTop": false,
@@ -14185,11 +16162,16 @@
      "gameName": null,
      "part": "head",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "岩賊竜の倹約",
      "orbTier": null,
      "skills": [
+      {
+       "name": "怖いもの無し",
+       "lv": 1,
+       "rarity": 14
+      },
       {
        "name": "溜め強射",
        "lv": 2,
@@ -14201,20 +16183,26 @@
        "rarity": 14
       },
       {
-       "name": "怖いもの無し",
-       "lv": 1,
-       "rarity": 14
-      },
-      {
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14224,11 +16212,16 @@
      "gameName": null,
      "part": "body",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "岩賊竜の倹約",
      "orbTier": null,
      "skills": [
+      {
+       "name": "制圧回復",
+       "lv": 1,
+       "rarity": 14
+      },
       {
        "name": "弁当好き",
        "lv": 2,
@@ -14240,20 +16233,26 @@
        "rarity": 14
       },
       {
-       "name": "制圧回復",
-       "lv": 1,
-       "rarity": 14
-      },
-      {
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14263,8 +16262,8 @@
      "gameName": null,
      "part": "arm",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "岩賊竜の倹約",
      "orbTier": null,
      "skills": [
@@ -14274,12 +16273,12 @@
        "rarity": 14
       },
       {
-       "name": "節約術",
+       "name": "怖いもの無し",
        "lv": 1,
        "rarity": 14
       },
       {
-       "name": "怖いもの無し",
+       "name": "節約術",
        "lv": 1,
        "rarity": 14
       },
@@ -14287,12 +16286,23 @@
        "name": "鼓舞術",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・満腹術",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14302,11 +16312,16 @@
      "gameName": null,
      "part": "waist",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "岩賊竜の倹約",
      "orbTier": null,
      "skills": [
+      {
+       "name": "怖いもの無し",
+       "lv": 1,
+       "rarity": 14
+      },
       {
        "name": "溜め強射",
        "lv": 2,
@@ -14318,20 +16333,26 @@
        "rarity": 14
       },
       {
-       "name": "怖いもの無し",
-       "lv": 1,
-       "rarity": 14
-      },
-      {
        "name": "巨像",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力射撃",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力射撃",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14391,8 +16412,8 @@
      "gameName": null,
      "part": "head",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "溶岩竜の再燃",
      "orbTier": null,
      "skills": [
@@ -14415,12 +16436,23 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14430,8 +16462,8 @@
      "gameName": null,
      "part": "body",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "溶岩竜の再燃",
      "orbTier": null,
      "skills": [
@@ -14449,12 +16481,23 @@
        "name": "会心撃【属性】",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "奮激",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14464,11 +16507,16 @@
      "gameName": null,
      "part": "arm",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "溶岩竜の再燃",
      "orbTier": null,
      "skills": [
+      {
+       "name": "復活",
+       "lv": 1,
+       "rarity": 14
+      },
       {
        "name": "火属性ダメージUP",
        "lv": 2,
@@ -14480,20 +16528,26 @@
        "rarity": 14
       },
       {
-       "name": "復活",
-       "lv": 1,
-       "rarity": 14
-      },
-      {
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "息継ぎ",
+       "lv": 1,
+       "rarity": 17
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14503,16 +16557,11 @@
      "gameName": null,
      "part": "waist",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "溶岩竜の再燃",
      "orbTier": null,
      "skills": [
-      {
-       "name": "無垢",
-       "lv": 1,
-       "rarity": 14
-      },
       {
        "name": "回避強化",
        "lv": 2,
@@ -14524,15 +16573,31 @@
        "rarity": 14
       },
       {
+       "name": "無垢",
+       "lv": 1,
+       "rarity": 14
+      },
+      {
        "name": "奮激",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "協力カウンター",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14542,13 +16607,13 @@
      "gameName": null,
      "part": "leg",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "溶岩竜の再燃",
      "orbTier": null,
      "skills": [
       {
-       "name": "火耐性強化",
+       "name": "会心撃【属性】",
        "lv": 1,
        "rarity": 14
       },
@@ -14558,7 +16623,7 @@
        "rarity": 14
       },
       {
-       "name": "会心撃【属性】",
+       "name": "火耐性強化",
        "lv": 1,
        "rarity": 14
       },
@@ -14566,12 +16631,23 @@
        "name": "息継ぎ",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "炎の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     }
@@ -14597,14 +16673,14 @@
      "gameName": null,
      "part": "head",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雷狼竜の威震",
      "orbTier": null,
      "skills": [
       {
-       "name": "雷属性ダメージUP",
-       "lv": 2,
+       "name": "ポテンシャル解放",
+       "lv": 1,
        "rarity": 14
       },
       {
@@ -14613,20 +16689,31 @@
        "rarity": 14
       },
       {
-       "name": "ポテンシャル解放",
-       "lv": 1,
+       "name": "雷属性ダメージUP",
+       "lv": 2,
        "rarity": 14
       },
       {
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14636,8 +16723,8 @@
      "gameName": null,
      "part": "body",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雷狼竜の威震",
      "orbTier": null,
      "skills": [
@@ -14655,12 +16742,18 @@
        "name": "ポテンシャル解放",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "協力防護",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14670,14 +16763,14 @@
      "gameName": null,
      "part": "arm",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雷狼竜の威震",
      "orbTier": null,
      "skills": [
       {
-       "name": "連撃強化",
-       "lv": 2,
+       "name": "ポテンシャル解放",
+       "lv": 1,
        "rarity": 14
       },
       {
@@ -14686,20 +16779,31 @@
        "rarity": 14
       },
       {
-       "name": "ポテンシャル解放",
-       "lv": 1,
+       "name": "連撃強化",
+       "lv": 2,
        "rarity": 14
       },
       {
        "name": "協力防護",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14709,8 +16813,8 @@
      "gameName": null,
      "part": "waist",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雷狼竜の威震",
      "orbTier": null,
      "skills": [
@@ -14733,12 +16837,18 @@
        "name": "気絶耐性",
        "lv": 2,
        "rarity": 15
+      },
+      {
+       "name": "雷の奔流",
+       "lv": 1,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     },
@@ -14748,16 +16858,11 @@
      "gameName": null,
      "part": "leg",
      "baseRarity": 14,
-     "maxRarity": 15,
-     "docMax": 15,
+     "maxRarity": 17,
+     "docMax": 17,
      "set": "雷狼竜の威震",
      "orbTier": null,
      "skills": [
-      {
-       "name": "連撃強化",
-       "lv": 2,
-       "rarity": 14
-      },
       {
        "name": "ポテンシャル解放",
        "lv": 1,
@@ -14769,15 +16874,31 @@
        "rarity": 14
       },
       {
+       "name": "連撃強化",
+       "lv": 2,
+       "rarity": 14
+      },
+      {
        "name": "痛打",
        "lv": 1,
        "rarity": 15
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 1,
+       "rarity": 16
+      },
+      {
+       "name": "集中・精神統一",
+       "lv": 2,
+       "rarity": 17
       }
      ],
      "materials": null,
      "sourceUrl": null,
      "sources": [
-      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+      "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+      "S1のレア16・17（mhobuilds.com のスキル別防具一覧・Game8のレア17装備で検算）"
      ],
      "seen": null
     }

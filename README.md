@@ -24,6 +24,7 @@
 - `tools/apply_observed.py` + `tools/observed/*.json` … 攻略サイト以外から分かったデータを `data/` に重ねる。ゲーム画面で確かめた防具・スキル・セット効果・強化上限と、アウかる（mhnowcalc.com）の武器のレア12〜14の数値・防具スキルの食い違いの修正。`build_data.py`・`build_weapons.py` の最後に自動で走るので、攻略サイトのデータを作り直しても消えない。`--check` で検算（部位が5つそろっているか・スキル名・最大Lv・防具や武器の有無・防具idの重複）だけできる。スクショ画像そのものはリポジトリに入れない（文字に書き写したものだけ）
 - `tools/import_aukaru_weapons.py` … アウかるの装備一覧ページ（HTML）に埋め込まれた武器データから、こちらに無いレア・数値が違うレアだけを `tools/observed/weapons_YYYYMMDD_aukaru.json` に書き出す（状態異常の武器は対象外）
 - `tools/import_aukaru_season.py` … シーズン1の更新（全防具のレア15スキル・新シリーズ・武器のレア15と新しい武器・S0鋭精武器の失効）を、アウかるの自動最適化のデータから `tools/observed/` に書き出す。
+- `tools/import_s1_r17.py` … シーズン1のレア16・17で防具に付くスキルを `tools/observed/armor_20261226_s1_r17.json` に書き出す。部位ごとのスキルの種類は mhobuilds.com の一覧、段の数は「レア15・16・17で1段ずつ」の規則で、Game8 のレア17装備の合計Lvと合うかを毎回検算する。16と17のどちらで付くか決められないものは17に置く。画面では DPS欄の「レア15／16／17」（`state.plan`・`SEASON_CAPS`）で切り替える。武器のレア16・17の数値はまだ無いので、武器はレア15のまま。
   1/10 のレア16・融光種ドドガマル、1/17 のレア17は、出たら `MAX`・`HOLD`（と `app.js` の `CAP_MAX`、`import_aukaru_esou.py` の `HOLD`）を直して実行し直す。シーズンが終わるとレア14に戻る
 - `tools/patch_characters.py` … 攻略サイトの生データが無くても、`make_models.py` のモデルを `data/characters.json` に入れ直す
 - `tools/merge_rarity.py` … 防具のレア別スキルを Game8・GameWith・gamewith.ai の多数決でまとめ、Gamerch の最大強化時スキルと照合する

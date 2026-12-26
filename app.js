@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.12.26-2';
+const APP_VERSION = '2026.12.26-3';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -42,6 +42,9 @@ function pips(on, max, want = 0) {
   return box;
 }
 
+// レア16・17は日付で開く（ランクでは決まらない）。開く前でも、先に組み方を見られるように切り替えを出す（state.plan）
+const SEASON_CAPS = [{ cap: 16, from: '2027-01-10T05:00:00+09:00', day: '1/10' }, { cap: 17, from: '2027-01-17T05:00:00+09:00', day: '1/17' }];
+const capOpened = (cap) => { const x = SEASON_CAPS.find(v => v.cap === cap); return !x || Date.now() >= Date.parse(x.from); };
 const state = loadState();
 let DATA = null;
 let MON_ICONS = {};
@@ -58,6 +61,7 @@ function loadState() {
   try { st = Object.assign(def, JSON.parse(localStorage.getItem(STORE_KEY) || '{}')); } catch { st = def; }
   if (st.charId) { if (st.charId.startsWith('hero_')) { st.char = 'hero'; st.heroWeapon = st.charId.slice(5); } else st.char = st.charId; delete st.charId; }
   for (const k of ['defeated', 'tune', 'map', 'orbTier', 'guildLv']) delete st[k];
+  if (st.plan && !capOpened(st.plan)) st.plan = null; // まだ開いていないレアの下見は、開き直したら今のレアに戻す
   if (had && st.rank > 1) st.seen = true; // 前のデザインから使っている人には選択欄を閉じた状態で出す
   return st;
 }
@@ -525,7 +529,7 @@ function applyFixes(reinit = true) {
   if (reinit && worker) worker.postMessage({ type: 'init', armor: DATA.armor, skills: DATA.skills });
 }
 function saveFixes() { saveState(); applyFixes(); cur.elemDps = {}; renderRank(false); solve(); }
-const CAP_MAX = 15; // いま強化できるいちばん上のレア（シーズン1は 1/10 にレア16、1/17 にレア17 が開く。シーズンが終わるとレア14に戻る）
+const CAP_MAX = 17; // シーズン1でいちばん上のレア。シーズンが終わるとレア14に戻る
 function capTable() { return (state.fix && state.fix.rankCap) || DATA.monsters.rankCap || []; }
 // 「ランクRではレアCまで」と分かったときに、表全体をそれに合わせる
 function setCapFix(rank, cap) {
@@ -589,7 +593,7 @@ function weaponEditor(name0, r0) {
   return box;
 }
 // 直せるレアの上限。ふつうは12まで、ゲーム画面で最大レア13と出ていた防具（ディアネロ・融光種リオハート・融光種バルキン）はその防具の最大レアまで
-const armorRarMax = (p) => Math.max(12, p.maxRarity || 12);
+const armorRarMax = (p) => p.maxRarity >= 15 ? CAP_MAX : Math.max(12, p.maxRarity || 12);
 // 防具：そのレアで付いているスキルとLv
 function armorEditor(part, id0, r0) {
   const all = DATA.armor.series.flatMap(sr => sr.pieces).filter(p => p.part === part).sort((a, b) => a.name.localeCompare(b.name, 'ja'));
@@ -639,10 +643,10 @@ function renderCapFix() {
   box.innerHTML = '';
   const fixed = !!(state.fix && state.fix.rankCap);
   if (!capFixOpen) {
-    box.append(el('button', { type: 'button', class: 'linkBtn', text: 'ゲームと違うときは直す', onclick: () => { capFixOpen = true; capFixVal = rankCap(); renderCapFix(); } }));
+    box.append(el('button', { type: 'button', class: 'linkBtn', text: 'ゲームと違うときは直す', onclick: () => { capFixOpen = true; capFixVal = baseCap(); renderCapFix(); } }));
     return;
   }
-  if (capFixVal == null) capFixVal = rankCap();
+  if (capFixVal == null) capFixVal = baseCap();
   const set = (v) => { capFixVal = Math.min(CAP_MAX, Math.max(2, v)); renderCapFix(); };
   box.append(el('div', { class: 'fix' },
     el('div', { class: 'fixLine' }, el('span', { class: 'fixLbl', text: `ランク${state.rank}の強化上限` }), stepBtn('−', '上限を1下げる', () => set(capFixVal - 1)),
@@ -653,11 +657,12 @@ function renderCapFix() {
       el('button', { type: 'button', class: 'btn small', text: 'やめる', onclick: () => { capFixOpen = false; renderCapFix(); } }))));
 }
 /* ---------- ランクで決まること ---------- */
-function rankCap(rank = state.rank) {
+function baseCap(rank = state.rank) {
   let cap = 2;
   for (const [r, c] of capTable()) if (rank >= r) cap = c;
   return cap;
 }
+function rankCap(rank = state.rank) { const cap = baseCap(rank); return cap >= 15 && state.plan ? Math.max(cap, Math.min(CAP_MAX, state.plan)) : cap; }
 function orbTierFor(cap) {
   const t = DATA.monsters.orbCap || {};
   for (let i = 1; i <= 6; i++) if ((t[i] || t[String(i)] || 0) >= cap) return i;
@@ -681,6 +686,7 @@ function milestones() {
   const ranks = new Set();
   for (const [r] of capTable()) if (r > state.rank) ranks.add(r);
   for (const m of DATA.monsters.monsters) if (m.unlockRank != null && m.unlockRank > state.rank && m.armorSeries.length) ranks.add(m.unlockRank);
+  const later = baseCap() >= 15 ? SEASON_CAPS.filter(x => x.cap > rankCap()).map(x => ({ rank: state.rank, label: `レア${x.cap}`, why: capOpened(x.cap) ? '' : `${x.day}から`, series: availableSeries(), rarityCap: x.cap, orbTier: orbTierFor(x.cap) })) : [];
   return [...ranks].sort((a, b) => a - b).slice(0, 7).map((r) => {
     const cap = rankCap(r);
     const newMon = DATA.monsters.monsters.filter(m => m.unlockRank === r && m.armorSeries.some(sn => !now.has(sn))).map(m => m.name);
@@ -688,7 +694,7 @@ function milestones() {
     if (cap > rankCap(r - 1)) why.push(`レア${cap}まで強化`);
     if (newMon.length) why.push(newMon.join('・'));
     return { rank: r, label: `ランク${r}`, why: why.join('／'), series: availableSeries(r), rarityCap: cap, orbTier: orbTierFor(cap) };
-  });
+  }).concat(later);
 }
 
 /* ---------- 武器 ---------- */
@@ -741,9 +747,22 @@ function renderRank(syncInput) {
   for (const [rr] of capTable()) nt.append(el('i', { class: rr <= state.rank ? 'on' : '', style: `--q:${(rr - 1) / 59}` }));
   r.style.setProperty('--p', `${((state.rank - 1) / 59) * 100}%`);
   const step = capTable().find(([rr]) => rr > state.rank);
-  $('#capNote').textContent = `レア${rankCap()}まで強化できる` + (step ? `。次はランク${step[0]}でレア${step[1]}` : '') + (state.fix && state.fix.rankCap ? '（自分で直した値）' : '');
+  $('#capNote').textContent = `レア${baseCap()}まで強化できる` + (step ? `。次はランク${step[0]}でレア${step[1]}` : '') + (state.fix && state.fix.rankCap ? '（自分で直した値）' : '');
   renderCapFix();
+  renderRare();
   renderWho();
+}
+// レア15・16・17の切り替え。レア15まで強化できるランクのときだけ、「DPS目安」の見出しの場所に出す
+function renderRare() {
+  const box = $('#rareTabs'), base = baseCap(), on = base >= 15 && base < CAP_MAX;
+  box.hidden = !on; $('#dpsLbl').classList.toggle('vh', on); box.innerHTML = '';
+  if (!on) return;
+  for (let c = base; c <= CAP_MAX; c++) {
+    const x = capOpened(c) ? null : SEASON_CAPS.find(v => v.cap === c);
+    box.append(el('button', { type: 'button', 'aria-pressed': String(rankCap() === c), 'aria-label': `レア${c}${x ? `（${x.day}から）` : ''}`,
+      onclick: () => { state.plan = c > base ? c : null; saveState(); renderRare(); renderWho(); cur.elemDps = {}; solve(); } },
+      el('span', { text: c === base ? `レア${c}` : String(c) }), x ? el('small', { text: x.day }) : null));
+  }
 }
 function renderTarget() {
   document.querySelectorAll('#targetTabs button').forEach(b => b.setAttribute('aria-pressed', String((state.target || 'normal') === b.dataset.target)));
@@ -787,7 +806,7 @@ function bindControls() {
 /* ---------- solving ---------- */
 // 一度計算した答えは、このページを開いている間だけ覚えておく（通常⇄融光種などを行き来したときにすぐ出す）
 const solveCache = new Map();
-const solveKey = (c, wants) => JSON.stringify([c.id, charWeaponType(c), charElement(c), state.rank, state.target, wants, state.fix, banList()]);
+const solveKey = (c, wants) => JSON.stringify([c.id, charWeaponType(c), charElement(c), state.rank, rankCap(), state.target, wants, state.fix, banList()]);
 function cacheSolve(key, val) { solveCache.set(key, val); if (solveCache.size > 60) solveCache.delete(solveCache.keys().next().value); }
 // 計算中は、前の答えを薄くして残し、判子のまわりで点線を回す（画面の高さを変えない）
 function setCalc(on) {
@@ -1134,8 +1153,10 @@ function renderMeter() {
   $('#dpsLbl').textContent = db ? '攻略サイトの最高' : 'DPS目安';
   animateNumber(db || calc);
   const sub = $('#dpsSub');
-  if (db) sub.textContent = db < calc - 0.5 ? `計算の最強 ${fmtInt(calc)} より ${fmtPct((db / calc - 1) * 100)}` : '計算の最強と同じ';
+  const bare = !$('#rareTabs').hidden; // 見出しの場所をレアの切り替えに譲っているときは、何の数字かを式の頭に書く
+  if (db) sub.textContent = (bare ? '攻略サイトの最高。' : '') + (db < calc - 0.5 ? `計算の最強 ${bare ? '' : fmtInt(calc)} より ${fmtPct((db / calc - 1) * 100)}`.replace('  ', '') : '計算の最強と同じ');
   else sub.textContent = `武器 ${cur.weapon ? fmtInt(cur.weapon.power) : '―'} × スキル ${mult(cur.armor.score).toFixed(2)}` + (cur.plan ? ` × 絵装 ${(1 + cur.plan.gain / 100).toFixed(2)}` : '');
+  if (bare && !db) sub.prepend(el('span', { class: 'eq', text: 'DPS ＝ ' }));
   renderGoal();
 }
 
@@ -1254,7 +1275,7 @@ function renderGear() {
     const need = p.rarity > p.baseRarity;
     const body = [el('p', { class: 'full', text: p.name }), el('p', { text: p.skills.map(k => `${k.name}${k.lv}`).join('・') || 'スキルなし' })];
     // スキルはレアp.rarityで揃う。それより上は、攻略サイトにスキルが載っているレア（docMax）までは増えないと分かっている
-    if (capNow > p.rarity && p.docMax >= capNow) body.push(el('p', { text: 'これ以上強化しても、DPSに効くスキルは増えません。' }));
+    if (capNow > p.rarity && capNow <= 15 && p.docMax >= capNow) body.push(el('p', { text: 'これ以上強化しても、DPSに効くスキルは増えません。' }));
     if ((fixes().armor[p.id])) body.push(el('p', { text: 'この防具は、自分で直した数値を使っています。' }));
     body.push(fixToggle(() => armorEditor(p.part, p.id, Math.max(p.rarity, Math.min(capNow, armorRarMax(p))))));
     box.append(gearRow(PART_JP[p.part], armorLabel(p), rarText(p.baseRarity, p.rarity), need, body, p.id));
@@ -1686,8 +1707,8 @@ function renderCompare(rows) {
   });
 }
 
-/* ---------- 次のランクで変わること ---------- */
-// 「次のランクで変わること」は、変わることがあるときだけ出す
+/* ---------- これから変わること（次のランク・次のレア） ---------- */
+// 「これから変わること」は、変わることがあるときだけ出す
 function syncNextFold() { $('#foldNext').hidden = !(cur.nextShown > 0 || cur.goalSame === false); }
 function renderNext(res) {
   cur.lastNext = res;

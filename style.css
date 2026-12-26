@@ -499,7 +499,7 @@ main { gap: 18px; }
 
 /* 下線の切り替え：選んだほうだけ墨の太字と下線 */
 .tabs { display: flex; }
-.tabs button { position: relative; min-height: 44px; padding: 0 12px; font-size: var(--f-m); color: var(--muted); }
+.tabs button { position: relative; min-height: 44px; white-space: nowrap; padding: 0 12px; font-size: var(--f-m); color: var(--muted); }
 .tabs button::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 6px; height: 2px; background: var(--ink); transform: scaleX(0); transition: transform .22s var(--ease-out-3); }
 .tabs button:is([aria-pressed="true"], [aria-selected="true"]) { color: var(--ink); font-weight: 700; }
 .tabs button:is([aria-pressed="true"], [aria-selected="true"])::after { transform: none; }
@@ -515,6 +515,15 @@ main { gap: 18px; }
 .dps { margin-top: -6px; }
 .dpsTop { display: flex; align-items: center; justify-content: space-between; margin-right: -12px; }
 .dps .lbl { font-size: var(--f-m); }
+/* レアの切り替え：まだ開いていないレアには、開く日を小さく添える */
+.tabs.rare { margin-left: -12px; }
+.tabs.rare button { min-width: 44px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tabs.rare small { margin-left: 3px; font-size: 12px; font-weight: 400; color: var(--muted); }
+@media (max-width: 374px) {
+  .dpsTop .tabs button { padding: 0 8px; } .dpsTop .tabs button::after { left: 8px; right: 8px; }
+  .dpsTop { margin-right: -8px; } .tabs.rare { margin-left: -8px; }
+  .tabs.rare small, #dpsSub .eq { display: none; }
+}
 .dpsRow { position: relative; padding: 0 84px 4px 0; border-bottom: 4px double var(--ink); }
 .dpsNum { font-size: clamp(46px, 15.6vw, 62px); line-height: 1.12; }
 .dps #dpsSub { padding-top: 6px; }
