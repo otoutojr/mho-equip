@@ -11,6 +11,8 @@
   piecePatches  既存の防具の、あるレアでのスキルLvを直す [{piece, rarity, skills: {名前: Lv}}]
   rankCap       冒険ランク→強化上限レアの表に足す [[ランク, レア], ...]
   weaponStats   武器のレアごとの数値を足す・直す {武器名: {maxRarity, stats: {レア: {attack, element, affinity}}}}
+  weapons       新しい武器（weapons.json の1件と同じ形。同じ名前は置き換え）
+  weaponPatches 武器の項目を書き換える {武器名: {項目: 値}}
 
 使い方: python3 tools/apply_observed.py [--check]
   --check  data/ を書き換えずに、書き写しの検算（スキル名・最大Lv・部位・防具や武器の有無）だけする
@@ -90,13 +92,18 @@ def load(name):
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else None
 
 
+def files_by_date():
+    """書き写しファイルを、確かめた日の古い順に並べる（同じところを直すときは新しい方が勝つ）"""
+    return sorted(OBS.glob('*.json'), key=lambda f: (json.loads(f.read_text(encoding='utf-8')).get('observedAt') or '', f.name))
+
+
 def observed(key):
-    """書き写しファイルの key（skills など）を、ファイル名順に全部並べて返す（build_data.py がキャラの重みづけの前に使う）"""
-    return [x for f in sorted(OBS.glob('*.json')) for x in json.loads(f.read_text(encoding='utf-8')).get(key, [])]
+    """書き写しファイルの key（skills など）を、確かめた日の順に全部並べて返す（build_data.py がキャラの重みづけの前に使う）"""
+    return [x for f in files_by_date() for x in json.loads(f.read_text(encoding='utf-8')).get(key, [])]
 
 
 def apply(only_check=False, out_dir=DATA):
-    files = sorted(OBS.glob('*.json'))
+    files = files_by_date()
     if not files:
         print('  (skip) tools/observed に書き写しなし')
         return 0
@@ -129,10 +136,10 @@ def apply(only_check=False, out_dir=DATA):
             for p in sorted(s['pieces'], key=lambda p: PARTS.index(p['part'])):
                 ps.append({
                     'id': f"{slug(s['name'])}_{p['part']}", 'name': p['name'], 'gameName': p.get('gameName'), 'part': p['part'],
-                    # スキルが分かっているのは生産時のレアだけなので、docMax は生産レア
-                    'baseRarity': p['baseRarity'], 'maxRarity': p.get('maxRarity') or p['baseRarity'], 'docMax': p['baseRarity'],
+                    # スキルが分かっている一番上のレア（書いてあるスキルのうち、いちばん高いレア）を docMax にする
+                    'baseRarity': p['baseRarity'], 'maxRarity': p.get('maxRarity') or p['baseRarity'], 'docMax': max([p['baseRarity']] + [k.get('rarity') or 0 for k in p['skills']]),
                     'set': s.get('set'), 'orbTier': None,
-                    'skills': [{'name': k['name'], 'lv': k['lv'], 'rarity': p['baseRarity']} for k in p['skills']],
+                    'skills': [{'name': k['name'], 'lv': k['lv'], 'rarity': k.get('rarity') or p['baseRarity']} for k in p['skills']],
                     'materials': None, 'sourceUrl': None, 'sources': [label], 'seen': p.get('seen'),
                 })
             series = {'name': s['name'], 'gate': s['gate'], 'set': s.get('set'), 'notes': s.get('notes'), 'pieces': ps}
@@ -146,6 +153,7 @@ def apply(only_check=False, out_dir=DATA):
                 else:
                     p['skills'].append({'name': name, 'lv': lv, 'rarity': pp['rarity']})
             p['skills'].sort(key=lambda k: (k.get('rarity') or p['baseRarity'], k['name']))
+            p['maxRarity'] = max(p.get('maxRarity') or 0, pp['rarity']); p['docMax'] = max(p.get('docMax') or 0, pp['rarity'])
             src = p.setdefault('sources', [])
             if label not in src: src.append(label)
             touched.add('armor')
@@ -161,6 +169,11 @@ def apply(only_check=False, out_dir=DATA):
             mine['stats'] = dict(sorted(mine['stats'].items(), key=lambda x: int(x[0])))
             mine['maxRarity'] = max(mine.get('maxRarity') or 0, w.get('maxRarity') or 0, *map(int, w['stats']))
             touched.add('weapons')
+        for w in obs.get('weapons', []):
+            st = {r: {**v, 'src': label} for r, v in w['stats'].items()}
+            weapons['weapons'] = replace_by_name(weapons['weapons'], {**w, 'stats': st}); touched.add('weapons')
+        for name, patch in (obs.get('weaponPatches') or {}).items():
+            wmap[name].update(patch); touched.add('weapons')
     # 防具のidがほかの部位とぶつかっていないか（idが同じだと、片方がもう片方を隠してしまう）
     seen_ids = collections.Counter(p['id'] for s in armor['series'] for p in s['pieces'])
     dup = [i for i, n in seen_ids.items() if n > 1]

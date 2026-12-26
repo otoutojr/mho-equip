@@ -11,9 +11,9 @@
   属性攻撃力+N はキャラの属性攻撃力(weaponElement≒ランク40台で600想定。コアパッシブの閾値1500から逆算)に対する割合 × elementShare
 出典・想定は各スキルに書き、サイトの「狙うスキルと根拠」に表示する。
 """
-import json, pathlib
+import json, pathlib, sys
 
-OUT = pathlib.Path('/tmp/claude-0/-home-claude/094b7c7b-727a-5a9e-9d7d-7a958be863c9/scratchpad/data/models.json')
+OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].endswith('.json') else pathlib.Path('/tmp/claude-0/-home-claude/094b7c7b-727a-5a9e-9d7d-7a958be863c9/scratchpad/data/models.json')
 
 GW = 'GameWith'; G8 = 'Game8'; GR = 'Gamerch'; AL = 'アルテマ'; GAI = 'gamewith.ai'
 
@@ -419,6 +419,27 @@ models['stiria'] = {
     }},
 }
 
+models['yumia'] = {
+    'name': 'ユーミア', 'weapon': 'チャージアックス', 'element': '龍', 'type': '極撃', 'rarity': 'SSR',
+    'note': '剣モードでためたビンを、奥義の変身（斧モード30秒）で一気に使う龍属性チャアク。コアパッシブで龍属性ダメージ1%→与ダメ+0.2%（上限22.5%）。Game8 は龍属性ダメージUP Lv7＋不屈の意志＋融光活性を推奨。',
+    'sources': [{'title': 'Game8 ユーミア', 'url': 'https://game8.jp/mhoutlanders/861243'}, {'title': 'Gamerch ユーミア', 'url': 'https://gamerch.com/mho/1047556'}, {'title': 'GameWith ユーミア', 'url': 'https://gamewith.jp/mhoutlanders/596228'}],
+    'model': {'elementShare': 0.35, 'weaponElement': 600, 'critPerPct': CRIT_BASE, 'critRate': 0.3, 'skills': {
+        '龍属性ダメージUP': elem(reason='コアパッシブで龍属性ダメージ1%→与ダメ+0.2%（上限22.5%）なので最優先', sources=(G8, GW, GR), core=0.2),
+        '変形強化': dmg(0.85, 1.0, 'S', 4, '武器変形で60秒 与ダメUP＋属性攻撃力+25。奥義で斧モードに変身し、スキル2・3でも剣と盾を合体させる', (GR,), '発動率85%'),
+        '連撃強化': dmg(0.5, 1.0, 'A', 7, '斧モードの連続攻撃で条件を満たせる', (G8, GR), '発動率50%'),
+        '防御反撃': dmg(0.4, 1.0, 'B', 7, 'ジャストガードで剣撃エネルギーがたまるので、ガードを狙う立ち回り', (GW,), '発動率40%'),
+        '回避強化': dmg(0.35, 1.0, 'B', 4, 'ジャスト回避でビンが1本たまる', (GR,), '発動率35%'),
+        '弱点攻撃': crit(0.65, 'B', 3, '弱点部位での会心率UP', (), '弱点部位65%'),
+        '洞察': crit(1.0, 'B', 3, '会心率UP', (G8,), '会心率1%＝期待ダメージ+0.25%'),
+        '闘志': crit(0.5, 'B', 3, '怒り時の会心率UP', (), '怒り中50%'),
+        '会心撃【属性】': elemcrit(),
+        '無垢': dmg(0.4, 1.0, 'B', 3, '体力満タン時 与ダメUP', (), '満タン維持40%'),
+        '弱点追撃': proc(0.5, 0.75, 'B', 3, '破壊済み部位への追加ダメージ', (), '破壊済み部位50%'),
+        'ポテンシャル解放': crit(0.65, 'B', 3, '開始90秒後から会心率UP', (), '狩猟時間の65%'),
+        'ガードテクニック': tiny('ガードのけぞり軽減', (G8,)),
+    }},
+}
+
 # 融光種ディアネロ（レア14・冒険ランク56〜）のスキル。どのキャラ・武器でも全部の攻撃に乗る与ダメUP（数値はアウかるのスキルデータ）。
 # 背水の陣は「体力61以下」のとき。融光怪力Lv3は体力上限-60%なので、料理で体力が150になっていても上限は60になり、常に発動する
 # （link: 融光怪力がLv3以上なら発動率を1.0にする。app.js の damageSpec と solver.js の evaluate で扱う）。
@@ -446,6 +467,47 @@ COMMON_SKILLS = {
                  'link': {'skill': '不屈の意志', 'lv': 3, 'uptime': 1.0}},
 }
 
+# ---------------- シーズン1（2026-12-25〜）：レア15の防具に1つずつ付くスキル ----------------
+# 数値はアウかる・GameWith。発動している割合は、条件と、いまのモデルの近いスキルの値から見積もる（アウかるは0%から自分で入れる作り）。
+#   連携技・共闘技が条件のもの：連携技は40秒に1回（Gamerch）、バフは45〜60秒なので、だいたい続く（80%）
+#   「協力」を使うもの：連携技・共闘技のたびに1つもらえる（Game8）。使う動きが要るので、その動きのスキル（回避強化など）を積むキャラだけ60%
+RENKEI = 0.8; KYORYOKU = 0.6; BROKEN = 0.5
+AU = 'アウかる'
+# 溜め攻撃・抜刀攻撃そのものが総ダメージに占める割合（溜め強化・抜刀一閃は「当てたあと全部に乗る」スキルなので、その発動率は使えない）
+CHARGE_SHARE = {'fiya': 0.7, 'ensho': 0.8, 'hero_gs': 0.8, 'hero_hammer': 0.7, 'lord': 0.7, 'brix': 0.35, 'folio': 0.35, 'hero_lance': 0.35}
+DRAW_SHARE = {'fiya': 0.25, 'midori': 0.25, 'hero_ls': 0.3, 'ryunosuke': 0.2}
+NAGARE = {
+    '火': ('炎の奔流', 0.8, '弱点に当てると10秒、火属性ダメージUP（パーティ全員）', '弱点に当て続けて80%'),
+    '水': ('潮の奔流', RENKEI, '「協力」をもらうか使うと60秒、水属性ダメージUP（パーティ全員）', '発動率80%'),
+    '氷': ('冷気の奔流', 0.7, '連携技・共闘技が当たると60秒、氷属性ダメージUP（3段まで・パーティ全員）', '3段に対して70%'),
+    '雷': ('雷の奔流', 0.85, '弱点に当てるたびに20秒、雷属性ダメージUP（3段まで・パーティ全員）', '3段に対して85%'),
+    '龍': ('滅びの奔流', 0.85, 'モンスターが怒り・疲労・咆哮になると60秒、龍属性ダメージUP（パーティ全員）', '発動率85%'),
+}
+def season1(cid, m):
+    sk = m['model']['skills']; wt = m['weapon']; out = {}
+    up = lambda n, d=0.0: sk[n].get('uptime', d) if n in sk else d
+    share = lambda n: sk[n].get('share', 1.0)
+    weak = up('弱点攻撃', 0.6)
+    core = next((v.get('core', 0.0) for k, v in sk.items() if k.endswith('属性ダメージUP')), 0.0)
+    for el, (name, u, why, asm) in NAGARE.items():
+        if m.get('element') in (None, el):
+            out[name] = {**elem('A', 6, 'レア15で付く。' + why, (AU, GW), asm, core), 'uptime': u, 'elem': el}
+    add = lambda name, u, sh, why, asm: out.__setitem__(name, dmg(round(u, 3), sh, 'A', 6, 'レア15で付く。' + why, (AU, GW), asm))
+    if cid in CHARGE_SHARE: add('好機・溜め痛撃', weak, CHARGE_SHARE[cid], '溜め攻撃を弱点に当てたとき与ダメUP', f'溜め攻撃が総ダメージの{round(CHARGE_SHARE[cid]*100)}%・弱点{round(weak*100)}%')
+    if cid in DRAW_SHARE: add('好機・抜刀一閃', RENKEI, DRAW_SHARE[cid], '連携技・共闘技のあと45秒、抜刀した攻撃の与ダメUP', f'抜刀攻撃が総ダメージの{round(DRAW_SHARE[cid]*100)}%')
+    if '気力変換' in sk: add('好機・気力', RENKEI, share('気力変換'), '連携技・共闘技のあと45秒、スタミナを使う攻撃の与ダメUP', '発動率80%・乗る攻撃は気力変換と同じ')
+    if '一撃貫通' in sk: add('流転・貫通撃', 0.7, share('一撃貫通'), '部位を壊すたびに90秒、貫通攻撃の与ダメUP', '発動率70%・乗る攻撃は一撃貫通と同じ')
+    if wt in ('弓', 'ヘビィボウガン'): add('協力射撃', RENKEI, 1.0, '連携技・共闘技のあと45秒、遠距離攻撃の与ダメUP', '発動率80%')
+    if '剛勢' in sk: add('協力強打', KYORYOKU * min(1.0, up('剛勢') / 0.5), 1.0, '剛猛のあと「協力」を使って90秒、与ダメUP（2段まで）', '2段に対しての割合')
+    if '回避強化' in sk: add('協力カウンター', KYORYOKU * min(1.0, up('回避強化') / 0.5), 1.0, 'ジャスト回避のあと「協力」を使って90秒、与ダメUP（2段まで）', '2段に対しての割合')
+    if '防御反撃' in sk: add('協力守勢', KYORYOKU * min(1.0, up('防御反撃') / 0.5), 1.0, 'ジャストガードのあと「協力」を使って90秒、与ダメUP（2段まで）', '2段に対しての割合')
+    if 'チャージ準備' in sk: add('協力チャージ', up('チャージ準備'), 1.0, 'スタミナ満タンを10秒保つと「協力」を使って50秒、与ダメUP', '発動率はチャージ準備と同じ')
+    if '滞空' in sk: add('空中特攻', weak * up('滞空', 1.0), share('滞空'), '滞空スキルを弱点に当てたとき与ダメUP＋氷属性攻撃力', f'滞空攻撃の割合は滞空と同じ・弱点{round(weak*100)}%')
+    if wt in ('ヘビィボウガン', 'チャージアックス'): add('集中・装填', 0.9 * BROKEN, 1.0, 'リロード・ビンのチャージのあと30秒、壊した部位への与ダメUP＋龍属性攻撃力', '発動率90%・壊した部位50%')
+    if '弁当好き' in sk: add('集中・満腹術', up('弁当好き') * BROKEN, 1.0, 'こんがり肉を食べて45秒、壊した部位への与ダメUP', '発動率は弁当好きと同じ・壊した部位50%')
+    add('集中・精神統一', 0.9 * BROKEN, 1.0, '壊した部位に当て続けると、その部位への与ダメUP（4段まで）', '4段を90%・壊した部位50%')
+    return out
+
 HERO_ELEMENT_NOTE = ' 属性は、Game8・アルテマが火（レウス／ジャナフ／リオハート防具と絵装リオレイアが揃う）を先頭に推奨、GameWithは「5属性のうち一番数値の高い武器」。爆破・毒・麻痺武器だと属性特化と会心コアパッシブが発動しないので不利。'
 ELEM_UP_SHARE = 1.2
 for cid, m in models.items():
@@ -453,6 +515,8 @@ for cid, m in models.items():
         m['note'] = m['note'] + HERO_ELEMENT_NOTE
     m['model'].setdefault('elemUpShare', ELEM_UP_SHARE)
     for k, v in COMMON_SKILLS.items():
+        m['model']['skills'].setdefault(k, v)
+    for k, v in season1(cid, m).items():
         m['model']['skills'].setdefault(k, v)
 json.dump({'characters': models}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print('wrote', OUT, len(models), 'models')

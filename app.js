@@ -1,6 +1,6 @@
 /* 融光工房 ― UI */
 'use strict';
-const APP_VERSION = '2026.12.04-1';
+const APP_VERSION = '2026.12.26-1';
 const STORE_KEY = 'mho-equip:v1';
 const PART_JP = { head: '頭', body: '胴', arm: '腕', waist: '腰', leg: '脚' };
 const $ = (sel) => document.querySelector(sel);
@@ -101,7 +101,7 @@ function init() {
 /* ---------- 選択（上の1行と、「変更」で開く選択欄） ---------- */
 const HERO_WEAPONS = [['gs', '大剣'], ['ls', '太刀'], ['db', '双剣'], ['lance', 'ランス'], ['hammer', 'ハンマー'], ['cb', 'チャアク'], ['hbg', 'ヘビィ'], ['bow', '弓']];
 const HERO_ELEMENTS = ['火', '水', '雷', '氷', '龍'];
-const CHAR_ORDER = ['pepe', 'fiya', 'stiria', 'midori', 'luca', 'cless', 'ensho', 'akenia', 'lord', 'haze', 'raya', 'madre', 'folio', 'brix', 'ryunosuke'];
+const CHAR_ORDER = ['yumia', 'pepe', 'fiya', 'stiria', 'midori', 'luca', 'cless', 'ensho', 'akenia', 'lord', 'haze', 'raya', 'madre', 'folio', 'brix', 'ryunosuke'];
 const SHORT_WEAPON = { 'ヘビィボウガン': 'ヘビィ', 'チャージアックス': 'チャアク' };
 const WEAPON_TYPE = { hbg: 'ヘビィボウガン', ls: '太刀', gs: '大剣', db: '双剣', lance: 'ランス', hammer: 'ハンマー', cb: 'チャージアックス', bow: '弓' };
 function heroElement() { return HERO_ELEMENTS.includes(state.heroElement) ? state.heroElement : '火'; }
@@ -404,6 +404,7 @@ function damageSpec(c, elem, weapon) {
     links: [], // 連動：need が lv 以上のとき skill に D を足す（背水の陣は融光怪力Lv3で常に発動）
   };
   for (const [name0, def] of Object.entries(c.modelSkills || {})) {
+    if (def.elem && def.elem !== elem) continue; // 炎の奔流など、その属性のときだけのスキル
     const sk = skillDef(name0), levels = (sk && sk.levels) || [];
     const up = def.uptime ?? 1, share = def.share ?? 1;
     const t = { D: [], U: [], A: [], C: [], E: [] };
@@ -415,7 +416,7 @@ function damageSpec(c, elem, weapon) {
       else {
         const pct = l.pct || 0, p = (yuko ? (l.pctYuko ?? pct) : pct) || 0;
         switch (def.kind) {
-          case 'element': U = p; D = p * (def.core || 0); break; // core: 属性ダメージ1%が与ダメにもなるキャラ
+          case 'element': U = p * up; D = p * up * (def.core || 0); break; // core: 属性ダメージ1%が与ダメにもなるキャラ
           case 'crit': A = pct * up; break;
           case 'elemCrit': C = p; break;
           case 'proc': D = (def.chance ?? 0.75) * p * up; break;
@@ -423,7 +424,7 @@ function damageSpec(c, elem, weapon) {
           case 'fixed': D = (def.value ?? 0.03) * 100 * (l.lv || i + 1); break;
           default: D = p * up * share;
         }
-        E = l.flat || 0; // Lv7 などの「属性攻撃力+50」
+        E = l.flatEl ? (l.flatEl === elem ? l.flat * up : 0) : (l.flat || 0); // Lv7 などの「属性攻撃力+50」。flatEl は「氷属性攻撃力+5」のように属性が決まっているもの
       }
       t.D.push(D); t.U.push(U); t.A.push(A); t.C.push(C); t.E.push(E);
     }
@@ -475,6 +476,7 @@ function weightsFor(c, elem) {
   const w = Object.assign({}, (yuko && c.weightsYuko) ? c.weightsYuko : (c.weights || {}));
   let out = w;
   if (c.elementSelectable) { out = {}; for (const [k, v] of Object.entries(w)) out[k.replace('{属性}', elem)] = v; }
+  for (const [k, d] of Object.entries(c.modelSkills || {})) if (d.elem && d.elem !== elem) delete out[k]; // 氷のときだけの「冷気の奔流」などを、ほかの属性で数えない
   const sp = specFor(c, elem);
   if (sp) Object.assign(out, specWeights(sp));
   return out;
@@ -523,12 +525,13 @@ function applyFixes(reinit = true) {
   if (reinit && worker) worker.postMessage({ type: 'init', armor: DATA.armor, skills: DATA.skills });
 }
 function saveFixes() { saveState(); applyFixes(); cur.elemDps = {}; renderRank(false); solve(); }
+const CAP_MAX = 15; // いま強化できるいちばん上のレア（シーズン1は 1/10 にレア16、1/17 にレア17 が開く。シーズンが終わるとレア14に戻る）
 function capTable() { return (state.fix && state.fix.rankCap) || DATA.monsters.rankCap || []; }
 // 「ランクRではレアCまで」と分かったときに、表全体をそれに合わせる
 function setCapFix(rank, cap) {
   const at = {};
   for (const [r, c] of capTable()) at[c] = r;
-  for (let c = 3; c <= 14; c++) {
+  for (let c = 3; c <= CAP_MAX; c++) {
     if (c <= cap) { if (at[c] == null || at[c] > rank) at[c] = rank; }
     else if (at[c] != null && at[c] <= rank) at[c] = rank + 1;
   }
@@ -640,7 +643,7 @@ function renderCapFix() {
     return;
   }
   if (capFixVal == null) capFixVal = rankCap();
-  const set = (v) => { capFixVal = Math.min(14, Math.max(2, v)); renderCapFix(); };
+  const set = (v) => { capFixVal = Math.min(CAP_MAX, Math.max(2, v)); renderCapFix(); };
   box.append(el('div', { class: 'fix' },
     el('div', { class: 'fixLine' }, el('span', { class: 'fixLbl', text: `ランク${state.rank}の強化上限` }), stepBtn('−', '上限を1下げる', () => set(capFixVal - 1)),
       el('span', { class: 'fixVal', text: `レア${capFixVal}` }), stepBtn('＋', '上限を1上げる', () => set(capFixVal + 1))),
@@ -716,7 +719,9 @@ function weaponCands(c, { rank = state.rank, cap = null, elem = charElement(c) }
   }
   // 赤羽（冒険団）武器は数値上は同レアの武器と並ぶが、攻略サイトの終盤装備では1本も採用されておらず実戦では弱い。
   // ほかに作れる武器があるときは後ろに回す
-  return out.sort((a, b) => (a.w.guild - b.w.guild) || (b.power - a.power));
+  // 前のシーズンの鋭精武器（past）は、もう新しく作れないので、ほかに作れる武器があるときは後ろに回す
+  const back = (x) => (x.w.guild ? 2 : x.w.past ? 1 : 0);
+  return out.sort((a, b) => (back(a) - back(b)) || (b.power - a.power));
 }
 const BASE_POWER = 100; // 武器データが無いときの仮の値
 
@@ -798,7 +803,7 @@ function solve() {
   cur.plan = null; cur.esouDone = false; cur.lastBuilds = cur.lastCompare = cur.lastNext = null; cur.dbBest = null;
   cur.nextShown = null; cur.goalSame = null; for (let i = esouQ.length - 1; i >= 0; i--) if (esouQ[i].el) esouQ.splice(i, 1); syncNextFold();
   cur.weapon = weaponCands(c)[0] || null;
-  cur.goalWeapon = weaponCands(c, { rank: 99, cap: 14 })[0] || null;
+  cur.goalWeapon = weaponCands(c, { rank: 99, cap: CAP_MAX })[0] || null;
   renderWho();
   const W = effectiveWeights(c);
   const wants = wantsFor(c);
@@ -831,7 +836,7 @@ function solve() {
   jobs.push(() => { const axes = compareAxes(c); if (!cur.armor || !axes.length) { renderCompare([]); return null; }
     return { ...now, type: 'compare', wants, axes, K: 12, baseScore: cur.armor.score }; });
   if (c.elementSelectable) for (const e of HERO_ELEMENTS) jobs.push({ ...now, type: 'solve', elem: e, weights: weightsFor(c, e), spec: specFor(c, e), wants: wantsFor(c, e), topN: 1, K: 10 });
-  jobs.push({ reqId, type: 'solve', goal: true, weights: W, spec: specFor(c, charElement(c), cur.goalWeapon), wants, availableSeries: DATA.armor.series.map(s => s.name).filter(n => !seriesHidden(n)), rarityCap: 14, orbTier: 6, topN: 1, K: 12, ban: banList() });
+  jobs.push({ reqId, type: 'solve', goal: true, weights: W, spec: specFor(c, charElement(c), cur.goalWeapon), wants, availableSeries: DATA.armor.series.map(s => s.name).filter(n => !seriesHidden(n)), rarityCap: CAP_MAX, orbTier: 6, topN: 1, K: 12, ban: banList() });
   runJobs(jobs);
 }
 // 計算の依頼は1つずつ送る。条件が変わったら残りは捨てて、新しい依頼に入れ替える
@@ -1198,7 +1203,7 @@ function renderGear() {
     if (w.guild) body.push(el('p', { text: 'このランクで作れるほかの武器が無いので冒険団武器。モンスター武器が作れるようになったら乗り換え推奨。' }));
     if (w.apex) {
       const alt = weaponCands(c).find(x => !x.w.apex && !x.w.guild);
-      body.push(el('p', { text: `鋭精武器。属性は作るときに選ぶ（分解すれば作り直せる）。シーズン0で作れるのは今のところ2本まで。${w.effect ? w.effect.replace(/【\s*|\s*】/g, '') : ''}` }));
+      body.push(el('p', { text: w.past ? 'シーズン0の鋭精武器。極意と覚醒の効果は切れていて、レア14まで。' : `鋭精武器。属性は作るときに選ぶ（分解すれば作り直せる）。${w.effect ? w.effect.replace(/【\s*|\s*】/g, '') : ''}` }));
       if (alt) body.push(el('p', { text: `この属性で作っていなければ：${alt.w.name}（レア${alt.r}・実効${fmtInt(alt.power)}）` }));
     }
     body.push(fixToggle(() => weaponEditor(w.name, r)));

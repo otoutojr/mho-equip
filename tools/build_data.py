@@ -267,7 +267,7 @@ def model_weights(model, skill_name, skill, yuko=False):
         if kind == 'dmg':
             m = 1 + p * up * share
         elif kind == 'element':
-            m = (1 + p * e_up) * (1 + p * spec.get('core', 0.0))
+            m = (1 + p * up * e_up) * (1 + p * up * spec.get('core', 0.0))
         elif kind == 'crit':
             m = 1 + pct * up * crit_per
         elif kind == 'elemCrit':
@@ -355,7 +355,7 @@ def build_characters(raw, skills, overrides):
         entry = {'id': c['id'], 'name': c.get('name', c['id']), 'rarity': c.get('rarity'), 'type': None if hero else c.get('type'), 'weapon': c.get('weapon'), 'element': None if hero else c.get('element'),
                  'elementSelectable': hero, 'mechanics': c.get('mechanics') or [], 'priorities': prios, 'weights': weights, 'weightsYuko': weights_y, 'note': c.get('note') or '',
                  'scoreMode': 'log' if c.get('model') else 'sum', 'model': ({k: v for k, v in c['model'].items() if k != 'skills'} if c.get('model') else None),
-                 'modelSkills': ({k: {kk: vv for kk, vv in v.items() if kk in ('kind', 'uptime', 'share', 'chance', 'core', 'value', 'fallback', 'link')} for k, v in c['model']['skills'].items()} if c.get('model') else None),
+                 'modelSkills': ({k: {kk: vv for kk, vv in v.items() if kk in ('kind', 'uptime', 'share', 'chance', 'core', 'value', 'fallback', 'link', 'elem')} for k, v in c['model']['skills'].items()} if c.get('model') else None),
                  'sources': c.get('sources') or []}
         ov = ((overrides or {}).get('characters') or {}).get(c['id'])
         if ov and ov.get('weights'):

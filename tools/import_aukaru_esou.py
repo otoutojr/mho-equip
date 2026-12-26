@@ -19,6 +19,7 @@
 """
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -33,7 +34,10 @@ RATES = {
     'esou-set:3008': (0.9, '当て続ければ5段を保てる（12秒）'),              # 湧雷4
     'esou-set:3018': (0.75, '自分の奥義のあと60秒'),                        # 破竜4
     'esou-set:3022': (0.95, '当てるたびに8秒'),                             # 氷霜4
-    'esou-set:3024': (0.2, '制圧している時間を2割とみる'),                  # 嵐威2
+    'esou-set:3024': (0.2, '制圧している時間を2割とみる'),                  # 嵐威2（2026-12-23 まで）
+    'esou-set:3029': (0.2, '制圧している時間を2割とみる'),                  # 嵐威1（2026-12-23 から）
+    'esou-set:1013:4': (0.0, '全属性+20%は常に。ガードのあとの氷+10%は数えない'),  # 嵐の鋭精4
+    'esou-set:1014:4': (0.85, '同じ部位に5回続けて当てるたびに60秒'),         # 不屈の破壊者4
 }
 # 条件つきの固有効果を、キャラのモデル（characters.json の modelSkills）のどの値で見積もるか。
 #   skills: この中にキャラが持っているスキルがあれば、その発動率×割合のいちばん高いものを使う
@@ -60,6 +64,22 @@ CORE_RULES = {
 }
 
 # アウかるの名前がゲーム内の表示と違うもの
+# シーズンが終わって効かなくなった固有効果（「S0シーズン限定」）。絵装そのものとセット・サブの数値は使える
+SEASON = 'S1'
+# アウかるのデータにまだ無いセット（2026-12-23 のアップデートで付いた。GameWith の絵装セット一覧で確認）
+EXTRA_SETS = {'絵装・レイギエナ': ['1013'], '絵装・融光種レイギエナ': ['1013']}
+# 追加の条件が要る効果は、その分だけ小さく数える（3秒以内に5回当てたときの龍+10%は、その半分の時間とみる）
+EFFECT_SCALE = {'esou-set:1014:4:fast': 0.5}
+# アウかるの文が仮訳のもの → GameWith に載っているゲーム内の文
+TEXT = {
+    '絵装・ヴォルガノス': '火耐性+20、火属性やられにならない。',
+    '絵装・ジンオウガ': '雷耐性+20、雷属性やられにならない。',
+    '絵装・ドドガマル': '初めて力尽きた後、自身の被ダメージ-5%。2回目は-10%、3回目は-15%になる。',
+    'esou-set:1013:4': '自身の属性ダメージ+20%。ガードに成功すると、氷属性ダメージ+10%。90秒持続。',
+    'esou-set:1014:4': '同じ部位に5回連続で攻撃を当てると、自身の属性ダメージ+20%。60秒持続。3秒以内に当てた場合、龍属性ダメージがさらに+10%。',
+}
+# まだ手に入らない絵装（融光種ドドガマルは 2027-01-10 から）
+HOLD = {'絵装・融光種ドドガマル'}
 NAME_FIX = {'絵装・カラカクレ族の戦士': '絵装・パジャプー戦士', '絵装・カラカクレ族の投手': '絵装・パジャプー投手'}
 
 
@@ -72,7 +92,7 @@ def effects(src):
         w = e.get('weaponElement')
         if w == 'none':  # 属性の無い武器だけ
             continue
-        x = {'f': f, 'v': e['value']}
+        x = {'f': f, 'v': e['value'] * EFFECT_SCALE.get(e.get('key'), 1)}
         if e.get('element') in EL and f == 'U':
             x['el'] = EL[e['element']]
         if w:
@@ -93,7 +113,7 @@ def main():
         stages = []
         for st in s['stages']:
             ef = effects(st.get('effects'))
-            row = {'count': st['count'], 'text': st['description'].replace('\n', ''), 'effects': ef}
+            row = {'count': st['count'], 'text': TEXT.get(st['key'], st['description'].replace('\n', '')), 'effects': ef}
             if st['key'] in RATES and any(e.get('cond') for e in ef):
                 row['rate'], row['why'] = RATES[st['key']]
             stages.append(row)
@@ -102,7 +122,10 @@ def main():
     for c in cat['charms']:
         if c['quality'] != 4:
             continue
-        c['name'] = NAME_FIX.get(c['name'], c['name'])
+        c['name'] = NAME_FIX.get(c['name'], c['name']).replace('\n', '')
+        if c['name'] in HOLD:
+            continue
+        c['sets'] = c['sets'] + [x for x in EXTRA_SETS.get(c['name'], []) if x not in c['sets']]
         sub = {}
         for o in c['mainSlots'][0]['options']:
             k = FIELD.get(o['field'])
@@ -111,9 +134,13 @@ def main():
         row = {'name': c['name'], 'cost': c['cost'], 'art': str(c['archetype']), 'sets': c['sets'], 'slots': len(c['mainSlots']), 'sub': sub}
         p = c.get('primary') or {}
         if p.get('description'):
-            row['core'] = {'text': p['description'], 'effects': effects(p.get('effects'))}
-            if 'シーズン限定' in p['description']:
-                row['season'] = 'S0'
+            row['core'] = {'text': TEXT.get(c['name'], p['description']), 'effects': effects(p.get('effects'))}
+            m = re.search(r'(S\d)シーズン限定', p['description'])
+            if m and m.group(1) == SEASON:
+                row['season'] = SEASON
+            elif m:
+                row['core'] = {'text': f'{m.group(1)}限定の効果は終了', 'effects': []}
+                cards.append(row); continue
             rule = CORE_RULES.get(c['name'])
             if rule:
                 row['core']['rule'] = rule

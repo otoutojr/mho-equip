@@ -742,7 +742,7 @@
    "type": "大剣",
    "element": "水",
    "baseRarity": 9,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 268,
@@ -791,6 +791,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -1093,7 +1099,7 @@
    "type": "大剣",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -1136,6 +1142,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -1226,7 +1238,7 @@
    "type": "大剣",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 331,
@@ -1269,6 +1281,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 4.2,
@@ -1509,7 +1527,7 @@
    "type": "大剣",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 357,
@@ -1552,6 +1570,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -1569,7 +1593,7 @@
    "type": "大剣",
    "element": "水",
    "baseRarity": 9,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 274,
@@ -1618,6 +1642,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -1780,7 +1810,7 @@
    "type": "大剣",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -1823,6 +1853,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -1980,7 +2016,7 @@
    "type": "大剣",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 282,
@@ -2029,6 +2065,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -2047,7 +2089,7 @@
    "type": "大剣",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 201,
@@ -2102,6 +2144,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 5.4,
@@ -2118,7 +2166,7 @@
    "type": "大剣",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 111,
@@ -2185,6 +2233,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -2926,7 +2980,7 @@
    "type": "太刀",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -2969,6 +3023,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -3316,7 +3376,7 @@
    "type": "太刀",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 251,
@@ -3365,6 +3425,12 @@
      "element": 454,
      "affinity": 8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 5.2,
@@ -3418,7 +3484,7 @@
    "type": "太刀",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -3461,6 +3527,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -3478,7 +3550,7 @@
    "type": "太刀",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 357,
@@ -3521,6 +3593,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -3782,7 +3860,7 @@
    "type": "太刀",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 331,
@@ -3825,6 +3903,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 4.5,
@@ -3891,7 +3975,7 @@
    "type": "太刀",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 217,
@@ -3946,6 +4030,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -3962,7 +4052,7 @@
    "type": "太刀",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 113,
@@ -4029,6 +4119,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -4617,7 +4713,7 @@
    "type": "双剣",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -4660,6 +4756,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -4940,7 +5042,7 @@
    "type": "双剣",
    "element": "氷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 274,
@@ -4990,6 +5092,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -4,
@@ -5225,7 +5333,7 @@
    "type": "双剣",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 251,
@@ -5274,6 +5382,12 @@
      "element": 454,
      "affinity": 8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 5.2,
@@ -5292,7 +5406,7 @@
    "type": "双剣",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -5335,6 +5449,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -5453,7 +5573,7 @@
    "type": "双剣",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 346,
@@ -5496,6 +5616,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -5513,7 +5639,7 @@
    "type": "双剣",
    "element": "火",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 261,
@@ -5563,6 +5689,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 3.9,
@@ -5581,7 +5713,7 @@
    "type": "双剣",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 206,
@@ -5636,6 +5768,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -5652,7 +5790,7 @@
    "type": "双剣",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 111,
@@ -5719,6 +5857,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -6420,7 +6564,7 @@
    "type": "ランス",
    "element": "火",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 261,
@@ -6470,6 +6614,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 3.9,
@@ -7008,7 +7158,7 @@
    "type": "ランス",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 318,
@@ -7051,6 +7201,12 @@
      "element": 454,
      "affinity": 8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 5.6,
@@ -7103,7 +7259,7 @@
    "type": "ランス",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 357,
@@ -7146,6 +7302,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -7358,7 +7520,7 @@
    "type": "ランス",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 282,
@@ -7407,6 +7569,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -7425,7 +7593,7 @@
    "type": "ランス",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 210,
@@ -7480,6 +7648,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -7496,7 +7670,7 @@
    "type": "ランス",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 111,
@@ -7563,6 +7737,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -8472,7 +8652,7 @@
    "type": "ハンマー",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -8515,6 +8695,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -8781,7 +8967,7 @@
    "type": "ハンマー",
    "element": "氷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 286,
@@ -8831,6 +9017,12 @@
      "element": 516,
      "affinity": -6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1171,
+     "element": 586,
+     "affinity": -5.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -8.1,
@@ -8849,7 +9041,7 @@
    "type": "ハンマー",
    "element": "雷",
    "baseRarity": 9,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 274,
@@ -8898,6 +9090,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -9014,7 +9212,7 @@
    "type": "ハンマー",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 346,
@@ -9057,6 +9255,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -9130,7 +9334,7 @@
    "type": "ハンマー",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -9173,6 +9377,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -9352,7 +9562,7 @@
    "type": "ハンマー",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 282,
@@ -9401,6 +9611,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -9419,7 +9635,7 @@
    "type": "ハンマー",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 206,
@@ -9474,6 +9690,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -9490,7 +9712,7 @@
    "type": "ハンマー",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 111,
@@ -9557,6 +9779,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -10449,7 +10677,7 @@
    "type": "チャージアックス",
    "element": "氷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 274,
@@ -10499,6 +10727,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -4,
@@ -10583,7 +10817,7 @@
    "type": "チャージアックス",
    "element": "火",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 261,
@@ -10633,6 +10867,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 3.9,
@@ -10812,7 +11052,7 @@
    "type": "チャージアックス",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 276,
@@ -10861,6 +11101,12 @@
      "element": 498,
      "affinity": 3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 1.9,
@@ -11140,7 +11386,7 @@
    "type": "チャージアックス",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 346,
@@ -11183,6 +11429,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -11278,7 +11530,7 @@
    "type": "チャージアックス",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 206,
@@ -11333,6 +11585,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -11349,7 +11607,7 @@
    "type": "チャージアックス",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 111,
@@ -11416,6 +11674,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -12232,7 +12496,7 @@
    "type": "ヘビィボウガン",
    "element": "水",
    "baseRarity": 9,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 268,
@@ -12281,6 +12545,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -12298,7 +12568,7 @@
    "type": "ヘビィボウガン",
    "element": "氷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 274,
@@ -12347,6 +12617,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 4,
@@ -12463,7 +12739,7 @@
    "type": "ヘビィボウガン",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -12506,6 +12782,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -12813,7 +13095,7 @@
    "type": "ヘビィボウガン",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 346,
@@ -12856,6 +13138,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -12873,7 +13161,7 @@
    "type": "ヘビィボウガン",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 251,
@@ -12922,6 +13210,12 @@
      "element": 454,
      "affinity": 8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 5.2,
@@ -12981,7 +13275,7 @@
    "type": "ヘビィボウガン",
    "element": "水",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 268,
@@ -13030,6 +13324,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -13089,7 +13389,7 @@
    "type": "ヘビィボウガン",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -13132,6 +13432,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -13231,7 +13537,7 @@
    "type": "ヘビィボウガン",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 206,
@@ -13286,6 +13592,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -13302,7 +13614,7 @@
    "type": "ヘビィボウガン",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 111,
@@ -13369,6 +13681,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -14110,7 +14428,7 @@
    "type": "弓",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -14153,6 +14471,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -14424,7 +14748,7 @@
    "type": "弓",
    "element": "氷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 274,
@@ -14474,6 +14798,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -4,
@@ -14492,7 +14822,7 @@
    "type": "弓",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 193,
@@ -14548,6 +14878,12 @@
      "element": 454,
      "affinity": 8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 7.2,
@@ -14566,7 +14902,7 @@
    "type": "弓",
    "element": "龍",
    "baseRarity": 9,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "9": {
      "attack": 410,
@@ -14604,6 +14940,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 4.5,
@@ -14623,7 +14965,7 @@
    "type": "弓",
    "element": "火",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 201,
@@ -14678,6 +15020,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 5.4,
@@ -14731,7 +15079,7 @@
    "type": "弓",
    "element": "水",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 346,
@@ -14774,6 +15122,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -14847,7 +15201,7 @@
    "type": "弓",
    "element": "火",
    "baseRarity": 8,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "8": {
      "attack": 347,
@@ -14890,6 +15244,12 @@
      "element": 495,
      "affinity": -3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": -3.9,
@@ -15010,7 +15370,7 @@
    "type": "弓",
    "element": "龍",
    "baseRarity": 3,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "3": {
      "attack": 73,
@@ -15084,6 +15444,12 @@
      "element": 454,
      "affinity": 8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 7.2,
@@ -15102,7 +15468,7 @@
    "type": "弓",
    "element": "雷",
    "baseRarity": 7,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "7": {
      "attack": 276,
@@ -15151,6 +15517,12 @@
      "element": 498,
      "affinity": 3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 2.2,
@@ -15247,7 +15619,7 @@
    "type": "弓",
    "element": "龍",
    "baseRarity": 6,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "6": {
      "attack": 210,
@@ -15302,6 +15674,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15318,7 +15696,7 @@
    "type": "弓",
    "element": "龍",
    "baseRarity": 4,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "4": {
      "attack": 111,
@@ -15385,6 +15763,12 @@
      "element": 484,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15401,7 +15785,7 @@
    "type": "ヘビィボウガン",
    "element": "雷",
    "baseRarity": 10,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "10": {
      "attack": 521,
@@ -15432,6 +15816,12 @@
      "element": 494,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15450,7 +15840,7 @@
    "type": "双剣",
    "element": "雷",
    "baseRarity": 10,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "10": {
      "attack": 538,
@@ -15482,6 +15872,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15500,7 +15896,7 @@
    "type": "太刀",
    "element": "雷",
    "baseRarity": 10,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "10": {
      "attack": 538,
@@ -15532,6 +15928,12 @@
      "element": 510,
      "affinity": 0.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15550,7 +15952,7 @@
    "type": "双剣",
    "element": "水",
    "baseRarity": 11,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "11": {
      "attack": 681,
@@ -15576,6 +15978,12 @@
      "element": 539,
      "affinity": -8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15593,7 +16001,7 @@
    "type": "ハンマー",
    "element": "水",
    "baseRarity": 11,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "11": {
      "attack": 681,
@@ -15619,6 +16027,12 @@
      "element": 539,
      "affinity": -8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15636,7 +16050,7 @@
    "type": "チャージアックス",
    "element": "水",
    "baseRarity": 11,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "11": {
      "attack": 681,
@@ -15662,6 +16076,12 @@
      "element": 539,
      "affinity": -8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15679,7 +16099,7 @@
    "type": "ヘビィボウガン",
    "element": "水",
    "baseRarity": 11,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "11": {
      "attack": 681,
@@ -15704,6 +16124,12 @@
      "element": 539,
      "affinity": -8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15721,7 +16147,7 @@
    "type": "弓",
    "element": "水",
    "baseRarity": 11,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "11": {
      "attack": 681,
@@ -15747,6 +16173,12 @@
      "element": 539,
      "affinity": -8.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15764,7 +16196,7 @@
    "type": "双剣",
    "element": "龍",
    "baseRarity": 10,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "10": {
      "attack": 498,
@@ -15796,6 +16228,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15814,7 +16252,7 @@
    "type": "ランス",
    "element": "龍",
    "baseRarity": 10,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "10": {
      "attack": 526,
@@ -15846,6 +16284,12 @@
      "element": 498,
      "affinity": 3.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15864,7 +16308,7 @@
    "type": "チャージアックス",
    "element": "龍",
    "baseRarity": 10,
-   "maxRarity": 14,
+   "maxRarity": 15,
    "stats": {
     "10": {
      "attack": 498,
@@ -15896,6 +16340,12 @@
      "element": 472,
      "affinity": 6.0,
      "src": "アウかる（mhnowcalc.com）の装備一覧の武器データ（2026-11-24に取得）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
     }
    },
    "affinity": 0,
@@ -15961,12 +16411,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 弓の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。エネルギーを消費するごとに、融光種モンスターへのダメージがさらに+1%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840828"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840828",
+   "past": "S0"
   },
   {
    "name": "光翼・ヒッポグリフ（水）",
@@ -16020,12 +16471,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 弓の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。エネルギーを消費するごとに、融光種モンスターへのダメージがさらに+1%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840828"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840828",
+   "past": "S0"
   },
   {
    "name": "光翼・ヒッポグリフ（雷）",
@@ -16079,12 +16531,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 弓の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。エネルギーを消費するごとに、融光種モンスターへのダメージがさらに+1%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840828"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840828",
+   "past": "S0"
   },
   {
    "name": "光翼・ヒッポグリフ（氷）",
@@ -16138,12 +16591,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 弓の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。エネルギーを消費するごとに、融光種モンスターへのダメージがさらに+1%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840828"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840828",
+   "past": "S0"
   },
   {
    "name": "光翼・ヒッポグリフ（龍）",
@@ -16197,12 +16651,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 弓の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。エネルギーを消費するごとに、融光種モンスターへのダメージがさらに+1%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840828"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840828",
+   "past": "S0"
   },
   {
    "name": "光罰・バヤール（火）",
@@ -16256,12 +16711,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ヘビィボウガンの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。奥義発動後、ダメージの増加量が+12%になる。10秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840827"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840827",
+   "past": "S0"
   },
   {
    "name": "光罰・バヤール（水）",
@@ -16315,12 +16771,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ヘビィボウガンの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。奥義発動後、ダメージの増加量が+12%になる。10秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840827"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840827",
+   "past": "S0"
   },
   {
    "name": "光罰・バヤール（雷）",
@@ -16374,12 +16831,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ヘビィボウガンの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。奥義発動後、ダメージの増加量が+12%になる。10秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840827"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840827",
+   "past": "S0"
   },
   {
    "name": "光罰・バヤール（氷）",
@@ -16433,12 +16891,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ヘビィボウガンの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。奥義発動後、ダメージの増加量が+12%になる。10秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840827"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840827",
+   "past": "S0"
   },
   {
    "name": "光罰・バヤール（龍）",
@@ -16492,12 +16951,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ヘビィボウガンの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。奥義発動後、ダメージの増加量が+12%になる。10秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840827"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840827",
+   "past": "S0"
   },
   {
    "name": "光輝・モントーバン（火）",
@@ -16551,12 +17011,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 チャージアックスの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。ビンのエネルギーをチャージした後、融光種モンスターへのダメージがさらに+12%。8秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840826"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840826",
+   "past": "S0"
   },
   {
    "name": "光輝・モントーバン（水）",
@@ -16610,12 +17071,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 チャージアックスの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。ビンのエネルギーをチャージした後、融光種モンスターへのダメージがさらに+12%。8秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840826"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840826",
+   "past": "S0"
   },
   {
    "name": "光輝・モントーバン（雷）",
@@ -16669,12 +17131,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 チャージアックスの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。ビンのエネルギーをチャージした後、融光種モンスターへのダメージがさらに+12%。8秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840826"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840826",
+   "past": "S0"
   },
   {
    "name": "光輝・モントーバン（氷）",
@@ -16728,12 +17191,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 チャージアックスの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。ビンのエネルギーをチャージした後、融光種モンスターへのダメージがさらに+12%。8秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840826"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840826",
+   "past": "S0"
   },
   {
    "name": "光輝・モントーバン（龍）",
@@ -16787,12 +17251,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 チャージアックスの極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。ビンのエネルギーをチャージした後、融光種モンスターへのダメージがさらに+12%。8秒持続。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840826"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840826",
+   "past": "S0"
   },
   {
    "name": "光芒・クルタナ（火）",
@@ -16846,12 +17311,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ランスの極意 】 この武器を装備している時、スタミナ消費が追加で-5%、融光種モンスターへのダメージが追加で+8%。奥義の影響を受けているメンバーの奥義チャージ効率+6%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840825"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840825",
+   "past": "S0"
   },
   {
    "name": "光芒・クルタナ（水）",
@@ -16905,12 +17371,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ランスの極意 】 この武器を装備している時、スタミナ消費が追加で-5%、融光種モンスターへのダメージが追加で+8%。奥義の影響を受けているメンバーの奥義チャージ効率+6%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840825"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840825",
+   "past": "S0"
   },
   {
    "name": "光芒・クルタナ（雷）",
@@ -16964,12 +17431,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ランスの極意 】 この武器を装備している時、スタミナ消費が追加で-5%、融光種モンスターへのダメージが追加で+8%。奥義の影響を受けているメンバーの奥義チャージ効率+6%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840825"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840825",
+   "past": "S0"
   },
   {
    "name": "光芒・クルタナ（氷）",
@@ -17023,12 +17491,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ランスの極意 】 この武器を装備している時、スタミナ消費が追加で-5%、融光種モンスターへのダメージが追加で+8%。奥義の影響を受けているメンバーの奥義チャージ効率+6%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840825"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840825",
+   "past": "S0"
   },
   {
    "name": "光芒・クルタナ（龍）",
@@ -17082,12 +17551,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ランスの極意 】 この武器を装備している時、スタミナ消費が追加で-5%、融光種モンスターへのダメージが追加で+8%。奥義の影響を受けているメンバーの奥義チャージ効率+6%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840825"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840825",
+   "past": "S0"
   },
   {
    "name": "光響・オリファント（火）",
@@ -17141,12 +17611,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ハンマーの極意 】 この武器を装備している時、融光種モンスターへのダメージが追加で+8%。融光種モンスターの頭に命中すると、ダメージが追加で+3%し、与えるスタン値も増加する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840824"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840824",
+   "past": "S0"
   },
   {
    "name": "光響・オリファント（水）",
@@ -17200,12 +17671,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ハンマーの極意 】 この武器を装備している時、融光種モンスターへのダメージが追加で+8%。融光種モンスターの頭に命中すると、ダメージが追加で+3%し、与えるスタン値も増加する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840824"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840824",
+   "past": "S0"
   },
   {
    "name": "光響・オリファント（雷）",
@@ -17259,12 +17731,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ハンマーの極意 】 この武器を装備している時、融光種モンスターへのダメージが追加で+8%。融光種モンスターの頭に命中すると、ダメージが追加で+3%し、与えるスタン値も増加する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840824"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840824",
+   "past": "S0"
   },
   {
    "name": "光響・オリファント（氷）",
@@ -17318,12 +17791,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ハンマーの極意 】 この武器を装備している時、融光種モンスターへのダメージが追加で+8%。融光種モンスターの頭に命中すると、ダメージが追加で+3%し、与えるスタン値も増加する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840824"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840824",
+   "past": "S0"
   },
   {
    "name": "光響・オリファント（龍）",
@@ -17377,12 +17851,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 ハンマーの極意 】 この武器を装備している時、融光種モンスターへのダメージが追加で+8%。融光種モンスターの頭に命中すると、ダメージが追加で+3%し、与えるスタン値も増加する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840824"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840824",
+   "past": "S0"
   },
   {
    "name": "光影・オートクレール（火）",
@@ -17436,12 +17911,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.0,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 双剣の極意 】 融光種モンスターの狩猟中、連撃ダメージを与えた時に会心率+1%。1秒につき最大1スタック獲得可能。最大20スタックまで可能、狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840823"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840823",
+   "past": "S0"
   },
   {
    "name": "光影・オートクレール（水）",
@@ -17495,12 +17971,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.0,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 双剣の極意 】 融光種モンスターの狩猟中、連撃ダメージを与えた時に会心率+1%。1秒につき最大1スタック獲得可能。最大20スタックまで可能、狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840823"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840823",
+   "past": "S0"
   },
   {
    "name": "光影・オートクレール（雷）",
@@ -17554,12 +18031,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.0,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 双剣の極意 】 融光種モンスターの狩猟中、連撃ダメージを与えた時に会心率+1%。1秒につき最大1スタック獲得可能。最大20スタックまで可能、狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840823"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840823",
+   "past": "S0"
   },
   {
    "name": "光影・オートクレール（氷）",
@@ -17613,12 +18091,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.0,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 双剣の極意 】 融光種モンスターの狩猟中、連撃ダメージを与えた時に会心率+1%。1秒につき最大1スタック獲得可能。最大20スタックまで可能、狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840823"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840823",
+   "past": "S0"
   },
   {
    "name": "光影・オートクレール（龍）",
@@ -17672,12 +18151,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.0,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 双剣の極意 】 融光種モンスターの狩猟中、連撃ダメージを与えた時に会心率+1%。1秒につき最大1スタック獲得可能。最大20スタックまで可能、狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840823"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840823",
+   "past": "S0"
   },
   {
    "name": "光耀・ジョワユーズ（火）",
@@ -17731,12 +18211,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 太刀の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。練気ゲージ段階が1上がるごとに、融光種モンスターへのダメージがさらに+1.4%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840822"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840822",
+   "past": "S0"
   },
   {
    "name": "光耀・ジョワユーズ（水）",
@@ -17790,12 +18271,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 太刀の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。練気ゲージ段階が1上がるごとに、融光種モンスターへのダメージがさらに+1.4%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840822"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840822",
+   "past": "S0"
   },
   {
    "name": "光耀・ジョワユーズ（雷）",
@@ -17849,12 +18331,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 太刀の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。練気ゲージ段階が1上がるごとに、融光種モンスターへのダメージがさらに+1.4%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840822"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840822",
+   "past": "S0"
   },
   {
    "name": "光耀・ジョワユーズ（氷）",
@@ -17908,12 +18391,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 太刀の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。練気ゲージ段階が1上がるごとに、融光種モンスターへのダメージがさらに+1.4%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840822"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840822",
+   "past": "S0"
   },
   {
    "name": "光耀・ジョワユーズ（龍）",
@@ -17967,12 +18451,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 太刀の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。練気ゲージ段階が1上がるごとに、融光種モンスターへのダメージがさらに+1.4%。最大3スタックまで可能。狩猟終了まで持続する。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840822"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840822",
+   "past": "S0"
   },
   {
    "name": "光稜・デュランダル（火）",
@@ -18026,12 +18511,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 大剣の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。スキルを最適なタイミングまで溜めた時、抜刀攻撃の融光種モンスターへの会心率+12%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840821"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840821",
+   "past": "S0"
   },
   {
    "name": "光稜・デュランダル（水）",
@@ -18085,12 +18571,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 大剣の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。スキルを最適なタイミングまで溜めた時、抜刀攻撃の融光種モンスターへの会心率+12%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840821"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840821",
+   "past": "S0"
   },
   {
    "name": "光稜・デュランダル（雷）",
@@ -18144,12 +18631,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 大剣の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。スキルを最適なタイミングまで溜めた時、抜刀攻撃の融光種モンスターへの会心率+12%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840821"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840821",
+   "past": "S0"
   },
   {
    "name": "光稜・デュランダル（氷）",
@@ -18203,12 +18691,13 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 大剣の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。スキルを最適なタイミングまで溜めた時、抜刀攻撃の融光種モンスターへの会心率+12%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840821"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840821",
+   "past": "S0"
   },
   {
    "name": "光稜・デュランダル（龍）",
@@ -18262,12 +18751,3771 @@
    "yuko": false,
    "derived": false,
    "apex": true,
-   "yukoBonus": 0.08,
+   "yukoBonus": 0,
    "minRank": 40,
    "effect": "【 大剣の極意 】 この武器を装備している時、融光種モンスターへのダメージ+8%。スキルを最適なタイミングまで溜めた時、抜刀攻撃の融光種モンスターへの会心率+12%。（S0シーズン限定）",
    "material": "重光の玉×1、輝光の結晶×12",
    "note": "鋭精武器（シーズン0）。作るときに属性を選ぶ。分解すれば別の武器種・属性で作り直せる（覚醒素材は戻らない）。重光の玉が初回クリア報酬だけなので今は2本まで",
-   "sourceUrl": "https://game8.jp/mhoutlanders/840821"
+   "sourceUrl": "https://game8.jp/mhoutlanders/840821",
+   "past": "S0"
+  },
+  {
+   "name": "鉄刀【楔】",
+   "type": "太刀",
+   "element": "水",
+   "baseRarity": 5,
+   "maxRarity": 6,
+   "stats": {
+    "5": {
+     "attack": 154,
+     "element": 77,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "アイアン（鉄素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "鉄刀",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "鉄刀【神楽】",
+   "type": "太刀",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "アイアン（鉄素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "鉄刀",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "クロムガーディアン",
+   "type": "チャージアックス",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "アイアン（鉄素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "試作盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "パワーハンターボウ",
+   "type": "弓",
+   "element": "水",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ハンターボウ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ブレイブハンターボウ",
+   "type": "弓",
+   "element": "水",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ハンターボウ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ボーンスラッシャー",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ボーンブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "オオアギト",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ボーンブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "パワーシューター",
+   "type": "ヘビィボウガン",
+   "element": "火",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ボーンシューター",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ヘヴィロックボーン",
+   "type": "ハンマー",
+   "element": "雷",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ロックボーン",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "グランドロック",
+   "type": "ハンマー",
+   "element": "雷",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ロックボーン",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ディプテルス",
+   "type": "太刀",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "シュラムショテル",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターシュート",
+   "type": "弓",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアアロー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターゴーレム",
+   "type": "大剣",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアスラッシャー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "シュラムハチェット",
+   "type": "双剣",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "マッドバンガー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターキャノン",
+   "type": "ヘビィボウガン",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアアサルト",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォータースパイク",
+   "type": "ランス",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアホーン",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ディープシュラム",
+   "type": "チャージアックス",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "泥流の盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターバッシュ",
+   "type": "ハンマー",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアハンマー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノキバ",
+   "type": "太刀",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 251,
+     "element": 126,
+     "affinity": 5.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 5.2,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーショテル",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "飛雷弓イテカガチ",
+   "type": "弓",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 261,
+     "element": 131,
+     "affinity": 3.9,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 331,
+     "element": 165,
+     "affinity": 4.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 410,
+     "element": 205,
+     "affinity": 4.5,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 498,
+     "element": 249,
+     "affinity": 4.8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 595,
+     "element": 298,
+     "affinity": 5.1,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 702,
+     "element": 351,
+     "affinity": 5.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 3.9,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーボウ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ライトニングパニッシュ",
+   "type": "大剣",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "サンダーブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノツメ",
+   "type": "双剣",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 251,
+     "element": 126,
+     "affinity": 5.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 5.2,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーハチェット",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノシシ",
+   "type": "ヘビィボウガン",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 251,
+     "element": 126,
+     "affinity": 5.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 5.2,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーシューター",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ライトニングパイル",
+   "type": "ランス",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "サンダーランス",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノカイナ",
+   "type": "チャージアックス",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 261,
+     "element": 131,
+     "affinity": 3.9,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "8": {
+     "attack": 331,
+     "element": 165,
+     "affinity": 4.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 410,
+     "element": 205,
+     "affinity": 4.5,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 498,
+     "element": 249,
+     "affinity": 4.8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 595,
+     "element": 298,
+     "affinity": 5.1,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 702,
+     "element": 351,
+     "affinity": 5.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 3.9,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーアームズ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "炎斧アクセリオン",
+   "type": "チャージアックス",
+   "element": "火",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 5.6,
+   "monsters": [
+    "リオレウス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "火竜の盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "レッドビート",
+   "type": "ハンマー",
+   "element": "火",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 201,
+     "element": 100,
+     "affinity": 3.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "7": {
+     "attack": 261,
+     "element": 131,
+     "affinity": 3.9,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 3.6,
+   "monsters": [
+    "リオレウス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "火竜砕フラカン",
+   "type": "ハンマー",
+   "element": "火",
+   "baseRarity": 8,
+   "maxRarity": 14,
+   "stats": {
+    "8": {
+     "attack": 331,
+     "element": 165,
+     "affinity": 4.2,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "9": {
+     "attack": 410,
+     "element": 205,
+     "affinity": 4.5,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 498,
+     "element": 249,
+     "affinity": 4.8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 595,
+     "element": 298,
+     "affinity": 5.1,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 702,
+     "element": 351,
+     "affinity": 5.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 4.2,
+   "monsters": [
+    "リオレウス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "レッドビート",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "眩惑刀【閃】",
+   "type": "太刀",
+   "element": "雷",
+   "baseRarity": 9,
+   "maxRarity": 15,
+   "stats": {
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ツィツィヤック"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "デュエルデステリオ",
+   "type": "双剣",
+   "element": "雷",
+   "baseRarity": 9,
+   "maxRarity": 15,
+   "stats": {
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ツィツィヤック"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "アルマデステリオ",
+   "type": "ヘビィボウガン",
+   "element": "雷",
+   "baseRarity": 9,
+   "maxRarity": 15,
+   "stats": {
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ツィツィヤック"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "イルミナルアサルト",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "スティーラー",
+   "type": "太刀",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "グレイスショテル",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ファーンライク",
+   "type": "弓",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "グレイスアロー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "フロストブレイズ",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "フリーズブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "フリーズチェーン",
+   "type": "双剣",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "フリーズダガー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ロゼッテス改",
+   "type": "ヘビィボウガン",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ロゼッテス",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ギエナハルバ",
+   "type": "ランス",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "グレイスランサー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ギガフロスト",
+   "type": "チャージアックス",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "氷結の盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "融光種塊剣ラドバルク",
+   "type": "大剣",
+   "element": "龍",
+   "baseRarity": 12,
+   "maxRarity": 15,
+   "stats": {
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種ラドバルキン"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種バルキンキャノン",
+   "type": "ヘビィボウガン",
+   "element": "龍",
+   "baseRarity": 12,
+   "maxRarity": 15,
+   "stats": {
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種ラドバルキン"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種バルキンストライク",
+   "type": "ハンマー",
+   "element": "龍",
+   "baseRarity": 12,
+   "maxRarity": 15,
+   "stats": {
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種ラドバルキン"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種スティーラー",
+   "type": "太刀",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 643,
+     "element": 322,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ファーンライク",
+   "type": "弓",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種フロストブレイズ",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 643,
+     "element": 322,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種フリーズチェーン",
+   "type": "双剣",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ロゼッテス改",
+   "type": "ヘビィボウガン",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ギエナハルバ",
+   "type": "ランス",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 643,
+     "element": 322,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ギガフロスト",
+   "type": "チャージアックス",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ローゼスアロー",
+   "type": "弓",
+   "element": "龍",
+   "baseRarity": 13,
+   "maxRarity": 14,
+   "stats": {
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 5.7,
+   "monsters": [
+    "融光種リオレイア亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "角王弓ゲイルホーン",
+   "type": "弓",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "ブロスクラブ",
+   "type": "双剣",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "カーディアーカ",
+   "type": "ヘビィボウガン",
+   "element": "氷",
+   "baseRarity": 13,
+   "maxRarity": 15,
+   "stats": {
+    "13": {
+     "attack": 935,
+     "element": 468,
+     "affinity": -8.4,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8.4,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "タイラントブロス",
+   "type": "チャージアックス",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "ブロスシャッター",
+   "type": "ハンマー",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種飛竜刀【朱】",
+   "type": "太刀",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種火竜の強弓",
+   "type": "弓",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種レッドウィング",
+   "type": "大剣",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ツインフレイム",
+   "type": "双剣",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 14,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種レッドテイル",
+   "type": "ランス",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種炎斧アクセリオン",
+   "type": "チャージアックス",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種火竜砕フラカン",
+   "type": "ハンマー",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 14,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種角王弓ゲイルホーン",
+   "type": "弓",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種ブロスクラブ",
+   "type": "双剣",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種カーディアーカ",
+   "type": "ヘビィボウガン",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種タイラントブロス",
+   "type": "チャージアックス",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種ブロスシャッター",
+   "type": "ハンマー",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "ラヴァブレイズ",
+   "type": "大剣",
+   "element": "火",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ヴォルガノス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "ラヴァサイクロン",
+   "type": "双剣",
+   "element": "火",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ヴォルガノス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王刀ライキリ",
+   "type": "太刀",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王弓エンライ",
+   "type": "弓",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "迅雷の断裂斧",
+   "type": "大剣",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王双刃ハタタカミ",
+   "type": "双剣",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王砲ライゴウ",
+   "type": "ヘビィボウガン",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "迅雷の疾槍",
+   "type": "ランス",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王盾斧ライモン",
+   "type": "チャージアックス",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王鎚カミナリ",
+   "type": "ハンマー",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0,
+     "src": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）"
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
   }
  ]
 }

@@ -1,0 +1,4287 @@
+{
+ "observedAt": "2026-12-26",
+ "label": "アウかる（mhnowcalc.com）の装備データ（2026-12-26・シーズン1）",
+ "how": "アウかるの自動最適化ページの武器データ（レアごとの名前・攻撃力・属性値・会心率）から、レア15の数値と、これまで無かった武器を抜き出した（tools/import_aukaru_season.py）。無属性・状態異常の武器は対象外。鋭精武器（ルガ・エアルダ）はレア14までで、「S0シーズン限定」の極意・覚醒はシーズン1で無効（Game8 839554・GameWith 575991・アウかる速報 12/18）",
+ "weaponPatches": {
+  "光翼・ヒッポグリフ（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光翼・ヒッポグリフ（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光翼・ヒッポグリフ（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光翼・ヒッポグリフ（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光翼・ヒッポグリフ（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光罰・バヤール（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光罰・バヤール（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光罰・バヤール（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光罰・バヤール（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光罰・バヤール（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光輝・モントーバン（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光輝・モントーバン（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光輝・モントーバン（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光輝・モントーバン（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光輝・モントーバン（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光芒・クルタナ（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光芒・クルタナ（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光芒・クルタナ（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光芒・クルタナ（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光芒・クルタナ（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光響・オリファント（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光響・オリファント（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光響・オリファント（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光響・オリファント（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光響・オリファント（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光影・オートクレール（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光影・オートクレール（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光影・オートクレール（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光影・オートクレール（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光影・オートクレール（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光耀・ジョワユーズ（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光耀・ジョワユーズ（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光耀・ジョワユーズ（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光耀・ジョワユーズ（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光耀・ジョワユーズ（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光稜・デュランダル（火）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光稜・デュランダル（水）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光稜・デュランダル（雷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光稜・デュランダル（氷）": {
+   "past": "S0",
+   "yukoBonus": 0
+  },
+  "光稜・デュランダル（龍）": {
+   "past": "S0",
+   "yukoBonus": 0
+  }
+ },
+ "weaponStats": {
+  "ジャグラスハッカー": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "ジャグラスキャノン": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "黒鋼の太刀": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "黒鋼の弓": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "黒鋼の大剣": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "黒鋼の双剣": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "黒鋼の砲筒": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "黒鋼の槍": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "黒鋼の盾斧": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "黒鋼の鎚": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨刀": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨弓": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨大剣": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨双刃": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨砲": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨槍": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨盾斧": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "龍骨大槌": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "ジャナフシミター": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "ジャナフアルカウス": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "フラムエルヘレヴ改": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "ジャナフサイクロン": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "フラムエルテルマ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "ジャナフストライク": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "融光種ジャグラスハッカー": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ジャグラスキャノン": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種プリンセスアロー": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   }
+  },
+  "ライトニングバッシュ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種カガチノキバ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   }
+  },
+  "融光種飛雷弓イテカガチ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   }
+  },
+  "融光種ライトニングパニッシュ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種カガチノツメ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   }
+  },
+  "融光種カガチノシシ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   }
+  },
+  "融光種ライトニングパイル": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種カガチノカイナ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   }
+  },
+  "融光種ライトニングバッシュ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ジャナフシミター": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "融光種ジャナフアルカウス": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "融光種フラムエルヘレヴ改": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "融光種ジャナフサイクロン": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "融光種フラムエルテルマ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "融光種ジャナフストライク": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "融光種ディプテルス": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ウォーターシュート": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ウォーターゴーレム": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種シュラムハチェット": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ウォーターキャノン": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ウォータースパイク": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ディープシュラム": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種ウォーターバッシュ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "プリンセスアロー": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   }
+  },
+  "飛竜刀【朱】": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "火竜の強弓": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "レッドウィング": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "レッドテイル": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   }
+  },
+  "ブロスホーンボウ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "ブロスハチェット": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "デュエルスタッブ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "ブロスウォール": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1123,
+     "element": 561,
+     "affinity": -2.85
+    }
+   }
+  },
+  "ブロスヘッド": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1171,
+     "element": 586,
+     "affinity": -5.7
+    }
+   }
+  },
+  "融光種眩惑刀【閃】": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種デュエルデステリオ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   }
+  },
+  "融光種アルマデステリオ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   }
+  },
+  "血吸いの鎖鎌": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "ガロンダーラ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "憎しみの炎": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "ローゼスアロー": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "融光種血吸いの鎖鎌": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "融光種ガロンダーラ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   }
+  },
+  "融光種憎しみの炎": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   }
+  },
+  "融光種ブロスホーンボウ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   }
+  },
+  "融光種ブロスハチェット": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   }
+  },
+  "融光種デュエルスタッブ": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   }
+  },
+  "融光種ブロスウォール": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   }
+  },
+  "融光種ブロスヘッド": {
+   "maxRarity": 15,
+   "stats": {
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   }
+  }
+ },
+ "weapons": [
+  {
+   "name": "鉄刀【楔】",
+   "type": "太刀",
+   "element": "水",
+   "baseRarity": 5,
+   "maxRarity": 6,
+   "stats": {
+    "5": {
+     "attack": 154,
+     "element": 77,
+     "affinity": 0
+    },
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "アイアン（鉄素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "鉄刀",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "鉄刀【神楽】",
+   "type": "太刀",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "アイアン（鉄素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "鉄刀",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "クロムガーディアン",
+   "type": "チャージアックス",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "アイアン（鉄素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "試作盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "パワーハンターボウ",
+   "type": "弓",
+   "element": "水",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0
+    },
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ハンターボウ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ブレイブハンターボウ",
+   "type": "弓",
+   "element": "水",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ハンターボウ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ボーンスラッシャー",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0
+    },
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ボーンブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "オオアギト",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ボーンブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "パワーシューター",
+   "type": "ヘビィボウガン",
+   "element": "火",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ボーンシューター",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ヘヴィロックボーン",
+   "type": "ハンマー",
+   "element": "雷",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 206,
+     "element": 103,
+     "affinity": 0
+    },
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ロックボーン",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "グランドロック",
+   "type": "ハンマー",
+   "element": "雷",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ボーン（骨素材）"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ロックボーン",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ディプテルス",
+   "type": "太刀",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "シュラムショテル",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターシュート",
+   "type": "弓",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアアロー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターゴーレム",
+   "type": "大剣",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアスラッシャー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "シュラムハチェット",
+   "type": "双剣",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "マッドバンガー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターキャノン",
+   "type": "ヘビィボウガン",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアアサルト",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォータースパイク",
+   "type": "ランス",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアホーン",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ディープシュラム",
+   "type": "チャージアックス",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "泥流の盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ウォーターバッシュ",
+   "type": "ハンマー",
+   "element": "水",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 268,
+     "element": 134,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 339,
+     "element": 170,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 420,
+     "element": 210,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジュラトドス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "アクアハンマー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノキバ",
+   "type": "太刀",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 251,
+     "element": 126,
+     "affinity": 5.2
+    },
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   },
+   "affinity": 5.2,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーショテル",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "飛雷弓イテカガチ",
+   "type": "弓",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 261,
+     "element": 131,
+     "affinity": 3.9
+    },
+    "8": {
+     "attack": 331,
+     "element": 165,
+     "affinity": 4.2
+    },
+    "9": {
+     "attack": 410,
+     "element": 205,
+     "affinity": 4.5
+    },
+    "10": {
+     "attack": 498,
+     "element": 249,
+     "affinity": 4.8
+    },
+    "11": {
+     "attack": 595,
+     "element": 298,
+     "affinity": 5.1
+    },
+    "12": {
+     "attack": 702,
+     "element": 351,
+     "affinity": 5.4
+    },
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   },
+   "affinity": 3.9,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーボウ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ライトニングパニッシュ",
+   "type": "大剣",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "サンダーブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノツメ",
+   "type": "双剣",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 251,
+     "element": 126,
+     "affinity": 5.2
+    },
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   },
+   "affinity": 5.2,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーハチェット",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノシシ",
+   "type": "ヘビィボウガン",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 251,
+     "element": 126,
+     "affinity": 5.2
+    },
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   },
+   "affinity": 5.2,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーシューター",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ライトニングパイル",
+   "type": "ランス",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 274,
+     "element": 137,
+     "affinity": 0
+    },
+    "8": {
+     "attack": 346,
+     "element": 173,
+     "affinity": 0
+    },
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "サンダーランス",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "カガチノカイナ",
+   "type": "チャージアックス",
+   "element": "雷",
+   "baseRarity": 7,
+   "maxRarity": 15,
+   "stats": {
+    "7": {
+     "attack": 261,
+     "element": 131,
+     "affinity": 3.9
+    },
+    "8": {
+     "attack": 331,
+     "element": 165,
+     "affinity": 4.2
+    },
+    "9": {
+     "attack": 410,
+     "element": 205,
+     "affinity": 4.5
+    },
+    "10": {
+     "attack": 498,
+     "element": 249,
+     "affinity": 4.8
+    },
+    "11": {
+     "attack": 595,
+     "element": 298,
+     "affinity": 5.1
+    },
+    "12": {
+     "attack": 702,
+     "element": 351,
+     "affinity": 5.4
+    },
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6
+    },
+    "15": {
+     "attack": 1071,
+     "element": 535,
+     "affinity": 6.3
+    }
+   },
+   "affinity": 3.9,
+   "monsters": [
+    "トビカガチ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "パルサーアームズ",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "炎斧アクセリオン",
+   "type": "チャージアックス",
+   "element": "火",
+   "baseRarity": 8,
+   "maxRarity": 15,
+   "stats": {
+    "8": {
+     "attack": 318,
+     "element": 159,
+     "affinity": 5.6
+    },
+    "9": {
+     "attack": 394,
+     "element": 197,
+     "affinity": 6
+    },
+    "10": {
+     "attack": 479,
+     "element": 240,
+     "affinity": 6.4
+    },
+    "11": {
+     "attack": 573,
+     "element": 286,
+     "affinity": 6.8
+    },
+    "12": {
+     "attack": 676,
+     "element": 338,
+     "affinity": 7.2
+    },
+    "13": {
+     "attack": 787,
+     "element": 394,
+     "affinity": 7.6
+    },
+    "14": {
+     "attack": 908,
+     "element": 454,
+     "affinity": 8
+    },
+    "15": {
+     "attack": 1030,
+     "element": 515,
+     "affinity": 8.4
+    }
+   },
+   "affinity": 5.6,
+   "monsters": [
+    "リオレウス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "火竜の盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "レッドビート",
+   "type": "ハンマー",
+   "element": "火",
+   "baseRarity": 6,
+   "maxRarity": 7,
+   "stats": {
+    "6": {
+     "attack": 201,
+     "element": 100,
+     "affinity": 3.6
+    },
+    "7": {
+     "attack": 261,
+     "element": 131,
+     "affinity": 3.9
+    }
+   },
+   "affinity": 3.6,
+   "monsters": [
+    "リオレウス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "火竜砕フラカン",
+   "type": "ハンマー",
+   "element": "火",
+   "baseRarity": 8,
+   "maxRarity": 14,
+   "stats": {
+    "8": {
+     "attack": 331,
+     "element": 165,
+     "affinity": 4.2
+    },
+    "9": {
+     "attack": 410,
+     "element": 205,
+     "affinity": 4.5
+    },
+    "10": {
+     "attack": 498,
+     "element": 249,
+     "affinity": 4.8
+    },
+    "11": {
+     "attack": 595,
+     "element": 298,
+     "affinity": 5.1
+    },
+    "12": {
+     "attack": 702,
+     "element": 351,
+     "affinity": 5.4
+    },
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6
+    }
+   },
+   "affinity": 4.2,
+   "monsters": [
+    "リオレウス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "レッドビート",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "眩惑刀【閃】",
+   "type": "太刀",
+   "element": "雷",
+   "baseRarity": 9,
+   "maxRarity": 15,
+   "stats": {
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ツィツィヤック"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "デュエルデステリオ",
+   "type": "双剣",
+   "element": "雷",
+   "baseRarity": 9,
+   "maxRarity": 15,
+   "stats": {
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ツィツィヤック"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "アルマデステリオ",
+   "type": "ヘビィボウガン",
+   "element": "雷",
+   "baseRarity": 9,
+   "maxRarity": 15,
+   "stats": {
+    "9": {
+     "attack": 429,
+     "element": 215,
+     "affinity": 0
+    },
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ツィツィヤック"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "イルミナルアサルト",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "スティーラー",
+   "type": "太刀",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "グレイスショテル",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ファーンライク",
+   "type": "弓",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "グレイスアロー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "フロストブレイズ",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "フリーズブレイド",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "フリーズチェーン",
+   "type": "双剣",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "フリーズダガー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ロゼッテス改",
+   "type": "ヘビィボウガン",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "ロゼッテス",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ギエナハルバ",
+   "type": "ランス",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 521,
+     "element": 261,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "グレイスランサー",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "ギガフロスト",
+   "type": "チャージアックス",
+   "element": "氷",
+   "baseRarity": 10,
+   "maxRarity": 15,
+   "stats": {
+    "10": {
+     "attack": 510,
+     "element": 255,
+     "affinity": 0
+    },
+    "11": {
+     "attack": 610,
+     "element": 305,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 720,
+     "element": 360,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 839,
+     "element": 419,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 967,
+     "element": 484,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1097,
+     "element": 549,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "レイギエナ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": true,
+   "derivesFrom": "氷結の盾斧",
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php"
+  },
+  {
+   "name": "融光種塊剣ラドバルク",
+   "type": "大剣",
+   "element": "龍",
+   "baseRarity": 12,
+   "maxRarity": 15,
+   "stats": {
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種ラドバルキン"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種バルキンキャノン",
+   "type": "ヘビィボウガン",
+   "element": "龍",
+   "baseRarity": 12,
+   "maxRarity": 15,
+   "stats": {
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種ラドバルキン"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種バルキンストライク",
+   "type": "ハンマー",
+   "element": "龍",
+   "baseRarity": 12,
+   "maxRarity": 15,
+   "stats": {
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種ラドバルキン"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種スティーラー",
+   "type": "太刀",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 643,
+     "element": 322,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ファーンライク",
+   "type": "弓",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種フロストブレイズ",
+   "type": "大剣",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 643,
+     "element": 322,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種フリーズチェーン",
+   "type": "双剣",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ロゼッテス改",
+   "type": "ヘビィボウガン",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ギエナハルバ",
+   "type": "ランス",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 643,
+     "element": 322,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 759,
+     "element": 379,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 884,
+     "element": 442,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ギガフロスト",
+   "type": "チャージアックス",
+   "element": "氷",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 624,
+     "element": 312,
+     "affinity": 0
+    },
+    "12": {
+     "attack": 735,
+     "element": 368,
+     "affinity": 0
+    },
+    "13": {
+     "attack": 857,
+     "element": 428,
+     "affinity": 0
+    },
+    "14": {
+     "attack": 988,
+     "element": 494,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1121,
+     "element": 561,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "融光種レイギエナ"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ローゼスアロー",
+   "type": "弓",
+   "element": "龍",
+   "baseRarity": 13,
+   "maxRarity": 14,
+   "stats": {
+    "13": {
+     "attack": 818,
+     "element": 409,
+     "affinity": 5.7
+    },
+    "14": {
+     "attack": 944,
+     "element": 472,
+     "affinity": 6
+    }
+   },
+   "affinity": 5.7,
+   "monsters": [
+    "融光種リオレイア亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "角王弓ゲイルホーン",
+   "type": "弓",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "ブロスクラブ",
+   "type": "双剣",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "カーディアーカ",
+   "type": "ヘビィボウガン",
+   "element": "氷",
+   "baseRarity": 13,
+   "maxRarity": 15,
+   "stats": {
+    "13": {
+     "attack": 935,
+     "element": 468,
+     "affinity": -8.4
+    },
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   },
+   "affinity": -8.4,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "タイラントブロス",
+   "type": "チャージアックス",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "ブロスシャッター",
+   "type": "ハンマー",
+   "element": "氷",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種飛竜刀【朱】",
+   "type": "太刀",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種火竜の強弓",
+   "type": "弓",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種レッドウィング",
+   "type": "大剣",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種ツインフレイム",
+   "type": "双剣",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 14,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種レッドテイル",
+   "type": "ランス",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種炎斧アクセリオン",
+   "type": "チャージアックス",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 15,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3
+    },
+    "15": {
+     "attack": 1131,
+     "element": 566,
+     "affinity": 3.15
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種火竜砕フラカン",
+   "type": "ハンマー",
+   "element": "火",
+   "baseRarity": 11,
+   "maxRarity": 14,
+   "stats": {
+    "11": {
+     "attack": 629,
+     "element": 315,
+     "affinity": 2.55
+    },
+    "12": {
+     "attack": 742,
+     "element": 371,
+     "affinity": 2.7
+    },
+    "13": {
+     "attack": 865,
+     "element": 432,
+     "affinity": 2.85
+    },
+    "14": {
+     "attack": 997,
+     "element": 498,
+     "affinity": 3
+    }
+   },
+   "affinity": 2.55,
+   "monsters": [
+    "融光種リオレウス"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 55
+  },
+  {
+   "name": "融光種角王弓ゲイルホーン",
+   "type": "弓",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種ブロスクラブ",
+   "type": "双剣",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種カーディアーカ",
+   "type": "ヘビィボウガン",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種タイラントブロス",
+   "type": "チャージアックス",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    },
+    "15": {
+     "attack": 1224,
+     "element": 612,
+     "affinity": -7.6
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "融光種ブロスシャッター",
+   "type": "ハンマー",
+   "element": "龍",
+   "baseRarity": 14,
+   "maxRarity": 14,
+   "stats": {
+    "14": {
+     "attack": 1078,
+     "element": 539,
+     "affinity": -8
+    }
+   },
+   "affinity": -8,
+   "monsters": [
+    "融光種ディアブロス亜種"
+   ],
+   "guild": false,
+   "yuko": true,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "ラヴァブレイズ",
+   "type": "大剣",
+   "element": "火",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ヴォルガノス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "ラヴァサイクロン",
+   "type": "双剣",
+   "element": "火",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ヴォルガノス"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王刀ライキリ",
+   "type": "太刀",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王弓エンライ",
+   "type": "弓",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "迅雷の断裂斧",
+   "type": "大剣",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王双刃ハタタカミ",
+   "type": "双剣",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王砲ライゴウ",
+   "type": "ヘビィボウガン",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "迅雷の疾槍",
+   "type": "ランス",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王盾斧ライモン",
+   "type": "チャージアックス",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  },
+  {
+   "name": "王鎚カミナリ",
+   "type": "ハンマー",
+   "element": "雷",
+   "baseRarity": 14,
+   "maxRarity": 15,
+   "stats": {
+    "14": {
+     "attack": 1019,
+     "element": 510,
+     "affinity": 0
+    },
+    "15": {
+     "attack": 1156,
+     "element": 578,
+     "affinity": 0
+    }
+   },
+   "affinity": 0,
+   "monsters": [
+    "ジンオウガ"
+   ],
+   "guild": false,
+   "yuko": false,
+   "derived": false,
+   "derivesFrom": null,
+   "sourceUrl": "https://mhnowcalc.com/mhocalc/equipment-collected.php",
+   "minRank": 56
+  }
+ ]
+}

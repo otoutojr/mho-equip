@@ -47,7 +47,7 @@
    },
    {
     "rank": 56,
-    "maxRarity": 14
+    "maxRarity": 15
    }
   ],
   "ランク16未満": 2,
@@ -74,7 +74,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 29,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_hbg.json",
-   "bytes": 68463
+   "bytes": 73843
   },
   {
    "charId": "pepe",
@@ -83,7 +83,7 @@
    "element": "水",
    "builds": 11,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/pepe.json",
-   "bytes": 26207
+   "bytes": 27828
   },
   {
    "charId": "raya",
@@ -92,7 +92,7 @@
    "element": "火",
    "builds": 11,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/raya.json",
-   "bytes": 25757
+   "bytes": 27207
   },
   {
    "charId": "brix",
@@ -101,7 +101,7 @@
    "element": "雷",
    "builds": 9,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/brix.json",
-   "bytes": 25685
+   "bytes": 27293
   },
   {
    "charId": "akenia",
@@ -110,7 +110,7 @@
    "element": "龍",
    "builds": 7,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/akenia.json",
-   "bytes": 18343
+   "bytes": 19640
   },
   {
    "charId": "madre",
@@ -119,7 +119,7 @@
    "element": "水",
    "builds": 10,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/madre.json",
-   "bytes": 23313
+   "bytes": 24745
   },
   {
    "charId": "folio",
@@ -128,7 +128,7 @@
    "element": "水",
    "builds": 9,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/folio.json",
-   "bytes": 24339
+   "bytes": 26136
   },
   {
    "charId": "midori",
@@ -137,7 +137,7 @@
    "element": "火",
    "builds": 13,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/midori.json",
-   "bytes": 26106
+   "bytes": 28001
   },
   {
    "charId": "luca",
@@ -146,7 +146,7 @@
    "element": "雷",
    "builds": 10,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/luca.json",
-   "bytes": 21303
+   "bytes": 22688
   },
   {
    "charId": "cless",
@@ -155,7 +155,7 @@
    "element": "龍",
    "builds": 9,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/cless.json",
-   "bytes": 23006
+   "bytes": 24249
   },
   {
    "charId": "ensho",
@@ -164,7 +164,7 @@
    "element": "龍",
    "builds": 9,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/ensho.json",
-   "bytes": 24653
+   "bytes": 26169
   },
   {
    "charId": "lord",
@@ -173,7 +173,7 @@
    "element": "氷",
    "builds": 7,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/lord.json",
-   "bytes": 17927
+   "bytes": 19150
   },
   {
    "charId": "haze",
@@ -182,7 +182,7 @@
    "element": "雷",
    "builds": 2,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/haze.json",
-   "bytes": 8448
+   "bytes": 9144
   },
   {
    "charId": "ryunosuke",
@@ -191,7 +191,7 @@
    "element": "火",
    "builds": 8,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/ryunosuke.json",
-   "bytes": 18424
+   "bytes": 19478
   },
   {
    "charId": "hero_ls",
@@ -200,7 +200,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 30,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_ls.json",
-   "bytes": 65170
+   "bytes": 69333
   },
   {
    "charId": "hero_gs",
@@ -209,7 +209,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 30,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_gs.json",
-   "bytes": 66986
+   "bytes": 71008
   },
   {
    "charId": "hero_db",
@@ -218,7 +218,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 25,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_db.json",
-   "bytes": 55730
+   "bytes": 58925
   },
   {
    "charId": "hero_lance",
@@ -227,7 +227,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 27,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_lance.json",
-   "bytes": 58794
+   "bytes": 62488
   },
   {
    "charId": "hero_bow",
@@ -236,7 +236,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 25,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_bow.json",
-   "bytes": 57141
+   "bytes": 60467
   },
   {
    "charId": "hero_hammer",
@@ -245,7 +245,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 28,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_hammer.json",
-   "bytes": 62516
+   "bytes": 66502
   },
   {
    "charId": "hero_cb",
@@ -254,7 +254,7 @@
    "element": "主人公は火・水・雷・氷・龍を選べる",
    "builds": 26,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/hero_cb.json",
-   "bytes": 60803
+   "bytes": 64539
   },
   {
    "charId": "fiya",
@@ -263,7 +263,7 @@
    "element": "火",
    "builds": 2,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/fiya.json",
-   "bytes": 6037
+   "bytes": 6855
   },
   {
    "charId": "stiria",
@@ -272,7 +272,16 @@
    "element": "氷",
    "builds": 3,
    "url": "https://otoutojr.github.io/mho-equip/api/builds/stiria.json",
-   "bytes": 8081
+   "bytes": 8963
+  },
+  {
+   "charId": "yumia",
+   "name": "ユーミア",
+   "weaponType": "チャージアックス",
+   "element": "龍",
+   "builds": 0,
+   "url": "https://otoutojr.github.io/mho-equip/api/builds/yumia.json",
+   "bytes": 931
   }
  ]
 }

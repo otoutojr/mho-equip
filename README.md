@@ -23,6 +23,9 @@
 - `tools/build_data.py` … 収集した生データから `data/` を作る
 - `tools/apply_observed.py` + `tools/observed/*.json` … 攻略サイト以外から分かったデータを `data/` に重ねる。ゲーム画面で確かめた防具・スキル・セット効果・強化上限と、アウかる（mhnowcalc.com）の武器のレア12〜14の数値・防具スキルの食い違いの修正。`build_data.py`・`build_weapons.py` の最後に自動で走るので、攻略サイトのデータを作り直しても消えない。`--check` で検算（部位が5つそろっているか・スキル名・最大Lv・防具や武器の有無・防具idの重複）だけできる。スクショ画像そのものはリポジトリに入れない（文字に書き写したものだけ）
 - `tools/import_aukaru_weapons.py` … アウかるの装備一覧ページ（HTML）に埋め込まれた武器データから、こちらに無いレア・数値が違うレアだけを `tools/observed/weapons_YYYYMMDD_aukaru.json` に書き出す（状態異常の武器は対象外）
+- `tools/import_aukaru_season.py` … シーズン1の更新（全防具のレア15スキル・新シリーズ・武器のレア15と新しい武器・S0鋭精武器の失効）を、アウかるの自動最適化のデータから `tools/observed/` に書き出す。
+  1/10 のレア16・融光種ドドガマル、1/17 のレア17は、出たら `MAX`・`HOLD`（と `app.js` の `CAP_MAX`、`import_aukaru_esou.py` の `HOLD`）を直して実行し直す。シーズンが終わるとレア14に戻る
+- `tools/patch_characters.py` … 攻略サイトの生データが無くても、`make_models.py` のモデルを `data/characters.json` に入れ直す
 - `tools/merge_rarity.py` … 防具のレア別スキルを Game8・GameWith・gamewith.ai の多数決でまとめ、Gamerch の最大強化時スキルと照合する
 - `tools/make_models.py` … キャラごとのダメージモデル（スキルがどれだけ火力に乗るか）。融光怪力・背水の陣は全キャラ共通（`COMMON_SKILLS`）
 - `tools/build_builds.py` … 攻略サイトのおすすめ構成を集めた構成DB（data/builds.json）を作る
@@ -40,7 +43,7 @@
 
 ## 絵装
 
-- `data/esou.json`：レジェンド絵装55種とセット効果。`tools/import_aukaru_esou.py` でアウかるの絵装データから作る（発動率の見積もりもこのスクリプトに書いてある）
+- `data/esou.json`：レジェンド絵装65種とセット効果。`tools/import_aukaru_esou.py` でアウかるの絵装データから作る（発動率の見積もりもこのスクリプトに書いてある）
 - 画面の「絵装」は、いまの武器と防具に足したときの DPS目安がいちばん高い5枚（コスト合計12まで、1枠目がコア）を `app.js` の `esouSearch` が総当たりで探す
 - 肉質：`app.js` の `HITZONE`。アウかるのモンスター肉質図鑑（38体）で、弱点属性の肉質 ÷ 物理の肉質が通常種で約1.25倍、融光種で約6倍だったので、属性側のダメージにこの倍率を掛けている
 
